@@ -72,3 +72,32 @@ export function scoreShortAnswer(accepted, answer) {
     fixEn: right ? 'Correct. Keep that pace.' : `The answer was: ${String(options[0] ?? '')}.`,
   };
 }
+
+/** Accepted ASQ answers as a clean list of display strings ("a|b" strings and arrays both work). */
+export const acceptedList = (accepted) => (Array.isArray(accepted) ? accepted : String(accepted ?? '').split('|')).map((a) => String(a).trim()).filter(Boolean);
+
+/** True when `answer` equals any accepted answer, ignoring case and punctuation. */
+export function answerMatches(accepted, answer) {
+  const given = toWords(answer).join(' ');
+  return !!given && acceptedList(accepted).some((a) => toWords(a).join(' ') === given);
+}
+
+/**
+ * Ordered word diff for Write from Dictation: [{word, status:'ok'|'missed'|'extra'}].
+ * 'ok' = right word in order, 'missed' = reference word not typed (or misspelled), 'extra' = typed word that is not in the reference.
+ */
+export function diffWords(reference, answer) {
+  const ref = toWords(reference), ans = toWords(answer);
+  const dp = Array.from({ length: ref.length + 1 }, () => new Array(ans.length + 1).fill(0));
+  for (let i = ref.length - 1; i >= 0; i--) for (let j = ans.length - 1; j >= 0; j--) {
+    dp[i][j] = ref[i] === ans[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  }
+  const out = [];
+  let i = 0, j = 0;
+  while (i < ref.length || j < ans.length) {
+    if (i < ref.length && j < ans.length && ref[i] === ans[j]) { out.push({ word: ref[i], status: 'ok' }); i++; j++; }
+    else if (i < ref.length && (j >= ans.length || dp[i + 1][j] >= dp[i][j + 1])) { out.push({ word: ref[i], status: 'missed' }); i++; }
+    else { out.push({ word: ans[j], status: 'extra' }); j++; }
+  }
+  return out;
+}

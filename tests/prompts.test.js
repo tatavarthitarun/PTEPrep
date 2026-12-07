@@ -174,3 +174,18 @@ describe('chat history', () => {
     expect(chatTurns([{ role: 'user', text: 'a' }, { role: 'arjun', text: 'b' }]).some((t) => t.audio)).toBe(false);
   });
 });
+
+describe('memorised-template rule (Aug 2025)', () => {
+  const RULE = 'Since Aug 2025 Pearson flags memorised/template responses for human review.';
+  it('is in the marking prompt for open speaking/writing tasks', () => {
+    for (const t of ['describe_image', 'retell_lecture', 'write_essay']) {
+      const p = markingPrompt(t);
+      expect(p).toContain(RULE);
+      expect(p).toContain('make the ONE fix about using details from the question');
+    }
+  });
+  it('is absent for write_from_dictation and answer_short_question', () => {
+    expect(markingPrompt('write_from_dictation')).not.toContain(RULE);
+    expect(markingPrompt('answer_short_question')).not.toContain(RULE);
+  });
+});

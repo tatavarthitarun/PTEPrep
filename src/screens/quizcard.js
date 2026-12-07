@@ -1,12 +1,35 @@
 import { h, icons } from '../lib/dom.js';
 import { speak } from '../lib/tts.js';
 
-/** "Tap to listen" player that reads text aloud with the browser voice. */
-export function listenPlayer(text) {
+export const AUDIO_FALLBACK_MSG = 'Audio not available on this phone — read it instead';
+export const HIDE_AFTER_MS = 3000;
+
+/**
+ * Shown when speech cannot play. Always shows the text. With hideAfterMs the text disappears after that long
+ * (memory tasks such as Write from Dictation); onShown() fires once the learner can move on (immediately, or after the hide).
+ */
+export function audioFallbackCard(text, { hideAfterMs = 0, onShown, onDone } = {}) {
+  const body = h('span', { class: 'prompt-text', role: 'status' }, text);
+  const card = h('div', { class: 'audio-fallback bubble', role: 'group', 'aria-label': 'Audio not available' }, h('b', {}, AUDIO_FALLBACK_MSG), body);
+  onShown?.();
+  if (hideAfterMs > 0) {
+    body.after(h('span', { class: 'hint' }, `The text hides in ${Math.round(hideAfterMs / 1000)} seconds. Remember it.`));
+    setTimeout(() => { card.replaceChildren(h('b', {}, AUDIO_FALLBACK_MSG), h('span', { class: 'hint' }, 'Hidden now. Type what you remember.')); onDone?.(); }, hideAfterMs);
+  } else if (onDone) {
+    card.append(h('button', { class: 'btn ghost', style: 'width:100%;min-height:44px', onclick: (e) => { e.currentTarget.disabled = true; onDone(); } }, 'I have read it'));
+  }
+  return card;
+}
+
+/** "Tap to listen" player that reads text aloud with the browser voice. Falls back to showing the text if audio fails. */
+export function listenPlayer(text, { hideAfterMs = 0 } = {}) {
   const lab = h('span', { class: 'lab' }, 'Tap to listen');
   const btn = h('button', { 'aria-label': 'Play the audio' }, icons.play(14));
-  btn.onclick = () => { lab.textContent = 'Playing…'; speak(text, { onEnd: () => { lab.textContent = 'Played, tap to replay'; } }); };
-  return h('div', { class: 'listen' }, btn, h('span', { class: 'track' }), lab);
+  const wrap = h('div', { class: 'listen-wrap', style: 'display:flex;flex-direction:column;gap:6px' });
+  const showFallback = () => { lab.textContent = 'Audio not available'; wrap.querySelector('.audio-fallback')?.remove(); wrap.append(audioFallbackCard(text, { hideAfterMs })); };
+  btn.onclick = () => { lab.textContent = 'Playing…'; speak(text, { onEnd: () => { lab.textContent = 'Played, tap to replay'; }, onFallback: showFallback }); };
+  wrap.append(h('div', { class: 'listen' }, btn, h('span', { class: 'track' }), lab));
+  return wrap;
 }
 
 /**

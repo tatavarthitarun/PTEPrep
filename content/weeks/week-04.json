@@ -1,0 +1,473 @@
+{
+  "week": 4,
+  "title": {
+    "te": "Writing I: Summarize Written Text మరియు Write from Dictation",
+    "en": "Writing I"
+  },
+  "unlockAt": 0.7,
+  "lessons": [
+    {
+      "id": "w04-summarize-written-text",
+      "taskType": "summarize_written_text",
+      "skill": "writing",
+      "title": {
+        "te": "Summarize Written Text: ఒక్క sentence",
+        "en": "Summarize Written Text"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Summarize Written Text: ఒక్క sentence మాత్రమే, 5 నుండి 75 words. 10 నిమిషాలు. Full stop ఒక్కటే, చివర మాత్రమే.",
+          "en": "Write ONE sentence only, 5 to 75 words, in 10 minutes. One full stop, at the very end."
+        },
+        {
+          "kind": "explain",
+          "te": "Traits: content (main points), form (ఒక్క sentence, 5-75 words), grammar, vocabulary. ఒక్కటి కూడా తప్పితే marks తగ్గుతాయి.",
+          "en": "Scored on content (main points), form (one sentence, 5-75 words), grammar and vocabulary."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "gmZNK6nMRgs",
+          "start": 124,
+          "end": 464,
+          "title": "PTE Summarize Written Text: Does Copy-Paste Still Work in 2026?",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "HYmAbmFtsho",
+          "start": 336,
+          "end": 526,
+          "title": "PTE Writing Masterclass 2026 - 90 in 20 Minutes (Tips & Templates)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. 2-3 main points పట్టుకో 2. Although / While / because తో ఒక్క sentence లో కలుపు 3. చివర మాత్రమే full stop, 5-75 words.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. Find the 2-3 main points 2. Join them in one sentence with a connector (Although / While / because) 3. One full stop at the end, 5-75 words.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "Although video appointments are reducing waiting times and travel for patients, hospitals will keep in-person clinics and technology support because some people and some conditions still need face-to-face care."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "పొడవైన sentence భయం వద్దు. కానీ చివర వరకు full stop పెట్టకు. కామాలు వాడు, నేను చూస్తున్నా. Structure తీసుకో, exact sentences కాదు.",
+          "en": "Do not be afraid of one long sentence. No full stop until the end. Use commas. I'm watching, love. Take the structure, not the exact sentences."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w04-swt-01",
+          "prompt": "Hospitals across the country are testing a new way to reduce waiting times. Instead of asking every patient to travel to a clinic, doctors now offer video appointments for simple problems such as skin rashes, medicine reviews and follow-up checks. Patients join from their phones at home, which saves time, travel costs and the stress of crowded waiting rooms. Early results are encouraging. In one trial, the average wait for an appointment fell from three weeks to five days, and most patients said they felt just as well looked after as in person. However, the system is not perfect. Some older people do not own a smartphone or feel nervous about using one, and a poor internet connection can interrupt the call at an important moment. Doctors also point out that some problems, such as chest pain or a broken bone, always need a physical examination. For this reason, hospitals plan to keep both options available. Staff will help patients who need support with technology, and clinics will remain open for those who prefer to attend. Health leaders believe that if the service is introduced carefully, it could reduce pressure on busy hospitals and give patients faster care without lowering its quality.",
+          "answer": "Although video appointments are reducing waiting times and travel for patients, hospitals will keep in-person clinics and technology support because some people and some conditions still need face-to-face care.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w04-swt-02",
+          "prompt": "Plastic waste is one of the biggest problems facing the world's oceans. Every year millions of tonnes of plastic bottles, bags and packaging end up in rivers and seas, where they harm fish, birds and other wildlife. Scientists say the problem is getting worse each year. Plastic does not break down quickly; some items last for hundreds of years, slowly splitting into tiny pieces that animals can swallow. To tackle the problem, several countries have introduced a small charge for plastic shopping bags. In the first year after the charge began, bag use in supermarkets dropped by more than eighty percent, showing that a simple price signal can change habits. Many shops have also started to sell reusable bags, and some cities now offer water fountains so people can refill their own bottles. Environmental groups welcome these steps but warn that they are only a beginning, because most plastic waste comes from industry rather than from households. They argue that companies should be responsible for the packaging they produce and should design it so that it can be reused or recycled easily. Without stronger rules for business as well as for shoppers, they say, the amount of plastic in the sea will continue to grow.",
+          "answer": "Although charges on plastic bags have greatly reduced their use, environmental groups warn that stronger rules for companies are needed because most plastic pollution comes from industry.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w04-swt-03",
+          "prompt": "For many years, children were expected to sit quietly at their desks and copy what the teacher wrote on the board. Today, a growing number of schools are changing this approach. Teachers are introducing group projects, short practical experiments and class discussions, so that pupils learn by doing rather than only by listening. Researchers who study these methods say that students remember information for longer when they have to use it, explain it to others or solve a real problem with it. Technology has also changed the classroom. Many schools provide tablets, and pupils can now watch short videos, practise spelling with games and send their homework online. Supporters believe this makes lessons more interesting and helps shy children take part. Critics, however, worry that screens can be distracting and that children may lose the habit of writing by hand or concentrating for a long time. Teachers also need training and time to prepare new kinds of lessons, which are not always available in busy schools. Most experts agree that there is no single perfect method. The best results seem to come when teachers combine clear explanations with active tasks and use technology as a tool rather than as a replacement for good teaching.",
+          "answer": "Although active learning and technology can make lessons more interesting and memorable for pupils, experts agree that the best results come from combining them with clear teaching rather than replacing it.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w04-swt-04",
+          "prompt": "Working from home became common during the pandemic, and many companies have decided to keep it as an option. Employees say the biggest benefit is saving time and money, because they no longer spend hours travelling to an office. Many also report that they can concentrate better in a quiet space and can balance work with family duties more easily. Employers have noticed some advantages too. They can hire people who live far away, and they spend less on office rent and electricity. However, home working has disadvantages. Some people feel lonely without daily contact with colleagues, and new staff may find it difficult to learn quickly when nobody sits beside them. Managers sometimes struggle to see how well their teams are doing, and ideas often develop more naturally when people meet in the same room. As a result, a growing number of firms are choosing a hybrid model, in which staff work at home for part of the week and come to the office on set days. Surveys suggest that this arrangement is popular because it offers flexibility while keeping people connected. Experts say that its success depends on clear communication and on trust between managers and their teams.",
+          "answer": "Although working from home saves time and money and offers flexibility, loneliness and weaker teamwork have led many firms to adopt a hybrid model that depends on clear communication and trust.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w04-swt-05",
+          "prompt": "Fresh fruit and vegetables are an important part of a healthy diet, yet many people in cities find it difficult to eat enough of them. Prices have risen in recent years, and busy families often rely on ready meals because they are quick to prepare. Nutrition experts recommend at least five portions of fruit and vegetables a day, which can lower the risk of heart disease and some cancers. To help, several local councils have started community gardens, where residents grow their own food on small pieces of unused land. Volunteers say the gardens provide cheap vegetables, but they also bring neighbours together and teach children where food comes from. Some schools have joined the idea, giving pupils the chance to plant seeds and taste what they have grown. Other projects include markets that sell slightly imperfect vegetables at lower prices, which also reduces food waste. These schemes cannot solve the whole problem, because space is limited and not everyone has the time to garden. Nevertheless, health workers believe they are a useful step. They argue that when healthy food is easy to find, affordable and enjoyable to prepare, people are more likely to include it in their daily meals.",
+          "answer": "Although rising prices and busy lives make it hard for city residents to eat healthily, community gardens and low-cost markets are helping by making fresh, affordable food easier to find.",
+          "timeLimitSec": 600
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w04-swt-q1",
+          "type": "mcq",
+          "q": {
+            "te": "SWT లో ఎన్ని sentences?",
+            "en": "How many sentences in Summarize Written Text?"
+          },
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "As many as you like"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "ఒక్కటే. రెండు full stops పెడితే form marks పోతాయి.",
+            "en": "Only one. Two full stops lose form marks."
+          }
+        },
+        {
+          "id": "w04-swt-q2",
+          "type": "mcq",
+          "q": {
+            "te": "Word limit ఎంత?",
+            "en": "What is the word limit?"
+          },
+          "options": [
+            "5-75",
+            "50-70",
+            "20-100",
+            "200-300"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "5 నుండి 75 words.",
+            "en": "5 to 75 words."
+          }
+        },
+        {
+          "id": "w04-swt-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఎంత సమయం?",
+            "en": "How much time do you get?"
+          },
+          "options": [
+            "5 min",
+            "10 min",
+            "20 min",
+            "40 s"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "10 నిమిషాలు.",
+            "en": "10 minutes."
+          }
+        },
+        {
+          "id": "w04-swt-q4",
+          "type": "mcq",
+          "q": {
+            "te": "ఈ లో SWT trait కానిది ఏది?",
+            "en": "Which is NOT a Summarize Written Text trait?"
+          },
+          "options": [
+            "Content",
+            "Form",
+            "Pronunciation",
+            "Vocabulary"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Pronunciation speaking కి మాత్రమే.",
+            "en": "Pronunciation is for speaking only."
+          }
+        },
+        {
+          "id": "w04-swt-q5",
+          "type": "mcq",
+          "q": {
+            "te": "ఒక్క sentence లో ideas ఎలా కలుపుతావు?",
+            "en": "How do you join ideas in one sentence?"
+          },
+          "options": [
+            "Many full stops",
+            "A connector like Although or because",
+            "A new paragraph",
+            "A list"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Connector + comma.",
+            "en": "A connector plus commas."
+          }
+        },
+        {
+          "id": "w04-swt-q6",
+          "type": "order",
+          "q": {
+            "te": "Summarize Written Text steps order.",
+            "en": "Put the steps in order."
+          },
+          "options": [
+            "Join them with a connector in one sentence",
+            "Find the 2-3 main points",
+            "Put one full stop at the end"
+          ],
+          "answer": [
+            1,
+            0,
+            2
+          ],
+          "why": {
+            "te": "Points, connector తో కలుపు, చివర full stop.",
+            "en": "Points, join with a connector, full stop at the end."
+          }
+        },
+        {
+          "id": "w04-swt-q7",
+          "type": "fill",
+          "q": {
+            "te": "Sentence చివర ఏ symbol పెట్టాలి? (ఒక్కటే)",
+            "en": "What punctuation mark ends your single sentence? (one word)"
+          },
+          "answer": "full stop",
+          "why": {
+            "te": "చివర ఒక full stop.",
+            "en": "One full stop, at the end."
+          }
+        },
+        {
+          "id": "w04-swt-q8",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04-write-from-dictation",
+      "taskType": "write_from_dictation",
+      "skill": "listening",
+      "title": {
+        "te": "Write from Dictation: విని రాయి",
+        "en": "Write from Dictation"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Write from Dictation: ఒక్కసారే వింటావు, type చేస్తావు. ప్రతి correct, సరైన spelling ఉన్న word కి 1 point.",
+          "en": "You hear a sentence once and type it. Every correct, correctly spelled word earns 1 point."
+        },
+        {
+          "kind": "explain",
+          "te": "Spelling తప్పు అయితే ఆ word కి point లేదు. కాబట్టి వినగానే words రాసుకో, చివర spelling చెక్ చేయి.",
+          "en": "A misspelled word earns no point. Type what you hear, then check spelling at the end."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "c95gaZhnLnQ",
+          "start": 0,
+          "end": 480,
+          "title": "PTE Listening: Write from Dictation | Tips & Strategy for 90/90",
+          "channel": "E2 PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "HYmAbmFtsho",
+          "start": 1628,
+          "end": 1860,
+          "title": "PTE Writing Masterclass 2026 - 90 in 20 Minutes (Tips & Templates)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. వింటూనే key words type చేయి 2. a, the, -s, -ed తో gaps నింపు 3. చివర spelling చెక్ చేయి.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. Type key words as you hear them 2. Fill the gaps: a, the, -s, -ed 3. Check spelling at the end.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "Hear: The nurse asked...",
+            "Type quickly: nurse asked patient take tablets",
+            "Fix: The nurse asked the patient to take two tablets after every meal."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "ప్రతి word ఒక point. ఒక్కటి మిస్ అయినా సరే, మిగిలినవి రాయి. నీ చెవులు బాగా పనిచేస్తాయి. Structure తీసుకో, exact sentences కాదు.",
+          "en": "Every word is a point. If you miss one, keep typing the rest. Your ears are better than you think. Take the structure, not the exact sentences."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w04-wfd-01",
+          "audioText": "The nurse asked the patient to take two tablets after every meal.",
+          "answer": "The nurse asked the patient to take two tablets after every meal.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w04-wfd-02",
+          "audioText": "Please bring your identity card and a recent bill to the first appointment.",
+          "answer": "Please bring your identity card and a recent bill to the first appointment.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w04-wfd-03",
+          "audioText": "The library will close early on Friday because of a staff training day.",
+          "answer": "The library will close early on Friday because of a staff training day.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w04-wfd-04",
+          "audioText": "Most students prefer to submit their assignments online before the deadline.",
+          "answer": "Most students prefer to submit their assignments online before the deadline.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w04-wfd-05",
+          "audioText": "A healthy breakfast gives children the energy they need to learn at school.",
+          "answer": "A healthy breakfast gives children the energy they need to learn at school.",
+          "timeLimitSec": 60
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w04-wfd-q1",
+          "type": "mcq",
+          "q": {
+            "te": "Write from Dictation లో marks ఎలా వస్తాయి?",
+            "en": "How is Write from Dictation scored?"
+          },
+          "options": [
+            "1 point per correct, correctly spelled word",
+            "By how nice it sounds",
+            "By paragraph",
+            "Only if every word is right"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "ప్రతి సరైన, spelling సరైన word కి 1 point.",
+            "en": "1 point for each correct, correctly spelled word."
+          }
+        },
+        {
+          "id": "w04-wfd-q2",
+          "type": "mcq",
+          "q": {
+            "te": "'recieve' అని రాస్తే?",
+            "en": "You type 'recieve' instead of 'receive'. Result?"
+          },
+          "options": [
+            "Point given",
+            "No point for that word",
+            "Half point",
+            "Whole sentence zero"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "తప్పు spelling కి ఆ word point లేదు.",
+            "en": "A misspelled word gets no point."
+          }
+        },
+        {
+          "id": "w04-wfd-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఎన్ని సార్లు వినపడుతుంది?",
+            "en": "How many times is the sentence played?"
+          },
+          "options": [
+            "Once",
+            "Twice",
+            "Three times",
+            "Until you stop"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "ఒక్కసారే.",
+            "en": "Once."
+          }
+        },
+        {
+          "id": "w04-wfd-q4",
+          "type": "mcq",
+          "q": {
+            "te": "Words తప్పిపోతే?",
+            "en": "You miss a word. What next?"
+          },
+          "options": [
+            "Stop typing",
+            "Keep typing the rest",
+            "Restart",
+            "Delete all"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "మిగిలినవాటికి points వస్తాయి.",
+            "en": "The rest still earn points."
+          }
+        },
+        {
+          "id": "w04-wfd-q5",
+          "type": "mcq",
+          "q": {
+            "te": "సరైన spelling ఏది?",
+            "en": "Which spelling is correct?"
+          },
+          "options": [
+            "apointment",
+            "appointment",
+            "appoinment",
+            "appointmnt"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "appointment: double p, double... a-p-p-o-i-n-t-m-e-n-t.",
+            "en": "appointment: a-p-p-o-i-n-t-m-e-n-t."
+          }
+        },
+        {
+          "id": "w04-wfd-q6",
+          "type": "fill",
+          "q": {
+            "te": "సరైన word రాయి: 'The nurse asked the ___ to take two tablets.' (రోగి)",
+            "en": "Type the word: 'The nurse asked the ___ to take two tablets.' (a person being treated)"
+          },
+          "answer": "patient",
+          "why": {
+            "te": "patient = రోగి.",
+            "en": "patient is the person receiving care."
+          }
+        },
+        {
+          "id": "w04-wfd-q7",
+          "type": "fill",
+          "q": {
+            "te": "Plural: one tablet, two ___",
+            "en": "Plural: one tablet, two ___"
+          },
+          "answer": "tablets",
+          "why": {
+            "te": "-s చివర మర్చిపోకు.",
+            "en": "Do not forget the final -s."
+          }
+        },
+        {
+          "id": "w04-wfd-q8",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    }
+  ]
+}

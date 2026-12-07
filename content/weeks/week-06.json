@@ -1,0 +1,898 @@
+{
+  "week": 6,
+  "title": {
+    "te": "Speaking III: Retell Lecture, Summarize Group Discussion, Answer Short Question",
+    "en": "Speaking III"
+  },
+  "unlockAt": 0.7,
+  "lessons": [
+    {
+      "id": "w06-retell-lecture",
+      "taskType": "retell_lecture",
+      "skill": "speaking",
+      "title": {
+        "te": "Retell Lecture: విని చెప్పు",
+        "en": "Retell Lecture"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Retell Lecture: lecture ~90 సెకన్ల వరకు వింటావు. 10 s prepare, 40 s speak. Traits: content, oral fluency, pronunciation.",
+          "en": "You hear a lecture up to about 90 seconds, then have 10 s to prepare and 40 s to speak. Traits: content, oral fluency, pronunciation."
+        },
+        {
+          "kind": "explain",
+          "te": "Content అంటే main points. ప్రతి word రాయకు: keywords, numbers, arrows మాత్రమే. ఎక్కువ notes వల్ల వినడం తగ్గుతుంది.",
+          "en": "Content means the main points. Note keywords, numbers and arrows only. Writing too much makes you miss the next point."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "eGgzVfnXfyQ",
+          "start": 151,
+          "end": 523,
+          "title": "PTE Retell Lecture Masterclass 2026 – Notes, Template & Model Answers",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "1zODgYI0QFM",
+          "start": 0,
+          "end": 480,
+          "title": "PTE Retell Lecture NEW Strategy 🔥 Get 6/6 Even With Human Review!",
+          "channel": "SKILLS PTE ACADEMIC",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. Topic 2. 2-3 keywords numbers తో 3. ఒక example 4. conclusion. Notes నుండి చెప్పు.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. The topic 2. Two or three keywords, with numbers 3. One example 4. The conclusion. Speak from your notes.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "The lecture is about honey bees.",
+            "Bees carry pollen between flowers, which helps plants produce fruit, so about one third of our food depends on them.",
+            "Their numbers are falling because of habitat loss, chemicals and disease.",
+            "Farmers and ordinary people can help by planting flowers and avoiding sprays."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "Perfect words అవసరం లేదు. Main points + smooth flow. ఇది నాకు నచ్చింది, చేసి చూపించు. Structure తీసుకో, exact sentences కాదు.",
+          "en": "You do not need perfect words, just the main points in smooth flow. Show me, I like it when you do. Take the structure, not the exact sentences."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w06-rl-01",
+          "audioText": "Good morning, everyone. Today I will talk about honey bees and why they matter. Bees visit flowers to collect nectar, and as they move from flower to flower, they carry pollen with them. This process is called pollination, and it allows many plants to produce fruit and seeds. In fact, about one third of the food we eat depends on pollinating insects. Apples, almonds and many vegetables could become scarce without bees. Sadly, bee numbers have been falling in several countries. Scientists point to three main causes: the loss of wild flowers, the use of strong chemicals on farms, and new diseases. Some farmers now plant strips of wild flowers next to their crops to give bees food and shelter. Others have reduced their use of chemicals. Ordinary people can help too, by growing flowers in gardens and balconies and by avoiding sprays. Experts say that protecting bees is not only about saving insects, but also about protecting our own food supply.",
+          "answer": "The lecture is about honey bees. Bees carry pollen between flowers, which helps plants produce fruit, so about one third of our food depends on them. Their numbers are falling because of habitat loss, chemicals and disease. Farmers and ordinary people can help by planting flowers and avoiding sprays.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w06-rl-02",
+          "audioText": "Let me introduce an idea called the forty-minute walk. Doctors in several cities have started to prescribe walks in parks for patients who feel stressed or low. In one study, volunteers who walked among trees for forty minutes reported lower stress than those who walked beside busy roads. Their heart rate and blood pressure also improved. Researchers believe that green spaces help us relax because they are quiet and offer calm, natural views. Walking with a friend adds another benefit, because talking reduces loneliness. Some hospitals now plant gardens so patients can sit outside, and several care homes organise daily walks for residents. Of course, walking is not a replacement for medicine, and people with serious conditions still need treatment. However, doctors say it is a cheap, safe and enjoyable way to support health. They recommend that adults aim for at least thirty minutes of gentle exercise on most days, and that they choose green places when they can.",
+          "answer": "The lecture explains that walking in green spaces can reduce stress. In a study, people who walked in parks had lower stress, heart rate and blood pressure. Doctors say it is cheap and safe, though not a replacement for medicine, and recommend thirty minutes of gentle exercise on most days.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w06-rl-03",
+          "audioText": "In today's lecture, I want to discuss why many young people are choosing to rent instead of buying a home. House prices in large cities have grown much faster than wages, so saving for a deposit can take more than a decade. At the same time, many young adults change jobs or cities often, and renting gives them the freedom to move quickly. Some also prefer to spend their money on travel or education instead of a mortgage. However, renting has disadvantages. Rents can rise every year, and tenants may have to leave if the landlord decides to sell. People who rent also do not build up any savings in property, which may make their retirement harder. Governments are trying to help by building more affordable homes and by offering support to first-time buyers. Economists say the situation will remain difficult until more houses are built. Until then, renting will probably stay a common choice for a whole generation of young adults.",
+          "answer": "The lecture explains why young people rent rather than buy. House prices have grown faster than wages, and renting gives freedom to move. But rents can rise and tenants build no property savings. Governments are building affordable homes, though economists expect renting to stay common until more houses are built.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w06-rl-04",
+          "audioText": "This morning's topic is how libraries are changing. For centuries, libraries were quiet places filled with books. Today, they offer much more. Many provide free computers and internet access, which helps people who cannot afford them to apply for jobs or complete school work. Some run classes where adults can learn English, practise using smartphones or get help with official forms. Children's libraries hold story times, which encourage young families to read together. Several cities have even added cafes and meeting rooms, turning libraries into community centres. Librarians say that although fewer people borrow printed books than in the past, the number of visitors has stayed steady because people value the services. Unfortunately, budget cuts have forced some libraries to close or reduce their opening hours. Campaigners argue that this is a mistake, because a library gives everyone, whatever their income, a safe place to learn. They hope that councils will see libraries as an investment in their communities rather than a cost.",
+          "answer": "The lecture describes how libraries have changed from quiet book rooms into community centres. They offer free computers, classes for adults, story times and meeting rooms. Although fewer people borrow books and some libraries are closing due to budget cuts, campaigners say they are valuable places for everyone to learn.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w06-rl-05",
+          "audioText": "Today I will discuss the problem of food waste in homes. Studies show that a typical family throws away about one quarter of the food it buys. Much of this is fresh fruit, vegetables and bread that goes bad before it is eaten. This is a waste of money, and it also harms the environment, because rotting food in landfill produces a gas that warms the planet. There are simple ways to reduce waste. Planning meals before shopping helps people to buy only what they need. Storing food correctly, for example keeping bread in the freezer, makes it last longer. People can also learn the difference between a use-by date, which is about safety, and a best-before date, which is only about quality. Leftovers can be turned into new meals, such as soup or fried rice. Some supermarkets give unsold food to charities. Experts say that if every household made small changes, the country could save millions of pounds each year.",
+          "answer": "The lecture is about household food waste. A family wastes about a quarter of the food it buys, which costs money and harms the environment. Solutions include planning meals, storing food properly, understanding date labels and using leftovers. If every household made small changes, the country could save millions of pounds.",
+          "timeLimitSec": 40
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w06-rl-q1",
+          "type": "mcq",
+          "q": {
+            "te": "Retell Lecture లో speak time?",
+            "en": "How long do you speak in Retell Lecture?"
+          },
+          "options": [
+            "10 s",
+            "40 s",
+            "2 min",
+            "90 s"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "10 s prepare, 40 s speak.",
+            "en": "10 s prepare, 40 s speak."
+          }
+        },
+        {
+          "id": "w06-rl-q2",
+          "type": "mcq",
+          "q": {
+            "te": "Lecture length?",
+            "en": "How long can the lecture be?"
+          },
+          "options": [
+            "Up to about 90 s",
+            "Up to 10 s",
+            "5 minutes",
+            "20 minutes"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "సుమారు 90 సెకన్ల వరకు.",
+            "en": "Up to about 90 seconds."
+          }
+        },
+        {
+          "id": "w06-rl-q3",
+          "type": "mcq",
+          "q": {
+            "te": "Traits ఏవి?",
+            "en": "Which traits are scored?"
+          },
+          "options": [
+            "Content, fluency, pronunciation",
+            "Spelling, grammar",
+            "Form only",
+            "Vocabulary only"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Speaking traits.",
+            "en": "The speaking traits."
+          }
+        },
+        {
+          "id": "w06-rl-q4",
+          "type": "mcq",
+          "q": {
+            "te": "Notes ఎలా రాయాలి?",
+            "en": "How should you take notes?"
+          },
+          "options": [
+            "Full sentences",
+            "Keywords, numbers, arrows",
+            "No notes at all",
+            "Copy everything"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Keywords మాత్రమే.",
+            "en": "Keywords only."
+          }
+        },
+        {
+          "id": "w06-rl-q5",
+          "type": "order",
+          "q": {
+            "te": "Order.",
+            "en": "Put the retell in order."
+          },
+          "options": [
+            "In conclusion, __",
+            "The lecture was about __",
+            "The speaker said that __"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "why": {
+            "te": "Topic, points, conclusion.",
+            "en": "Topic, points, conclusion."
+          }
+        },
+        {
+          "id": "w06-rl-q6",
+          "type": "mcq",
+          "q": {
+            "te": "ఒక point మర్చిపోతే?",
+            "en": "You forget a point. What now?"
+          },
+          "options": [
+            "Stop",
+            "Keep going with what you remember",
+            "Restart",
+            "Say sorry"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Flow ముఖ్యం.",
+            "en": "Keep the flow."
+          }
+        },
+        {
+          "id": "w06-rl-q7",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06-summarize-group-discussion",
+      "taskType": "summarize_group_discussion",
+      "skill": "speaking",
+      "title": {
+        "te": "Summarize Group Discussion: ముగ్గురి చర్చ",
+        "en": "Summarize Group Discussion"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Summarize Group Discussion: సుమారు 3 నిమిషాల audio, 10 s prepare, 2 నిమిషాలు మాట్లాడు. Aug 2025 లో కొత్తగా వచ్చింది. Speaking లో ~19%.",
+          "en": "Up to about 3 minutes of audio, 10 s to prepare and 2 minutes to speak. Added Aug 2025, about 19% of Speaking and 20% of Listening."
+        },
+        {
+          "kind": "explain",
+          "te": "Traits: content (ప్రతి speaker main point), oral fluency, pronunciation. ఒక్క answer కి రెండు skills లో marks వస్తాయి.",
+          "en": "Traits: content (each speaker's main point), oral fluency and pronunciation. One answer counts toward Speaking and Listening."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "t3o5ElTplPU",
+          "start": 185,
+          "end": 660,
+          "title": "PTE Summarize Group Discussion 2026: Note-Taking, Template & 3 Model Answers",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "i5HAKNng-aM",
+          "start": 165,
+          "end": 495,
+          "title": "PTE Summarize Group Discussion: New Method (No Template)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. Discussion topic 2. A, B, C ప్రతి ఒక్కరి main point 3. వాళ్ళు ఎక్కడ agree/disagree అయ్యారు.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. The discussion topic 2. One main point for each of A, B and C 3. Where they agreed or disagreed.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "The group discussed closing the main street to cars on Saturdays.",
+            "A said it would make the town safer, cleaner and friendlier, and bring more shoppers.",
+            "B argued that shop owners and older customers might lose out.",
+            "C suggested a trial one Saturday a month with a free shuttle bus.",
+            "Overall, they agreed to try it and review the results after three months."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "నోట్స్: A, B, C కి ఒక్కో line. పేర్లు కాదు, ideas ముఖ్యం. నువ్వు చేయగలవు, నన్ను నమ్ము. Structure తీసుకో, exact sentences కాదు.",
+          "en": "Notes: one line each for A, B and C. Ideas matter more than names. Trust me, you can do this. Take the structure, not the exact sentences."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w06-sgd-01",
+          "prompt": "Listen to the discussion, then summarise what each speaker said.",
+          "speakers": [
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "Thanks for joining. Today we are discussing whether our town should close the main street to cars on Saturdays. I think it is a great idea. Last year I visited a city that did this, and the street was full of families walking, children playing and people sitting outside cafes. It felt safe and friendly, and the air was cleaner. I believe more people would visit the shops if they could walk freely."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "I see the benefits, but I am worried about shop owners. Many customers drive from villages nearby, and some of them are older people who cannot walk far. If they cannot park close to the shops, they may go to the supermarket on the edge of town instead. My cousin has a bakery on the main street, and Saturday is his busiest day. He says a closed street could cost him a third of his sales."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "That is a fair point, B. Maybe we can find a middle way. We could close the street only from ten in the morning until four, and provide a free shuttle bus from the car park for those who need help. We could also start with one Saturday a month as a trial. If shops lose money, we can stop. If they gain visitors, we can do it more often. The important thing is to talk to the traders before we decide."
+            },
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "I like the trial idea. It lets us collect real numbers instead of arguing about guesses. And the shuttle bus answers the worry about older customers."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "Yes, as long as the council pays for the bus and listens to the shop owners. If that happens, I would support a trial. But I want it reviewed after three months."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "Agreed. A short trial, a free shuttle, and a review. Let us suggest this to the council."
+            }
+          ],
+          "answer": "The group discussed closing the main street to cars on Saturdays. A said it would make the town safer, cleaner and friendlier, and bring more shoppers. B argued that shop owners and older customers might lose out. C suggested a trial one Saturday a month with a free shuttle bus. Overall, they agreed to try it and review the results after three months.",
+          "timeLimitSec": 120
+        },
+        {
+          "id": "w06-sgd-02",
+          "prompt": "Listen to the discussion, then summarise what each speaker said.",
+          "speakers": [
+            {
+              "name": "A",
+              "voice": "m",
+              "text": "Welcome, everyone. Our topic is whether care homes should allow residents to keep pets. I believe they should. My grandmother lived in a home where a small dog visited every week, and she smiled more on those days than any other. Animals give comfort, and they help people who feel lonely or anxious. I think residents deserve that joy."
+            },
+            {
+              "name": "B",
+              "voice": "f",
+              "text": "I agree that pets can help, but I see practical problems. Some residents are allergic, and others are frightened of animals. Staff already have a heavy workload, so who would feed the animal, clean up after it and take it to the vet? If a resident can no longer look after a pet, the home must take responsibility. That could be expensive and stressful for the team."
+            },
+            {
+              "name": "C",
+              "voice": "m",
+              "text": "Those are real concerns, B. Perhaps the answer is not to have pets living in the home, but to arrange regular visits. Many charities bring trained, friendly dogs and cats to care homes. The visits can be on a fixed day, away from residents who do not want contact. Staff do not need to look after the animals, and everyone can choose whether to join."
+            },
+            {
+              "name": "A",
+              "voice": "m",
+              "text": "There is also a cost to doing nothing. Many people say lonely residents become quiet and stop joining activities. In some homes I have seen, a single visit from a friendly animal made a whole room start talking and laughing. That kind of change is hard to measure, but staff notice it straight away."
+            },
+            {
+              "name": "B",
+              "voice": "f",
+              "text": "I do notice that too, A, and I do not want to sound negative. My concern is only about safety and fairness. Animals can scratch, bite or carry germs, and a home must follow hygiene rules. Also, one resident's joy must not become another resident's fear."
+            },
+            {
+              "name": "C",
+              "voice": "m",
+              "text": "Exactly, which is why a clear policy matters. The home can ask a vet to check each animal, keep a list of residents who want to join, and ask visitors to wash their hands afterwards. A written plan protects residents, staff and the animals."
+            },
+            {
+              "name": "A",
+              "voice": "m",
+              "text": "That is a sensible compromise. My grandmother loved her visits, and nobody was forced to take part."
+            },
+            {
+              "name": "B",
+              "voice": "f",
+              "text": "I could support it if the animals are trained and checked by a vet, and if there is a quiet room for residents who prefer to avoid them."
+            },
+            {
+              "name": "C",
+              "voice": "m",
+              "text": "Then we agree: scheduled visits with trained animals, and a choice for each resident."
+            }
+          ],
+          "answer": "The speakers discussed pets in care homes. A said pets bring comfort and reduce loneliness. B was concerned about allergies, fear of animals and extra work for staff. C suggested regular visits by trained animals instead of living pets. Overall, they agreed that scheduled visits with a quiet space for those who prefer to avoid them is the best solution.",
+          "timeLimitSec": 120
+        },
+        {
+          "id": "w06-sgd-03",
+          "prompt": "Listen to the discussion, then summarise what each speaker said.",
+          "speakers": [
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "Good afternoon. We are talking about whether employees should be allowed to work a four-day week. I am in favour. A friend of mine tried it and said she felt rested, ill days went down, and she did better work in four days than she used to in five. Longer weekends also give people time for family, health and learning."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "I understand why it is popular, but not every job can work like that. In hospitals, shops and care homes, someone must be there every day. If staff work four days, employers must hire more people, and that costs money. In my factory, we had a trial and the machines still had to run on the fifth day, so the schedule became complicated."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "I think the answer depends on the type of work. Office jobs may adapt easily, and companies that tried it reported higher energy and fewer people leaving. For shift work, perhaps employers can offer shorter days or flexible rosters instead. The main idea is to give people better balance without lowering the service."
+            },
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "I would add that happier staff also matter. When people have an extra day off, they come back more motivated, and fewer of them quit. For employers, training new workers is expensive, so keeping good staff can actually save money."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "That could be true in an office, A, but customers do not always accept it. If a shop closes one day a week, some customers will go elsewhere. We would need to explain the change clearly and make sure opening hours still suit them."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "A fair way could be for teams to share the days off. One group could rest on Monday and another on Friday, so the business stays open. Several employers have tried this successfully, and it also lets workers choose a pattern that fits their family life."
+            },
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "That is true. A four-day week should not be forced on everyone. It could be an option where it works well."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "I would agree to that. Let companies run careful trials and share the results. If productivity stays the same, I would be happy to see it grow."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "So the conclusion is: try it where practical, find flexible options elsewhere, and measure the results."
+            }
+          ],
+          "answer": "The group discussed a four-day working week. A supported it because workers feel rested and healthier. B said some jobs, such as hospitals and factories, need staff every day and extra hiring costs money. C suggested it depends on the job, with flexible rosters for shift work. Overall, they agreed companies should try it carefully and measure the results.",
+          "timeLimitSec": 120
+        },
+        {
+          "id": "w06-sgd-04",
+          "prompt": "Listen to the discussion, then summarise what each speaker said.",
+          "speakers": [
+            {
+              "name": "A",
+              "voice": "m",
+              "text": "Today's question is whether children under twelve should have their own smartphones. My view is that they should not. A young child can find unsuitable videos or talk to strangers online, and parents cannot always watch. Phones also affect sleep and concentration. I would prefer a basic phone for calling home and nothing more."
+            },
+            {
+              "name": "B",
+              "voice": "f",
+              "text": "I partly agree, but I think a complete ban is unrealistic. Many children walk to school alone, and a phone lets them contact parents quickly if there is a problem. Also, if every friend has a phone, a child without one may feel left out. What matters is how the phone is used, not only the age."
+            },
+            {
+              "name": "C",
+              "voice": "m",
+              "text": "I think families need clear rules. Parents can set limits on screen time, install filters and keep phones out of bedrooms at night. They can also talk to children about online safety. Schools can help by teaching these skills in lessons, because many parents are not confident with technology themselves."
+            },
+            {
+              "name": "A",
+              "voice": "m",
+              "text": "I should add that I am not against technology at all. My niece uses a tablet for reading and drawing and she loves it. My worry is that a phone in a pocket is always there, with notifications at night and endless videos that are made to keep children watching."
+            },
+            {
+              "name": "B",
+              "voice": "f",
+              "text": "I hear that, and it is true for some children. But others use their phones to call grandparents who live abroad, which is very precious for families. Taking this away completely may hurt their relationships, so I would prefer limits to a ban."
+            },
+            {
+              "name": "C",
+              "voice": "m",
+              "text": "Perhaps we can use a step-by-step approach. A child could first have a phone that only calls and sends messages to family. After a year, if they follow the rules, they could try a few approved apps. This shows responsibility and gives parents time to adjust."
+            },
+            {
+              "name": "A",
+              "voice": "m",
+              "text": "Rules and education would reduce my worries. I would still start with a simple phone."
+            },
+            {
+              "name": "B",
+              "voice": "f",
+              "text": "A simple phone first and a smartphone later, with rules, seems like a fair step."
+            },
+            {
+              "name": "C",
+              "voice": "m",
+              "text": "Then let us say: start simple, set clear rules, and teach online safety."
+            }
+          ],
+          "answer": "The speakers discussed smartphones for children under twelve. A opposed them because of unsuitable content and effects on sleep. B said phones help with safety and friendships, so a ban is unrealistic. C said families need rules, filters and online safety lessons. Overall, they agreed to begin with a simple phone, set clear rules and teach online safety.",
+          "timeLimitSec": 120
+        },
+        {
+          "id": "w06-sgd-05",
+          "prompt": "Listen to the discussion, then summarise what each speaker said.",
+          "speakers": [
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "Welcome. We are discussing whether the government should pay for free English classes for new residents. I strongly think yes. When people can speak English, they find better jobs, talk to doctors and make friends. It helps them and their communities. Many newcomers work long hours and cannot afford private courses."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "I agree that language is very important, but I worry about the cost. Classes need teachers, rooms and materials, and the money must come from taxes. Perhaps learners could pay a small fee, or employers could share the cost since they benefit from workers who communicate well."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "I like the idea of employers helping. Some companies already offer lessons during working hours. However, small businesses may not manage it, so the government should still support them. Evening and online classes would also help people with shifts. If the classes are free, more people will attend and they will stay for longer."
+            },
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "I want to add that learning English also helps with safety. Someone who can read a warning sign, understand a doctor or call an ambulance in an emergency is much safer. This benefits the whole community, not only the learner."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "I do not disagree, A. My point is that the scheme must last. If it depends on one-year funding, people may start a course and then find it cancelled. A stable plan with clear levels, from beginner to advanced, would give learners confidence."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "I would also like volunteers to be part of it. Local people can run conversation groups in cafes or libraries, which lets learners practise real speaking for free. This does not replace proper classes, but it adds friendly support at very low cost."
+            },
+            {
+              "name": "A",
+              "voice": "f",
+              "text": "Yes, free classes mean nobody has to choose between rent and learning."
+            },
+            {
+              "name": "B",
+              "voice": "m",
+              "text": "I could support it if employers contribute where possible, and the classes are checked for quality."
+            },
+            {
+              "name": "C",
+              "voice": "f",
+              "text": "So we agree: government funding, employer help, and flexible timetables."
+            }
+          ],
+          "answer": "The group discussed free English classes for new residents. A said language helps people find jobs and join their communities. B worried about the cost and suggested small fees or help from employers. C proposed employer support, government funding for small businesses, and flexible evening or online classes. Overall, they agreed on shared funding and flexible timetables.",
+          "timeLimitSec": 120
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w06-sgd-q1",
+          "type": "mcq",
+          "q": {
+            "te": "SGD లో speak time?",
+            "en": "How long do you speak in Summarize Group Discussion?"
+          },
+          "options": [
+            "40 s",
+            "1 min",
+            "2 min",
+            "3 min"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "10 s prepare, 2 min speak.",
+            "en": "10 s prepare, 2 minutes to speak."
+          }
+        },
+        {
+          "id": "w06-sgd-q2",
+          "type": "mcq",
+          "q": {
+            "te": "SGD ఎప్పుడు add అయింది?",
+            "en": "When was SGD added?"
+          },
+          "options": [
+            "2019",
+            "2022",
+            "Aug 2025",
+            "It is not a task"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Aug 2025.",
+            "en": "August 2025."
+          }
+        },
+        {
+          "id": "w06-sgd-q3",
+          "type": "mcq",
+          "q": {
+            "te": "Audio length?",
+            "en": "How long is the audio?"
+          },
+          "options": [
+            "Up to ~3 min",
+            "5 s",
+            "10 min",
+            "30 min"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "సుమారు 3 నిమిషాల వరకు.",
+            "en": "Up to about 3 minutes."
+          }
+        },
+        {
+          "id": "w06-sgd-q4",
+          "type": "mcq",
+          "q": {
+            "te": "Traits?",
+            "en": "Which traits are scored?"
+          },
+          "options": [
+            "Content, oral fluency, pronunciation",
+            "Spelling and grammar",
+            "Form only",
+            "Only vocabulary"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Speaking traits.",
+            "en": "The speaking traits."
+          }
+        },
+        {
+          "id": "w06-sgd-q5",
+          "type": "order",
+          "q": {
+            "te": "Order.",
+            "en": "Put the summary in order."
+          },
+          "options": [
+            "C suggested...",
+            "Overall, they agreed...",
+            "A said...",
+            "B argued..."
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "why": {
+            "te": "A, B, C, Overall.",
+            "en": "A, B, C, Overall."
+          }
+        },
+        {
+          "id": "w06-sgd-q6",
+          "type": "mcq",
+          "q": {
+            "te": "Content అంటే?",
+            "en": "What does content mean here?"
+          },
+          "options": [
+            "Main point of each speaker",
+            "Only the first speaker",
+            "Your opinion",
+            "Copying every word"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "ప్రతి speaker main point.",
+            "en": "Each speaker's main point."
+          }
+        },
+        {
+          "id": "w06-sgd-q7",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06-answer-short-question",
+      "taskType": "answer_short_question",
+      "skill": "listening",
+      "title": {
+        "te": "Answer Short Question: చిన్న సమాధానం",
+        "en": "Answer Short Question"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Answer Short Question: ఒక్క word లేదా చిన్న phrase. Right లేదా wrong మాత్రమే. ఇది Listening లో లెక్కలోకి వస్తుంది.",
+          "en": "Answer with one word or a short phrase. It is scored right or wrong, and it counts toward Listening."
+        },
+        {
+          "kind": "explain",
+          "te": "Fluency, pronunciation కి marks లేవు. స్పష్టంగా ఒక్క word చెప్పు. వాక్యం అవసరం లేదు.",
+          "en": "No marks for fluency or pronunciation here. Say one clear word. No sentence needed."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "0_9ErF6aBvs",
+          "start": 0,
+          "end": 416,
+          "title": "PTE Answer Short Questions Strategy (2026 Guide)",
+          "channel": "Sandeep The PTE Master!",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "QRkZWkhgCps",
+          "start": 0,
+          "end": 113,
+          "title": "PTE | Speaking | Answer Short Question (2026)",
+          "channel": "Milestone Study",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. Question విను 2. Key word పట్టుకో 3. ఒక్క word లో చెప్పు.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. Hear the question 2. Catch the key word 3. Answer in one word.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "Hear: What do you call a place where you borrow books?",
+            "Key word: borrow books",
+            "Answer: library"
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "తెలియకపోతే guess చేయి. ఖాళీ వదలకు. తెలిసినదే చాలా, నా తెలివైన విద్యార్థి.",
+          "en": "Not sure? Guess. Never stay silent. You know more than you think, clever student."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w06-asq-01",
+          "audioText": "What do you call a place where you borrow books?",
+          "answer": "library",
+          "timeLimitSec": 10
+        },
+        {
+          "id": "w06-asq-02",
+          "audioText": "Which part of the body do you use to hear?",
+          "answer": "ear",
+          "timeLimitSec": 10
+        },
+        {
+          "id": "w06-asq-03",
+          "audioText": "What do you call a doctor who looks after your teeth?",
+          "answer": "dentist",
+          "timeLimitSec": 10
+        },
+        {
+          "id": "w06-asq-04",
+          "audioText": "Is the sun a planet or a star?",
+          "answer": "star",
+          "timeLimitSec": 10
+        },
+        {
+          "id": "w06-asq-05",
+          "audioText": "What do you wear on your feet inside shoes?",
+          "answer": "socks",
+          "timeLimitSec": 10
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w06-asq-q1",
+          "type": "mcq",
+          "q": {
+            "te": "ASQ ఎలా score అవుతుంది?",
+            "en": "How is Answer Short Question scored?"
+          },
+          "options": [
+            "Right or wrong",
+            "By fluency",
+            "By pronunciation",
+            "By length"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Right లేదా wrong.",
+            "en": "Right or wrong."
+          }
+        },
+        {
+          "id": "w06-asq-q2",
+          "type": "mcq",
+          "q": {
+            "te": "ఎంత పొడవు answer?",
+            "en": "How long should the answer be?"
+          },
+          "options": [
+            "One word or short phrase",
+            "Three sentences",
+            "One minute",
+            "One paragraph"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "ఒక్క word.",
+            "en": "One word or a short phrase."
+          }
+        },
+        {
+          "id": "w06-asq-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ skill కి count అవుతుంది?",
+            "en": "Which skill does it count toward?"
+          },
+          "options": [
+            "Listening",
+            "Writing",
+            "Reading",
+            "Grammar"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Listening.",
+            "en": "Listening."
+          }
+        },
+        {
+          "id": "w06-asq-q4",
+          "type": "mcq",
+          "q": {
+            "te": "'What do we use to cut paper?' సరైన answer?",
+            "en": "'What do we use to cut paper?' Best answer?"
+          },
+          "options": [
+            "Scissors",
+            "Scissor, sorry, I think",
+            "I am not sure",
+            "Paper"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "ఒక్క word: scissors.",
+            "en": "One word: scissors."
+          }
+        },
+        {
+          "id": "w06-asq-q5",
+          "type": "mcq",
+          "q": {
+            "te": "తెలియకపోతే?",
+            "en": "You do not know. What next?"
+          },
+          "options": [
+            "Stay silent",
+            "Guess one word",
+            "Say sorry",
+            "Ask for repeat"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Guess చేయి.",
+            "en": "Guess."
+          }
+        },
+        {
+          "id": "w06-asq-q6",
+          "type": "fill",
+          "q": {
+            "te": "'Which season comes after summer?' (autumn/fall)",
+            "en": "Which season comes after summer in the UK? (one word)"
+          },
+          "answer": "autumn",
+          "why": {
+            "te": "Answer: autumn.",
+            "en": "Answer: autumn."
+          }
+        },
+        {
+          "id": "w06-asq-q7",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    }
+  ]
+}

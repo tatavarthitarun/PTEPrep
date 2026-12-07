@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const out = join(root, 'functions', 'src', 'shared');
 mkdirSync(out, { recursive: true });
-for (const f of ['prompts.js', 'progress.js']) cpSync(join(root, 'src', 'lib', f), join(out, f));
+for (const f of ['prompts.js', 'progress.js', 'chart.js']) cpSync(join(root, 'src', 'lib', f), join(out, f));
 const src = readFileSync(join(root, 'src', 'lib', 'ai.js'), 'utf8');
 const grab = (name) => {
   const m = src.match(new RegExp(`export const ${name} = '([^']+)'`));

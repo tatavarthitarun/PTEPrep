@@ -17,7 +17,7 @@ One file per week: `content/weeks/week-NN.json`. Plus `content/diagnostic.json`.
         { "kind": "explain",  "te": "...", "en": "..." },
         { "kind": "video",    "youtubeId": "xxxxxxxxxxx", "start": 130, "end": 500,
           "title": "...", "channel": "...", "verified": "2026-12-07" },
-        { "kind": "template", "te": "...", "en": "...", "example": ["chunk 1", "chunk 2"] },
+        { "kind": "template", "te": "...", "en": "...", "example": ["chunk 1", "chunk 2"] },  // a STRUCTURE card: 3–5 step plan + one example from the lesson's own item; no reusable filler sentences
         { "kind": "tip",      "te": "...", "en": "..." }     // Arjun's one-liner
       ],
       "practice": [                       // 3–5 original items, AI-marked
@@ -39,3 +39,15 @@ Rules
 - Telugu is natural spoken Telugu (Telugu script, English exam words kept in English), not literal translation.
 - Video: only ids confirmed live via `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>&format=json`; record `verified` date. Prefer clear beginner-friendly English with an Indian/neutral accent.
 - Quiz types: `mcq`, `order` (answer = correct index order), `fill` (answer = string, case-insensitive).
+
+## Task-specific practice fields (weeks 3–8)
+
+- `describe_image`: `"chart": { "type": "bar"|"line"|"pie"|"table"|"process", "title": "...", "labels": ["..."], "values": [n], "unit": "%", "steps": ["..."] }` — the app draws it as SVG. `timeLimitSec` 40 (25 s prep shown separately).
+- `respond_to_situation`: `prompt` = the situation (≈60 words, shown and read aloud), `timeLimitSec` 40.
+- `retell_lecture`: `audioText` = 60–90 s lecture script (≈150–200 words), `timeLimitSec` 40.
+- `summarize_group_discussion`: `"speakers": [{ "name": "A", "voice": "f"|"m", "text": "..." }]` (3 speakers, ≈2–3 min total), `timeLimitSec` 120.
+- `answer_short_question`: `audioText` = question, `answer` = one word/short phrase (string or array of accepted answers), `timeLimitSec` 10.
+- `write_from_dictation`: `audioText` = 8–14 word sentence, `answer` = same sentence.
+- `summarize_written_text`: `prompt` = 200–300 word passage; `answer` = model one-sentence summary (≤ 75 words).
+- `write_essay`: `prompt` = essay question; `answer` = 200–300 word model essay; `timeLimitSec` 1200.
+- `summarize_spoken_text`: `audioText` = 60–90 s lecture script; `answer` = 50–70 word model summary; `timeLimitSec` 600.

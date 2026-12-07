@@ -6,6 +6,11 @@ export const MAX_RECORD_SEC = {
   read_aloud: 40, repeat_sentence: 15, describe_image: 40, respond_to_situation: 40, retell_lecture: 40,
   summarize_group_discussion: 120, answer_short_question: 10, chat: 30,
 };
+/** Visible prep countdown (seconds) before recording starts, per task. 0 = none. */
+export const PREP_SEC = { describe_image: 25, respond_to_situation: 10, retell_lecture: 10, summarize_group_discussion: 10, answer_short_question: 0 };
+export const prepSec = (taskType) => PREP_SEC[taskType] ?? 0;
+/** Soft timers for typed tasks (seconds); the learner is warned, never cut off. */
+export const WRITE_TIMER_SEC = { summarize_written_text: 600, write_essay: 1200, summarize_spoken_text: 600 };
 export const maxRecordSec = (taskType) => MAX_RECORD_SEC[taskType] ?? 40;
 
 /** usage = {marks, chats} for one local date. Returns {ok, usage}: usage with the kind incremented, or unchanged when capped. */

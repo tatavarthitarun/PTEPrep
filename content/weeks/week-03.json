@@ -1,0 +1,563 @@
+{
+  "week": 3,
+  "title": {
+    "te": "Speaking II: Describe Image మరియు Respond to a Situation",
+    "en": "Speaking II"
+  },
+  "unlockAt": 0.7,
+  "lessons": [
+    {
+      "id": "w03-describe-image",
+      "taskType": "describe_image",
+      "skill": "speaking",
+      "title": {
+        "te": "Describe Image: చిత్రం చెప్పు",
+        "en": "Describe Image"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Describe Image లో marks: content, oral fluency, pronunciation. Content అంటే main features, relationships, చివర conclusion. మూడూ లెక్కలోకి వస్తాయి.",
+          "en": "Describe Image is scored on content (main features, how they relate, a conclusion), oral fluency and pronunciation. All three count."
+        },
+        {
+          "kind": "explain",
+          "te": "25 సెకన్లు చూసి plan చేయి, 40 సెకన్లు మాట్లాడు. Speaking marks లో దాదాపు 31% ఇదే. Title చూడు, highest, lowest వెతుకు.",
+          "en": "You get 25 seconds to prepare and 40 to speak. This task is about 31% of Speaking. Read the title, find the highest and the lowest."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "8GGuW0rzjDA",
+          "start": 188,
+          "end": 570,
+          "title": "PTE Describe Image 2026: Stop Using Templates (Do This)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "DOfST9mC34k",
+          "start": 0,
+          "end": 51,
+          "title": "PTE Describe Image: A 3-Step Strategy for Your Response",
+          "channel": "E2 PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. ఇది ఏంటి (type + topic) 2. అతి పెద్దది, number తో 3. అతి చిన్నది లేదా contrast, number తో 4. ఒక trend లేదా comparison 5. ఒక్క line takeaway.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. What it is (type + topic) 2. The biggest thing, with a number 3. The smallest, or a contrast, with a number 4. One trend or comparison 5. A one-line takeaway.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "The bar chart shows how many cups of tea a care home cafe sold from Monday to Friday.",
+            "The highest is Thursday at 50 cups.",
+            "The lowest is Wednesday at 25 cups.",
+            "Monday and Friday are in the middle.",
+            "Overall, sales go up and down during the week, and Thursday is the busiest day."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "ప్రతి image కి structure ఒకటే, మాటలు నీవే. 40 సెకన్లు నిండే వరకు మాట్లాడు. నువ్వు చేయగలవు.",
+          "en": "Same plan every image, but your own words. Keep talking for the full 40 seconds. You can do this."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w03-di-01",
+          "prompt": "Describe this image.",
+          "chart": {
+            "type": "bar",
+            "title": "Cups of tea sold at a care home cafe",
+            "labels": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri"
+            ],
+            "values": [
+              30,
+              45,
+              25,
+              50,
+              40
+            ],
+            "unit": "cups"
+          },
+          "answer": "The bar chart shows how many cups of tea a care home cafe sold from Monday to Friday. The highest is Thursday at 50 cups. The lowest is Wednesday at 25 cups. Monday and Friday are in the middle. Overall, sales go up and down during the week, and Thursday is the busiest day.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-di-02",
+          "prompt": "Describe this image.",
+          "chart": {
+            "type": "line",
+            "title": "Number of patients seen at a local clinic",
+            "labels": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023"
+            ],
+            "values": [
+              400,
+              300,
+              350,
+              450,
+              520
+            ],
+            "unit": "patients"
+          },
+          "answer": "The line graph shows the number of patients seen at a local clinic from 2019 to 2023. It falls from 400 to 300 in 2020, then rises each year and reaches 520 in 2023. The lowest point is 2020. Overall, the clinic is busier now than before.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-di-03",
+          "prompt": "Describe this image.",
+          "chart": {
+            "type": "pie",
+            "title": "How a care worker spends a shift",
+            "labels": [
+              "Personal care",
+              "Meals and drinks",
+              "Paperwork",
+              "Talking and company"
+            ],
+            "values": [
+              40,
+              25,
+              15,
+              20
+            ],
+            "unit": "%"
+          },
+          "answer": "The pie chart shows how a care worker spends a shift. The biggest part is personal care at 40 percent. The smallest part is paperwork at 15 percent. Meals and drinks take 25 percent and talking takes 20 percent. Overall, most of the shift is spent directly helping people.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-di-04",
+          "prompt": "Describe this image.",
+          "chart": {
+            "type": "table",
+            "title": "Journey time to the city centre",
+            "labels": [
+              "Bus",
+              "Train",
+              "Bicycle",
+              "Walking"
+            ],
+            "values": [
+              40,
+              25,
+              30,
+              70
+            ],
+            "unit": "minutes"
+          },
+          "answer": "The table shows how long the journey to the city centre takes by four methods. The longest is walking at 70 minutes. The shortest is the train at 25 minutes. The bus takes 40 minutes and the bicycle takes 30. Overall, the train is the fastest way to travel.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-di-05",
+          "prompt": "Describe this image.",
+          "chart": {
+            "type": "process",
+            "title": "How to wash your hands",
+            "steps": [
+              "Wet hands with water",
+              "Add soap",
+              "Rub for 20 seconds",
+              "Rinse well",
+              "Dry with a clean towel"
+            ]
+          },
+          "answer": "The diagram shows the process of washing your hands. There are five steps. First, wet your hands. Next, add soap and rub for twenty seconds. After that, rinse well. Finally, dry with a clean towel. Overall, it is a simple process that helps stop germs spreading.",
+          "timeLimitSec": 40
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w03-di-q1",
+          "type": "mcq",
+          "q": {
+            "te": "Describe Image లో ఎన్ని సెకన్లు prepare చేస్తావు?",
+            "en": "How many seconds do you get to prepare in Describe Image?"
+          },
+          "options": [
+            "10",
+            "25",
+            "40",
+            "60"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "25 సెకన్లు prepare, 40 సెకన్లు speak.",
+            "en": "25 seconds to prepare, 40 seconds to speak."
+          }
+        },
+        {
+          "id": "w03-di-q2",
+          "type": "mcq",
+          "q": {
+            "te": "Describe Image trait కానిది ఏది?",
+            "en": "Which is NOT a Describe Image trait?"
+          },
+          "options": [
+            "Content",
+            "Oral fluency",
+            "Pronunciation",
+            "Spelling"
+          ],
+          "answer": 3,
+          "why": {
+            "te": "Speaking tasks లో spelling లేదు. Content, fluency, pronunciation మాత్రమే.",
+            "en": "Spelling is not scored in speaking. It is content, fluency and pronunciation."
+          }
+        },
+        {
+          "id": "w03-di-q3",
+          "type": "mcq",
+          "q": {
+            "te": "Content లో ఏమి చెప్పాలి?",
+            "en": "What should your content include?"
+          },
+          "options": [
+            "Only the title",
+            "Main features, how they relate, and a conclusion",
+            "Your own life story",
+            "Every single number"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Main points, relationships, conclusion చెప్పు. ప్రతి number అవసరం లేదు.",
+            "en": "Give the main features, relationships and a conclusion. You do not need every number."
+          }
+        },
+        {
+          "id": "w03-di-q4",
+          "type": "mcq",
+          "q": {
+            "te": "Image లో ఒక word తెలియకపోతే?",
+            "en": "You do not know one word in the image. What now?"
+          },
+          "options": [
+            "Stop and restart",
+            "Stay silent",
+            "Skip it and keep talking",
+            "Say sorry"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "ఆగితే fluency పోతుంది. ముందుకు వెళ్ళు.",
+            "en": "Stopping hurts fluency. Keep going."
+          }
+        },
+        {
+          "id": "w03-di-q5",
+          "type": "order",
+          "q": {
+            "te": "Describe Image steps సరైన order లో పెట్టు.",
+            "en": "Put the Describe Image steps in order."
+          },
+          "options": [
+            "One-line takeaway",
+            "What it is (type + topic)",
+            "Smallest, or a contrast, with a number",
+            "Biggest thing, with a number"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "why": {
+            "te": "ఏంటి, పెద్దది, చిన్నది, takeaway.",
+            "en": "What it is, biggest, smallest, takeaway."
+          }
+        },
+        {
+          "id": "w03-di-q6",
+          "type": "fill",
+          "q": {
+            "te": "Describe Image లో చివరగా ఏమి చెప్పాలి? ఒక్క పదం: one-line ___ .",
+            "en": "What do you finish with? One word: a one-line ___ ."
+          },
+          "answer": "takeaway",
+          "why": {
+            "te": "చివర ఒక్క line లో నీ సొంత conclusion.",
+            "en": "End with your own one-line takeaway."
+          }
+        },
+        {
+          "id": "w03-di-q7",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03-respond-to-situation",
+      "taskType": "respond_to_situation",
+      "skill": "speaking",
+      "title": {
+        "te": "Respond to a Situation: సందర్భానికి సమాధానం",
+        "en": "Respond to a Situation"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Respond to a Situation: 60 words situation వింటావు/చదువుతావు. 10 సెకన్లు prepare, 40 సెకన్లు మాట్లాడతావు. ఇది Aug 2025 లో వచ్చిన కొత్త task.",
+          "en": "You get a situation of about 60 words, 10 seconds to prepare and 40 seconds to speak. It is a new task, added in Aug 2025."
+        },
+        {
+          "kind": "explain",
+          "te": "Marks: content (situation కి సరైన, పూర్తి reply), oral fluency, pronunciation. Polite గా, natural గా మాట్లాడు.",
+          "en": "Scored on content (an appropriate, complete reply), oral fluency and pronunciation. Sound polite and natural."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "wD2hXM4V07c",
+          "start": 89,
+          "end": 400,
+          "title": "PTE Respond to a Situation 2026 | New Method (No Template)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "pXvzjslK7lc",
+          "start": 0,
+          "end": 480,
+          "title": "PTE Speaking Respond to a Situation — Do THIS and Score High!",
+          "channel": "E2 PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. ఆ వ్యక్తిని పలకరించు 2. వాళ్ళ సమస్యను నీ మాటల్లో చెప్పు 3. నువ్వు చేసే 1-2 specific పనులు 4. politely ముగించు.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. Address the person 2. Show you understood their exact problem 3. Say 1-2 specific things you will do 4. Close politely.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "Hello, thank you for calling and telling me.",
+            "I understand you are worried about your mother.",
+            "I will tell the nurse today, and I will make sure she rests and drinks enough water.",
+            "I will also write it in her care notes.",
+            "Please call me if you notice anything else.",
+            "Thank you."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "Care work లో నువ్వు రోజూ ఇలాగే మాట్లాడతావు. ఇది నీకు కొత్త కాదు. Kind గా, clearly చెప్పు.",
+          "en": "You do this every day at work. Just speak kindly and clearly. Easy for you, honestly."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w03-rs-01",
+          "prompt": "You are a care worker. Mrs Patel's daughter calls and says her mother seems very tired this week. She asks what you can do. Reply to her, explain what you will do, and be polite.",
+          "answer": "Hello, thank you for calling and telling me. I understand you are worried about your mother. I will tell the nurse today, and I will make sure she rests and drinks enough water. I will also write it in her care notes. Please call me if you notice anything else. Thank you.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-rs-02",
+          "prompt": "You are working a shift. A colleague asks you to swap your Saturday shift because she has a family event. You already have plans. Reply politely and suggest a different solution.",
+          "answer": "Hi, thanks for asking me. I understand the family event is important to you. Sadly, I cannot work Saturday because I have plans. Could you ask Priya, or I can take your Sunday shift instead. Please tell me if that helps. Thank you.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-rs-03",
+          "prompt": "Your manager says the care home needs staff to arrive ten minutes early for handover meetings. You live far away and the bus is often late. Explain your problem and suggest a solution.",
+          "answer": "Hello, thank you for explaining this. I understand handover is very important. My bus is sometimes late, so I may arrive just on time. I can take an earlier bus every day to make sure I am early. I will also message you if there is a delay. Thank you for understanding.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-rs-04",
+          "prompt": "You are at a pharmacy. The pharmacist says the medicine for your neighbour is not ready and will take two days. Your neighbour needs it tomorrow. Ask for help politely.",
+          "answer": "Hello, thank you for letting me know. I understand it takes time to prepare. However, my neighbour needs this medicine tomorrow. Could you check if another pharmacy has it, or can you make it a priority? Please call me when it is ready. Thank you very much.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w03-rs-05",
+          "prompt": "A new care worker joins your team and feels nervous on her first day. Your manager asks you to welcome her and help her feel comfortable. Say what you would say to her.",
+          "answer": "Hello, welcome to the team. I understand the first day can feel stressful. Do not worry, I will show you around and sit with you at lunch. You can ask me anything at any time. We are happy you are here. Please tell me if you need help with anything.",
+          "timeLimitSec": 40
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w03-rs-q1",
+          "type": "mcq",
+          "q": {
+            "te": "Respond to a Situation లో speak time ఎంత?",
+            "en": "How long do you speak in Respond to a Situation?"
+          },
+          "options": [
+            "20 s",
+            "30 s",
+            "40 s",
+            "2 min"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "10 s prepare, 40 s speak.",
+            "en": "10 seconds to prepare, 40 seconds to speak."
+          }
+        },
+        {
+          "id": "w03-rs-q2",
+          "type": "mcq",
+          "q": {
+            "te": "Situation దాదాపు ఎన్ని words?",
+            "en": "About how long is the situation?"
+          },
+          "options": [
+            "10 words",
+            "60 words",
+            "200 words",
+            "1 minute audio only"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "సుమారు 60 words.",
+            "en": "About 60 words."
+          }
+        },
+        {
+          "id": "w03-rs-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ traits లెక్కలోకి వస్తాయి?",
+            "en": "Which traits are scored?"
+          },
+          "options": [
+            "Content, oral fluency, pronunciation",
+            "Spelling and grammar",
+            "Form only",
+            "Vocabulary only"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Speaking task: content, fluency, pronunciation.",
+            "en": "A speaking task: content, fluency, pronunciation."
+          }
+        },
+        {
+          "id": "w03-rs-q4",
+          "type": "order",
+          "q": {
+            "te": "సరైన order లో పెట్టు.",
+            "en": "Put the four steps in order."
+          },
+          "options": [
+            "Solution",
+            "Greet",
+            "Polite close",
+            "Acknowledge"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "why": {
+            "te": "Greet, acknowledge, solution, close.",
+            "en": "Greet, acknowledge, solution, close."
+          }
+        },
+        {
+          "id": "w03-rs-q5",
+          "type": "mcq",
+          "q": {
+            "te": "'I understand that you are worried' ఏ step?",
+            "en": "'I understand that you are worried' is which step?"
+          },
+          "options": [
+            "Greet",
+            "Acknowledge",
+            "Solution",
+            "Close"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "ఇది feeling ని acknowledge చేస్తుంది.",
+            "en": "It acknowledges the person's feeling."
+          }
+        },
+        {
+          "id": "w03-rs-q6",
+          "type": "mcq",
+          "q": {
+            "te": "తప్పు చేసావు, మధ్యలో ఆగి మళ్ళీ మొదలు పెట్టాలా?",
+            "en": "You made a small mistake. Restart the answer?"
+          },
+          "options": [
+            "Yes, always",
+            "No, keep going",
+            "Only if silent",
+            "Say sorry twice"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Restart అంటే fluency తగ్గుతుంది.",
+            "en": "Restarting lowers fluency. Keep going."
+          }
+        },
+        {
+          "id": "w03-rs-q7",
+          "type": "mcq",
+          "q": {
+            "te": "Respond to a Situation లో ఏది మంచిది?",
+            "en": "Which is better in Respond to a Situation?"
+          },
+          "options": [
+            "Reuse the same reply for every situation",
+            "Name the exact problem and give specific actions",
+            "Stay silent until you remember a script",
+            "Only say thank you"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Situation లోని details వాడు. అదే content marks.",
+            "en": "Use the details of the situation; that is what earns content marks."
+          }
+        },
+        {
+          "id": "w03-rs-q8",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    }
+  ]
+}

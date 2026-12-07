@@ -1,0 +1,488 @@
+{
+  "week": 5,
+  "title": {
+    "te": "Writing II: Essay మరియు Summarize Spoken Text",
+    "en": "Writing II"
+  },
+  "unlockAt": 0.7,
+  "lessons": [
+    {
+      "id": "w05-write-essay",
+      "taskType": "write_essay",
+      "skill": "writing",
+      "title": {
+        "te": "Essay: 20 నిమిషాల essay",
+        "en": "Write Essay"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Essay: 20 నిమిషాలు. 200-300 words తో full marks (120-199 లేదా 301-380 అయితే partial). ఇది form trait.",
+          "en": "Essay: 20 minutes. 200-300 words earns full form marks; 120-199 or 301-380 is partial."
+        },
+        {
+          "kind": "explain",
+          "te": "Traits: content, form, development-structure-coherence, grammar, general linguistic range, vocabulary, spelling. ఏడూ లెక్కలోకి వస్తాయి.",
+          "en": "Seven traits: content, form, development/structure/coherence, grammar, general linguistic range, vocabulary and spelling."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "dJ2Zjy89zWw",
+          "start": 204,
+          "end": 640,
+          "title": "PTE Essay Writing Masterclass 2026 (Updated)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "HYmAbmFtsho",
+          "start": 943,
+          "end": 1343,
+          "title": "PTE Writing Masterclass 2026 - 90 in 20 Minutes (Tips & Templates)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. Intro: topic + నీ opinion 2. Body 1: ఒక reason + నీ example 3. Body 2: ఇంకో reason + result 4. Conclusion: ఒక్క line లో నీ stand.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. Intro: the topic and your opinion 2. Body 1: one reason with your own example 3. Body 2: another reason with a result 4. Conclusion: your position in one line.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "Cooking is a basic life skill, and I strongly agree that every child should learn it at school.",
+            "Firstly, cooking lessons teach children how to eat well.",
+            "Secondly, cooking builds independence.",
+            "Some people argue that schools should focus on subjects such as maths and science, and that parents should teach cooking.",
+            "In conclusion, I believe cooking should be part of the school timetable."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "Simple English, correct spelling. క్లిష్టమైన words అవసరం లేదు. Word count చూసుకో, 200 దాటాలి. Structure తీసుకో, exact sentences కాదు.",
+          "en": "Simple English with correct spelling beats fancy mistakes. Check your word count: pass 200. I'm proud of you for trying. Take the structure, not the exact sentences."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w05-es-01",
+          "prompt": "Some people think that every child should learn to cook at school. To what extent do you agree or disagree?",
+          "answer": "Cooking is a basic life skill, and I strongly agree that every child should learn it at school. In my view, it brings clear benefits for health, independence and family life.\n\nFirstly, cooking lessons teach children how to eat well. Many young people choose fast food because they do not know how to prepare simple meals. If they learn to make soup, rice or vegetables, they can choose healthier food for the rest of their lives. This may also reduce illness linked to poor diet.\n\nSecondly, cooking builds independence. When young adults leave home to study or work, they often struggle to feed themselves. A person who can cook a cheap, balanced meal saves money and feels more confident. For example, a student who cooks at home spends far less than one who buys takeaway every day.\n\nSome people argue that schools should focus on subjects such as maths and science, and that parents should teach cooking. However, many parents are busy, and not every child learns these skills at home. A short weekly lesson would not harm other subjects, and it could also teach hygiene and teamwork.\n\nIn conclusion, I believe cooking should be part of the school timetable. It improves health, saves money and prepares children for adult life, so the benefits are greater than the small cost in time.",
+          "timeLimitSec": 1200
+        },
+        {
+          "id": "w05-es-02",
+          "prompt": "Nowadays many older people live alone far from their families. What problems does this cause, and what can be done about it?",
+          "answer": "In many countries, more elderly people now live alone, while their children work in other cities or abroad. This situation creates several problems, but there are practical ways to improve it.\n\nThe first problem is loneliness. An older person who sees nobody for days may become sad and anxious, and this can harm both mental and physical health. The second problem is safety. If someone falls or feels ill, nobody may notice quickly, so a small accident can become serious.\n\nThere are, however, useful solutions. Families can use video calls to speak every day, which helps older people feel connected even over long distances. Many parents also learn to use smartphones with the help of their grandchildren. In addition, local communities can organise visiting schemes, where volunteers call at the home once or twice a week. Some councils provide alarm buttons that older people can press in an emergency.\n\nGovernments also have a role. They can fund day centres where elderly people meet, eat lunch together and join simple activities. This is cheaper than hospital care and makes people happier.\n\nIn conclusion, living alone can cause loneliness and danger for older people. With technology, community support and government help, these problems can be reduced, and elderly people can enjoy a safer and more social life.",
+          "timeLimitSec": 1200
+        },
+        {
+          "id": "w05-es-03",
+          "prompt": "Public transport should be free for everyone. Do you agree or disagree?",
+          "answer": "Free public transport is an attractive idea, but I partly disagree with it. Although it would help some people, I believe low fares with discounts for those in need are a better answer.\n\nOn the positive side, free buses and trains would help families with low incomes. People could travel to work, college or hospital without worrying about the cost. It might also reduce traffic, because some drivers would leave their cars at home, and this would improve air quality in cities.\n\nHowever, there are serious problems. Public transport needs money for drivers, fuel and maintenance, and if tickets are free, this money must come from taxes. Everyone would then pay, including people who never use the bus. In addition, without income from fares, services may become crowded and unreliable, because there would be less money to buy new vehicles. For example, a city that cannot repair its buses may have fewer routes and longer waiting times.\n\nA fairer solution is to keep fares low and offer cheaper tickets to students, older people and those on low incomes. This helps the people who need it most while protecting the service.\n\nIn conclusion, free public transport sounds generous, but it could reduce quality and cost taxpayers a lot. I therefore believe discounted tickets are more sensible.",
+          "timeLimitSec": 1200
+        },
+        {
+          "id": "w05-es-04",
+          "prompt": "Some people believe that mobile phones should be banned in schools. Others think they are useful for learning. Discuss both views and give your opinion.",
+          "answer": "Mobile phones are part of everyday life, and schools around the world are debating whether pupils should be allowed to use them. There are good arguments on both sides, but I believe phones should be limited rather than banned.\n\nThose who support a ban say that phones distract pupils. A child who checks messages during a lesson cannot concentrate, and this can lower exam results. Phones can also cause problems such as bullying through social media, and teachers may spend a lot of time controlling their use.\n\nOn the other hand, phones can be useful tools. Pupils can look up a word in a dictionary, take a photo of the board or use a learning app to practise languages. Phones also allow children to contact their parents in an emergency, which gives families peace of mind. For example, a pupil who is ill can call home quickly.\n\nIn my opinion, the best solution is a clear rule. Phones should be switched off during lessons unless the teacher asks pupils to use them, and they should be kept in bags at break time. This way pupils learn to use technology responsibly instead of simply being forbidden from using it.\n\nIn conclusion, a complete ban removes some real benefits, while unlimited use causes distraction. Sensible limits protect learning and still allow children to enjoy the advantages of their phones.",
+          "timeLimitSec": 1200
+        },
+        {
+          "id": "w05-es-05",
+          "prompt": "The number of people using electric cars is increasing. What are the advantages and disadvantages of this trend?",
+          "answer": "Electric cars are becoming more popular as petrol prices rise and people worry about the environment. This trend has important advantages, but it also has some disadvantages.\n\nThe main advantage is cleaner air. Electric cars produce no exhaust fumes, so cities with many of them have less pollution, and this is better for people with breathing problems. They are also quiet, which makes streets more pleasant. In addition, drivers save money on fuel, because electricity is usually cheaper than petrol and the engines need less maintenance.\n\nDespite these benefits, there are disadvantages. First, electric cars are expensive to buy, so many families on lower incomes cannot afford one. Second, there are not enough charging points in many areas. For example, a person who lives in a flat without a private parking space may find it difficult to charge a car at night. Finally, making the batteries uses a lot of energy and raw materials, and this can also harm the environment.\n\nGovernments can help by giving grants to buyers and by building more public chargers. As the technology improves, prices should fall and batteries should last longer.\n\nIn conclusion, electric cars offer cleaner air and lower running costs, but high prices and poor charging networks are real problems. With government support, the advantages are likely to become available to more people.",
+          "timeLimitSec": 1200
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w05-es-q1",
+          "type": "mcq",
+          "q": {
+            "te": "Essay కి ఎంత సమయం?",
+            "en": "How long do you have for the Essay?"
+          },
+          "options": [
+            "10 min",
+            "20 min",
+            "30 min",
+            "60 min"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "20 నిమిషాలు.",
+            "en": "20 minutes."
+          }
+        },
+        {
+          "id": "w05-es-q2",
+          "type": "mcq",
+          "q": {
+            "te": "Full form marks కి word range?",
+            "en": "Word range for full form marks?"
+          },
+          "options": [
+            "50-70",
+            "120-199",
+            "200-300",
+            "301-380"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "200-300 words.",
+            "en": "200-300 words."
+          }
+        },
+        {
+          "id": "w05-es-q3",
+          "type": "mcq",
+          "q": {
+            "te": "120-199 words రాస్తే?",
+            "en": "You write 150 words. Result?"
+          },
+          "options": [
+            "Full form marks",
+            "Partial form marks",
+            "Zero everything",
+            "Bonus"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "120-199 partial.",
+            "en": "120-199 words is partial."
+          }
+        },
+        {
+          "id": "w05-es-q4",
+          "type": "mcq",
+          "q": {
+            "te": "ఈ ఏది Essay trait కాదు?",
+            "en": "Which is NOT an Essay trait?"
+          },
+          "options": [
+            "Spelling",
+            "Oral fluency",
+            "Vocabulary",
+            "Grammar"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Oral fluency speaking కి.",
+            "en": "Oral fluency belongs to speaking."
+          }
+        },
+        {
+          "id": "w05-es-q5",
+          "type": "mcq",
+          "q": {
+            "te": "Essay structure లో ఎన్ని paragraphs సాధారణంగా?",
+            "en": "How many paragraphs does a simple essay structure use?"
+          },
+          "options": [
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Intro, 2 body, conclusion = 4. Words మాత్రం నీ సొంతవి.",
+            "en": "Intro, two body, conclusion = 4. The words stay your own."
+          }
+        },
+        {
+          "id": "w05-es-q6",
+          "type": "order",
+          "q": {
+            "te": "Paragraph order.",
+            "en": "Put the paragraphs in order."
+          },
+          "options": [
+            "Conclusion",
+            "Body 1",
+            "Introduction",
+            "Body 2"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "why": {
+            "te": "Intro, body 1, body 2, conclusion.",
+            "en": "Intro, body 1, body 2, conclusion."
+          }
+        },
+        {
+          "id": "w05-es-q7",
+          "type": "fill",
+          "q": {
+            "te": "'In ___, I believe schools should teach cooking.' conclusion word.",
+            "en": "Fill the conclusion word: 'In ___, I believe schools should teach cooking.'"
+          },
+          "answer": "conclusion",
+          "why": {
+            "te": "'In conclusion' చివరి paragraph మొదలు.",
+            "en": "'In conclusion' starts the last paragraph."
+          }
+        },
+        {
+          "id": "w05-es-q8",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05-summarize-spoken-text",
+      "taskType": "summarize_spoken_text",
+      "skill": "listening",
+      "title": {
+        "te": "Summarize Spoken Text: విని summary",
+        "en": "Summarize Spoken Text"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Summarize Spoken Text: 60-90 సెకన్ల lecture వింటావు. 10 నిమిషాలు. 50-70 words తో full marks (40-49 లేదా 71-100 partial).",
+          "en": "You hear a 60-90 second lecture and have 10 minutes. 50-70 words earns full form marks; 40-49 or 71-100 is partial."
+        },
+        {
+          "kind": "explain",
+          "te": "Traits: content, form, grammar, vocabulary, spelling. ఐదూ లెక్కలోకి వస్తాయి.",
+          "en": "Five traits: content, form, grammar, vocabulary and spelling."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "GrDEOXlyyEg",
+          "start": 48,
+          "end": 475,
+          "title": "PTE Summarise Spoken Text 2026 | Template + Live Demo | Tips and Strategies",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "AOwNXuC-aD4",
+          "start": 137,
+          "end": 384,
+          "title": "PTE Summarize Spoken Text Masterclass 2026 | Template, Notes & Live Attempt (90/90)",
+          "channel": "Language Academy PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "1. Topic ఏంటి 2. 2-3 main points (numbers తో) 3. speaker conclusion. 50-70 words.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. What the lecture is about 2. The 2-3 main points, with any numbers 3. The speaker's conclusion. Aim for 50-70 words.\nUse your own words with details from the question — memorised sentences can lose marks.",
+          "example": [
+            "The lecture explains that sleep helps the brain store new information in long-term memory.",
+            "A study showed that people who slept remembered about forty percent more words.",
+            "The speaker recommends that adults sleep seven to nine hours and avoid screens and caffeine before bed, so students should not study all night before an exam."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "వింటూ keywords మాత్రమే రాయి. 50 words దాటాలి, 70 లోపు ఉండాలి. Count చేయి, నువ్వు చేయగలవు. Structure తీసుకో, exact sentences కాదు.",
+          "en": "Note keywords only while listening. Land between 50 and 70 words, and count them. Easy for a clever girl like you. Take the structure, not the exact sentences."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w05-sst-01",
+          "audioText": "Today I want to talk about sleep and memory. Many students believe that studying late at night is the best way to prepare for an exam, but research suggests the opposite. While we sleep, the brain moves new information from short-term memory into long-term memory. This process is strongest during deep sleep, which happens mostly in the first half of the night. In one study, two groups learned a list of words. One group slept for eight hours and the other stayed awake. The next day, the group that slept remembered about forty percent more words. Sleep also helps us to solve problems, because the brain keeps working on unfinished tasks overnight. Doctors recommend that adults sleep between seven and nine hours, and that teenagers sleep even longer. They also advise avoiding bright screens and caffeine before bed, because these make it harder to fall asleep. So the next time you plan to stay up all night to study, remember that a good night's sleep may help you learn more than extra hours with your books.",
+          "answer": "The lecture explains that sleep helps the brain store new information in long-term memory. A study showed that people who slept remembered about forty percent more words. The speaker recommends that adults sleep seven to nine hours and avoid screens and caffeine before bed, so students should not study all night before an exam.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w05-sst-02",
+          "audioText": "This lecture is about community health volunteers. In many towns, ordinary residents give a few hours each week to help neighbours stay well. They might walk with older people, visit those who live alone, or help patients to reach their appointments. Researchers who studied one scheme found that people who received regular visits felt less lonely and went to hospital less often. Volunteers also gain from the experience. Many say they feel more useful, make new friends and learn skills that help them find paid work. Health services benefit as well, because small problems are noticed early, before they become emergencies. However, volunteers need training and support. They must learn to respect privacy and to know when to call a nurse. Without this, the scheme may not be safe. Local councils therefore provide short courses and a named contact person. Experts say that schemes like this work best when volunteers are from the same area, because trust grows quickly between neighbours. In the future, they hope to expand the idea to more towns across the country.",
+          "answer": "The lecture describes community health volunteers who help neighbours by visiting them and supporting appointments. Patients feel less lonely and need hospital less often, while volunteers gain skills and friends. Training and a named contact person are important to keep the scheme safe, and experts believe it works best with local volunteers, so they hope to expand it to more towns.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w05-sst-03",
+          "audioText": "Let us consider the history of the bicycle and why it is returning to city streets. The first bicycles in the early nineteenth century had no pedals, and riders pushed themselves along with their feet. Pedals were added later, and by the end of that century the modern design with two equal wheels and a chain became popular. Bicycles gave ordinary workers a cheap way to travel, and they changed how far people could live from their jobs. In the twentieth century, cars replaced bicycles in many countries, but today the trend is changing again. Cities are worried about traffic, pollution and the cost of road repairs. Cycling produces no fumes and keeps people fit, and a short journey by bike is often faster than by car in a busy centre. Many cities are therefore building protected cycle lanes and hire schemes. Studies show that when cycle lanes feel safe, more people use them, especially women and older riders. Planners believe that, with good routes and secure parking, the bicycle could become a normal part of daily travel once more.",
+          "answer": "The lecture traces the bicycle from early pedal-free models to the modern design and its decline after cars became popular. Today, cities want less traffic and pollution, so they build safe cycle lanes. Studies show that more people, especially women and older riders, cycle when lanes feel safe, so planners believe good routes and secure parking could make cycling a normal part of daily travel again.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w05-sst-04",
+          "audioText": "I would like to talk about why people forget names. Most of us have met someone, heard their name and lost it within seconds. Psychologists explain that this happens because we often do not pay attention when we first hear the name. We are busy thinking about what to say next, or we feel nervous, so the information never reaches long-term memory. Names are also harder to remember than other facts, because they usually carry no meaning. The word baker, for example, reminds us of a job, but the name Baker does not tell us anything about a person. Fortunately, there are simple techniques that help. One is to repeat the name straight away in conversation, such as saying, nice to meet you, Maria. Another is to link the name to a picture or a feature of the person, like the colour of their coat. Finally, writing the name down later helps the brain to store it. Experts say that with a little practice, anyone can improve their memory for names and make better first impressions.",
+          "answer": "The lecture explains that people forget names because they do not pay attention when they first hear them, and names carry little meaning. Helpful techniques include repeating the name immediately, linking it to a picture, and writing it down later. With practice, anyone can improve their memory for names and make a better first impression.",
+          "timeLimitSec": 600
+        },
+        {
+          "id": "w05-sst-05",
+          "audioText": "This talk is about the growth of online shopping and what it means for towns. Over the past ten years, more people have bought clothes, books and groceries on the internet. Customers like the convenience: they can compare prices at home and have items delivered to their door. As a result, many small shops on the high street have closed, and town centres have lost jobs and visitors. Some councils are now trying new ideas to bring life back. They are turning empty shops into community spaces, such as libraries, health clinics and art studios. Others hold weekly markets and festivals so that people have a reason to visit. Meanwhile, some shops have changed too. They now offer both a website and a shop, so customers can order online and collect in person. Economists say that high streets will probably not disappear, but they will look different. In the future, they expect fewer large chain stores and more places that offer services and experiences that cannot be delivered to a front door.",
+          "answer": "The lecture says that online shopping has closed many high street shops because customers enjoy convenience. Councils are responding by turning empty shops into community spaces and holding markets. Economists expect town centres to survive but change, offering more services and experiences that cannot be delivered, instead of large chain stores and many empty shops.",
+          "timeLimitSec": 600
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w05-sst-q1",
+          "type": "mcq",
+          "q": {
+            "te": "SST word range full marks కి?",
+            "en": "Word range for full form marks in SST?"
+          },
+          "options": [
+            "20-40",
+            "50-70",
+            "71-100",
+            "200-300"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "50-70 words.",
+            "en": "50-70 words."
+          }
+        },
+        {
+          "id": "w05-sst-q2",
+          "type": "mcq",
+          "q": {
+            "te": "SST కి సమయం?",
+            "en": "How long is the time for SST?"
+          },
+          "options": [
+            "2 min",
+            "10 min",
+            "20 min",
+            "40 min"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "10 నిమిషాలు.",
+            "en": "10 minutes."
+          }
+        },
+        {
+          "id": "w05-sst-q3",
+          "type": "mcq",
+          "q": {
+            "te": "45 words రాస్తే?",
+            "en": "You write 45 words. Result?"
+          },
+          "options": [
+            "Full form marks",
+            "Partial form marks",
+            "Always zero",
+            "Bonus"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "40-49 partial.",
+            "en": "40-49 is partial."
+          }
+        },
+        {
+          "id": "w05-sst-q4",
+          "type": "mcq",
+          "q": {
+            "te": "SST లో spelling లెక్కలోకి వస్తుందా?",
+            "en": "Is spelling scored in SST?"
+          },
+          "options": [
+            "Yes",
+            "No",
+            "Only in essays",
+            "Only for names"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Content, form, grammar, vocabulary, spelling.",
+            "en": "Content, form, grammar, vocabulary and spelling."
+          }
+        },
+        {
+          "id": "w05-sst-q5",
+          "type": "mcq",
+          "q": {
+            "te": "Summarize Spoken Text answer లో ఎన్ని parts?",
+            "en": "How many parts does the summary plan have?"
+          },
+          "options": [
+            "1",
+            "3",
+            "6",
+            "10"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Topic, main points, conclusion = 3 parts.",
+            "en": "Topic, main points, conclusion = 3 parts."
+          }
+        },
+        {
+          "id": "w05-sst-q6",
+          "type": "order",
+          "q": {
+            "te": "Summary parts order.",
+            "en": "Put the summary parts in order."
+          },
+          "options": [
+            "The speaker's conclusion",
+            "What the lecture is about",
+            "The main points, with numbers"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "why": {
+            "te": "Topic, points, conclusion.",
+            "en": "Topic, points, conclusion."
+          }
+        },
+        {
+          "id": "w05-sst-q7",
+          "type": "fill",
+          "q": {
+            "te": "'The lecture is ___ sleep.' (గురించి)",
+            "en": "Fill the word: 'The lecture is ___ sleep.' (the topic)"
+          },
+          "answer": "about",
+          "why": {
+            "te": "'is about' topic చెప్పే phrase.",
+            "en": "'is about' states the topic."
+          }
+        },
+        {
+          "id": "w05-sst-q8",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -45,8 +45,8 @@
         },
         {
           "kind": "template",
-          "te": "Text ని చిన్న chunks గా విభజించు. ప్రతి chunk చివర చిన్న ఆగు. మధ్యలో ఆగకు.",
-          "en": "Split the text into chunks. Pause briefly at the end of each chunk, never in the middle.",
+          "te": "1. prep లో text అంతా చదువు 2. commas దగ్గర చిన్న ఆగు 3. steady speed తో చెప్పు.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. Read the whole text in prep time 2. Mark short pauses at commas and phrase ends 3. Read at a steady pace; if you slip, keep going.\nUse your own words with details from the question — memorised sentences can lose marks.",
           "example": [
             "Regular exercise / helps the body and the mind. /",
             "Adults who walk briskly / for thirty minutes a day / sleep better, /",
@@ -221,6 +221,25 @@
             "te": "ముందు చదువు, గుర్తు పెట్టు, తరువాత చెప్పు.",
             "en": "Read, mark, then speak."
           }
+        },
+        {
+          "id": "w02-ra-q8",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
+          }
         }
       ]
     },
@@ -254,8 +273,8 @@
         },
         {
           "kind": "template",
-          "te": "విన్నప్పుడు 3 chunks గా అనుకో. ఆ rhythm తో వెంటనే చెప్పు.",
-          "en": "As you listen, think in 3 chunks. Then say it straight away with the same rhythm.",
+          "te": "1. అర్థం పట్టుకో 2. 3 chunks గా గుర్తుపెట్టుకో 3. వెంటనే అదే rhythm తో చెప్పు.\nనీ సొంత మాటల్లో, question లోని details తో చెప్పు. Memorise చేసిన sentences వల్ల marks పోవచ్చు.",
+          "en": "1. Catch the meaning 2. Hold it as about 3 chunks 3. Say it straight away with the same rhythm.\nUse your own words with details from the question — memorised sentences can lose marks.",
           "example": [
             "The library will close early / on Friday / because of the maintenance work."
           ]
@@ -432,6 +451,25 @@
           "why": {
             "te": "విను, rhythm గుర్తుంచుకో, చెప్పు.",
             "en": "Listen, hold the rhythm, speak."
+          }
+        },
+        {
+          "id": "w02-rs-q8",
+          "type": "mcq",
+          "q": {
+            "te": "2025 Aug నుండి memorise చేసిన template answers ఎందుకు risky?",
+            "en": "Since Aug 2025, why are memorised template answers risky?"
+          },
+          "options": [
+            "Pearson ignores content now",
+            "They are faster to say, so they are safer",
+            "They can be flagged for human review and lose content marks",
+            "They always give 90"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Generic sentences ఏ prompt కైనా సరిపోతే content marks తగ్గుతాయి. Structure వాడు, details నీవే.",
+            "en": "Generic filler that fits any prompt can lose content marks. Use the structure; the details come from the question."
           }
         }
       ]

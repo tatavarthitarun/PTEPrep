@@ -1,0 +1,19 @@
+{
+  "charts": {
+    "bar": { "type": "bar", "title": "Cups of tea <per day> & more", "labels": ["Mon", "Tue", "Wed"], "values": [3, 5, 2], "unit": "cups" },
+    "line": { "type": "line", "title": "Visitors by month", "labels": ["Jan", "Feb", "Mar", "Apr"], "values": [10, 25, 18, 30], "unit": "k" },
+    "pie": { "type": "pie", "title": "Where students live", "labels": ["Campus", "Home", "Rented"], "values": [20, 50, 30], "unit": "%" },
+    "table": { "type": "table", "title": "Library visits", "labels": ["Week 1", "Week 2"], "values": [120, 150] },
+    "process": { "type": "process", "title": "Making paper", "steps": ["Cut trees", "Make pulp", "Press <sheets>", "Dry"] }
+  },
+  "speakers": [
+    { "name": "A", "voice": "f", "text": "I think we should start early. It helps everyone." },
+    { "name": "B", "voice": "m", "text": "Agreed, but the budget matters." },
+    { "name": "C", "voice": "f", "text": "Let us compare two options first." }
+  ],
+  "voices": [
+    { "name": "Google UK English Female", "lang": "en-GB" },
+    { "name": "Google UK English Male", "lang": "en-GB" },
+    { "name": "Google US English", "lang": "en-US" }
+  ]
+}

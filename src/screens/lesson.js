@@ -22,7 +22,7 @@ function cardView(c) {
   if (c.kind === 'tip') {
     return h('div', { class: 'tip-row' }, avatarImg(28), h('span', { class: 'tip-text te' }, 'Arjun: ', c.te, h('br'), c.en));
   }
-  const label = c.kind === 'template' ? 'TEMPLATE CARD' : 'LEARN';
+  const label = c.kind === 'template' ? 'STRUCTURE CARD' : 'LEARN';
   return h('div', { class: 'story-card' },
     h('span', { class: 'label' }, label),
     h('span', { class: 'te' }, c.te), h('span', { class: 'en' }, c.en),

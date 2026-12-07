@@ -2,16 +2,28 @@ import { h, icons, waveSvg, fmtSec } from '../lib/dom.js';
 import { findLesson, getDiagnostic } from '../lib/content.js';
 import { getState, addAttempt, updateProfile } from '../lib/store.js';
 import { markSpeaking, markWriting } from '../lib/ai.js';
-import { isSpeakingTask, countWords, subLabel } from '../lib/prompts.js';
+import { isSpeakingTask, subLabel } from '../lib/prompts.js';
+import { diffWords, acceptedList } from '../lib/scoring.js';
 import { maxRecordSec } from '../lib/limits.js';
 import { holdToRecord, playBlob } from '../lib/recorder.js';
 import { stopSpeaking } from '../lib/tts.js';
 import { clampScore, PASS } from '../lib/progress.js';
 import { taskLabel } from '../lib/plan.js';
 import { avatarLink, bubbleTeEn } from './ui.js';
-import { listenPlayer, questionCard } from './quizcard.js';
+import { listenPlayer, questionCard, HIDE_AFTER_MS } from './quizcard.js';
+import { chartNode, guidedSpeaking, listenOnce, softTimer, writeTimerSec, wordCounter, notesBox, audioSource, GUIDED_SPEAKING, LISTEN_ONCE_TASKS, HAS_NOTES } from './practice-tasks.js';
 
-const WRITING_LIMITS = { write_essay: [200, 300], summarize_written_text: [5, 75], summarize_spoken_text: [50, 70] };
+const INTRO = {
+  describe_image: ['ఈ image ని 25 సెకన్లు చూడు, తర్వాత 40 సెకన్లు మాట్లాడు.', 'Study the image for 25 seconds, then speak for 40.'],
+  respond_to_situation: ['Situation విని, 10 సెకన్లు ఆలోచించి, 40 సెకన్లు సమాధానం చెప్పు.', 'Listen to the situation, think for 10 seconds, then reply for 40.'],
+  retell_lecture: ['Lecture ఒక్కసారి విను. Notes రాసుకో, తర్వాత retell చెయ్యి.', 'Listen once, take notes, then retell it.'],
+  summarize_group_discussion: ['ముగ్గురి discussion విను. Notes రాసుకో, తర్వాత summary చెప్పు.', 'Listen to the discussion, take notes, then summarize it.'],
+  answer_short_question: ['ప్రశ్న విను, ఒక్క మాటలో సమాధానం చెప్పు.', 'Listen to the question and answer in a word or two.'],
+  write_from_dictation: ['ఒక్కసారి విను, విన్నది exact గా టైప్ చెయ్యి. Spelling ముఖ్యం.', 'Listen once, then type exactly what you hear. Spelling counts.'],
+  summarize_written_text: ['Passage చదివి ఒకే ఒక sentence లో summary రాయి.', 'Read the passage and summarize it in ONE sentence.'],
+  write_essay: ['20 నిమిషాల్లో 200–300 words essay రాయి.', 'Write a 200–300 word essay in 20 minutes.'],
+  summarize_spoken_text: ['Lecture ఒక్కసారి విను, notes రాసుకో, 50–70 words లో summarize చెయ్యి.', 'Listen once, take notes, then summarize in 50–70 words.'],
+};
 const chipClass = (v) => (v >= PASS ? 'good' : v >= 50 ? 'mid' : 'low');
 
 export default function practice({ lessonId }) {
@@ -47,20 +59,20 @@ export default function practice({ lessonId }) {
     sub.textContent = `${taskLabel(taskType)} · ${idx + 1} of ${items.length}`;
     refreshPill();
     const speaking = isSpeakingTask(taskType);
-    const intro = taskType === 'write_from_dictation'
-      ? ['ఒక్కసారి విను, విన్నది exact గా టైప్ చెయ్యి. Spelling ముఖ్యం.', 'Listen, then type exactly what you hear. Spelling counts.']
-      : item.audioText && speaking
+    const intro = INTRO[taskType] || (item.audioText && speaking
       ? ['ఒక్కసారి విను, తర్వాత అలాగే చెప్పు. Ready?', 'Listen once, then repeat. Ready?']
       : speaking ? ['ఇది గట్టిగా చెప్పు. Ready?', 'Say this out loud. Ready?']
-      : ['నీ answer రాయి. Ready?', 'Write your answer. Ready?'];
+      : ['నీ answer రాయి. Ready?', 'Write your answer. Ready?']);
     const b = bubbleTeEn(...intro);
     if (item.prompt) b.append(h('span', { class: 'prompt-text' }, item.prompt));
-    if (item.audioText) b.append(listenPlayer(item.audioText));
+    if (item.chart) b.append(chartNode(item.chart));
+    if (item.audioText && !LISTEN_ONCE_TASKS.includes(taskType)) b.append(listenPlayer(item.audioText, { hideAfterMs: taskType === 'repeat_sentence' ? HIDE_AFTER_MS : 0 }));
     add(b);
-    composer.replaceChildren(speaking ? speakingComposer(item, taskType) : writingComposer(item, taskType));
+    rec?.destroy(); rec = null;
+    composer.replaceChildren(GUIDED_SPEAKING.includes(taskType) ? guidedComposer(item, taskType) : speaking ? speakingComposer(item, taskType) : writingComposer(item, taskType));
   }
 
-  function feedbackBubble(res) {
+  function feedbackBubble(res, ...extra) {
     if (res.failed) return bubbleTeEn(res.fixTe, res.fixEn);
     const line = res.line.startsWith(String(res.score)) ? res.line : `${res.score}. ${res.line}`;
     const b = h('div', { class: 'bubble' }, h('span', { style: `font-size:15px;font-weight:700;${res.score >= PASS ? 'color:var(--cta)' : ''}` }, line));
@@ -68,6 +80,7 @@ export default function practice({ lessonId }) {
     if (chips.length) b.append(h('div', { class: 'chips' }, chips.map(([k, v]) => h('span', { class: `chip ${chipClass(v)}` }, `${subLabel(k)} ${v}`))));
     if (res.fixTe) b.append(h('span', { class: 'te-line' }, res.fixTe));
     if (res.fixEn) b.append(h('span', { class: 'en-line' }, res.fixEn));
+    for (const x of extra) if (x) b.append(x);
     return b;
   }
 
@@ -113,22 +126,60 @@ export default function practice({ lessonId }) {
     return h('div', { style: 'display:flex;flex-direction:column;align-items:center;gap:6px;width:100%' }, slot, btn, hint);
   }
 
+  /** Describe Image, Respond to a Situation, Retell Lecture, Group Discussion, Short Question: prep timer, auto-record. */
+  function guidedComposer(item, taskType) {
+    const slot = h('div', { style: 'width:100%;display:flex;flex-direction:column;gap:6px' });
+    const guide = guidedSpeaking({
+      taskType, item,
+      onRecorded: async (blob, secs) => {
+        guide.node.hidden = true;
+        add(voiceNote(blob, secs));
+        const t = typing();
+        const res = await markSpeaking({ taskType, item, audioBlob: blob });
+        t.remove();
+        if (destroyed) return;
+        add(feedbackBubble(res, taskType === 'answer_short_question' && !res.failed ? shortAnswerVerdict(item, res) : null));
+        record(item, taskType, res, { audio: true });
+        slot.replaceChildren(nextRow(nextLabel()), h('button', { class: 'btn ghost', style: 'width:100%;min-height:44px', onclick: () => { slot.replaceChildren(); guide.node.hidden = false; guide.restart(); } }, 'Try again'));
+        scroll();
+      },
+    });
+    rec = guide;
+    return h('div', { style: 'display:flex;flex-direction:column;gap:6px;width:100%' }, slot, guide.node);
+  }
+
+  /** Right or wrong only, with the accepted answer(s). */
+  function shortAnswerVerdict(item, res) {
+    const ok = res.score >= 50;
+    return h('div', { class: `verdict ${ok ? 'ok' : 'no'}` }, h('b', {}, ok ? '✓ Correct' : '✗ Not this one'), h('span', {}, `Accepted: ${acceptedList(item.answer).join(' / ')}`));
+  }
+
   function voiceNote(blob, secs) {
     const b = h('button', { 'aria-label': 'Play your recording' }, icons.play(14));
     b.onclick = () => playBlob(blob);
     return h('div', { class: 'voice-note' }, b, waveSvg(), h('span', {}, fmtSec(secs)));
   }
 
+  function diffNode(item, text) {
+    return h('div', { class: 'diff', role: 'group', 'aria-label': 'Word by word check' },
+      diffWords(item.answer ?? item.audioText, text).map((d) => h('span', { class: `dw ${d.status}` }, d.status === 'ok' ? '✓ ' : '✗ ', d.word)));
+  }
+
   function writingComposer(item, taskType) {
-    const [lo, hi] = WRITING_LIMITS[taskType] || [0, 0];
+    const dictation = taskType === 'write_from_dictation';
+    const listens = LISTEN_ONCE_TASKS.includes(taskType);
+    const timerSec = writeTimerSec(taskType);
+    const timer = timerSec ? softTimer(timerSec) : null;
+    const counter = dictation ? null : wordCounter(taskType);
+    const player = listens ? listenOnce(audioSource(taskType, item), { onDone: () => timer?.start(), hideAfterMs: dictation ? HIDE_AFTER_MS : 0 }) : null;
+    if (timer && !listens) timer.start();
+    const notes = HAS_NOTES.includes(taskType) ? notesBox() : null; // notes are never sent to the marker
     const ta = h('textarea', { 'aria-label': 'Your answer', placeholder: 'Type your answer here…' });
-    const count = h('span', { class: 'count' }, '0 words');
+    const count = counter?.node ?? h('span', { class: 'count' });
     const send = h('button', { class: 'btn cta', disabled: true }, 'Send to Arjun');
-    const slot = h('div', { style: 'width:100%' });
+    const slot = h('div', { style: 'width:100%;display:flex;flex-direction:column;gap:6px' });
     ta.oninput = () => {
-      const n = countWords(ta.value);
-      count.textContent = `${n} words${hi ? ` · aim ${lo}–${hi}` : ''}`;
-      count.classList.toggle('bad', !!hi && n > 0 && (n < lo || n > hi));
+      const n = counter ? counter.update(ta.value) : ta.value.trim().split(/\s+/).filter(Boolean).length;
       send.disabled = n === 0;
     };
     send.onclick = async () => {
@@ -139,12 +190,21 @@ export default function practice({ lessonId }) {
       const res = await markWriting({ taskType, item, text });
       t.remove();
       if (destroyed) return;
-      add(feedbackBubble(res));
+      add(feedbackBubble(res, dictation && !res.failed ? diffNode(item, text) : null));
       record(item, taskType, res);
-      send.disabled = false; send.textContent = 'Send again';
-      slot.replaceChildren(nextRow(nextLabel()));
+      timer?.destroy();
+      if (!dictation) { send.disabled = false; send.textContent = 'Send again'; }
+      const model = item.answer && !dictation && !res.failed
+        ? h('button', { class: 'btn ghost', style: 'width:100%;min-height:44px', onclick: (e) => {
+          e.currentTarget.disabled = true;
+          add(h('div', { class: 'bubble' }, h('b', {}, taskType === 'write_essay' ? "Arjun's model essay" : "Arjun's model answer"), h('span', { class: 'prompt-text' }, item.answer)));
+        } }, taskType === 'write_essay' ? "See Arjun's model essay" : "See Arjun's model answer")
+        : null;
+      slot.replaceChildren(...[model, nextRow(nextLabel())].filter(Boolean));
     };
-    return h('div', { class: 'write-box' }, slot, ta, h('div', { class: 'write-row' }, count, send));
+    rec = { destroy: () => { player?.destroy(); timer?.destroy(); } };
+    return h('div', { class: 'write-box' }, slot, player?.node, notes, timer?.node, ta, counter?.warn,
+      h('div', { class: 'write-row' }, count, send));
   }
 
   /* ---------- quiz ---------- */
