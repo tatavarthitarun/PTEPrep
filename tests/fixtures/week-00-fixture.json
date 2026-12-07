@@ -1,0 +1,284 @@
+{
+ "week": 1,
+ "title": {
+  "te": "ఫిక్స్చర్",
+  "en": "Fixture week"
+ },
+ "unlockAt": 0.7,
+ "lessons": [
+  {
+   "id": "w00-fixture-repeat",
+   "taskType": "repeat_sentence",
+   "skill": "speaking",
+   "title": {
+    "te": "టెస్ట్ పాఠం",
+    "en": "Fixture Repeat Sentence"
+   },
+   "cards": [
+    {
+     "kind": "explain",
+     "te": "విన్న sentence ని తిరిగి చెప్పు.",
+     "en": "Say back the sentence you heard."
+    },
+    {
+     "kind": "video",
+     "youtubeId": "dQw4w9WgXcQ",
+     "start": 10,
+     "end": 70,
+     "title": "Fixture clip",
+     "channel": "Fixture",
+     "verified": "2026-12-07"
+    },
+    {
+     "kind": "template",
+     "te": "3 ముక్కలుగా విను.",
+     "en": "Hear it in 3 chunks.",
+     "example": [
+      "The library will be closed",
+      "for two weeks",
+      "during the holidays."
+     ]
+    },
+    {
+     "kind": "tip",
+     "te": "ఆగకు.",
+     "en": "Do not stop."
+    }
+   ],
+   "practice": [
+    {
+     "id": "w00-fixture-repeat-p1",
+     "prompt": "Practice sentence 1",
+     "audioText": "The test sentence number 1 is short.",
+     "answer": "The test sentence number 1 is short.",
+     "timeLimitSec": 15
+    },
+    {
+     "id": "w00-fixture-repeat-p2",
+     "prompt": "Practice sentence 2",
+     "audioText": "The test sentence number 2 is short.",
+     "answer": "The test sentence number 2 is short.",
+     "timeLimitSec": 15
+    },
+    {
+     "id": "w00-fixture-repeat-p3",
+     "prompt": "Practice sentence 3",
+     "audioText": "The test sentence number 3 is short.",
+     "answer": "The test sentence number 3 is short.",
+     "timeLimitSec": 15
+    }
+   ],
+   "quiz": [
+    {
+     "id": "w00-fixture-repeat-q1",
+     "type": "mcq",
+     "q": {
+      "te": "ఏది సరైనది?",
+      "en": "Which is right?"
+     },
+     "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ],
+     "answer": 1,
+     "why": {
+      "te": "b",
+      "en": "b"
+     }
+    },
+    {
+     "id": "w00-fixture-repeat-q2",
+     "type": "mcq",
+     "q": {
+      "te": "ఏది?",
+      "en": "Which?"
+     },
+     "options": [
+      "a",
+      "b"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "w00-fixture-repeat-q3",
+     "type": "order",
+     "q": {
+      "te": "క్రమం",
+      "en": "Order"
+     },
+     "options": [
+      "one",
+      "two",
+      "three"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "w00-fixture-repeat-q4",
+     "type": "fill",
+     "q": {
+      "te": "ఖాళీ",
+      "en": "Fill: the ___ is blue"
+     },
+     "answer": "sky"
+    },
+    {
+     "id": "w00-fixture-repeat-q5",
+     "type": "mcq",
+     "q": {
+      "te": "ఇంకొకటి",
+      "en": "One more"
+     },
+     "options": [
+      "x",
+      "y"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "w00-fixture-essay",
+   "taskType": "write_essay",
+   "skill": "writing",
+   "title": {
+    "te": "టెస్ట్ పాఠం",
+    "en": "Fixture Essay"
+   },
+   "cards": [
+    {
+     "kind": "explain",
+     "te": "విన్న sentence ని తిరిగి చెప్పు.",
+     "en": "Say back the sentence you heard."
+    },
+    {
+     "kind": "video",
+     "youtubeId": "dQw4w9WgXcQ",
+     "start": 10,
+     "end": 70,
+     "title": "Fixture clip",
+     "channel": "Fixture",
+     "verified": "2026-12-07"
+    },
+    {
+     "kind": "template",
+     "te": "3 ముక్కలుగా విను.",
+     "en": "Hear it in 3 chunks.",
+     "example": [
+      "The library will be closed",
+      "for two weeks",
+      "during the holidays."
+     ]
+    },
+    {
+     "kind": "tip",
+     "te": "ఆగకు.",
+     "en": "Do not stop."
+    }
+   ],
+   "practice": [
+    {
+     "id": "w00-fixture-essay-p1",
+     "prompt": "Practice sentence 1",
+     "audioText": "The test sentence number 1 is short.",
+     "answer": "The test sentence number 1 is short.",
+     "timeLimitSec": 15
+    },
+    {
+     "id": "w00-fixture-essay-p2",
+     "prompt": "Practice sentence 2",
+     "audioText": "The test sentence number 2 is short.",
+     "answer": "The test sentence number 2 is short.",
+     "timeLimitSec": 15
+    },
+    {
+     "id": "w00-fixture-essay-p3",
+     "prompt": "Practice sentence 3",
+     "audioText": "The test sentence number 3 is short.",
+     "answer": "The test sentence number 3 is short.",
+     "timeLimitSec": 15
+    }
+   ],
+   "quiz": [
+    {
+     "id": "w00-fixture-essay-q1",
+     "type": "mcq",
+     "q": {
+      "te": "ఏది సరైనది?",
+      "en": "Which is right?"
+     },
+     "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ],
+     "answer": 1,
+     "why": {
+      "te": "b",
+      "en": "b"
+     }
+    },
+    {
+     "id": "w00-fixture-essay-q2",
+     "type": "mcq",
+     "q": {
+      "te": "ఏది?",
+      "en": "Which?"
+     },
+     "options": [
+      "a",
+      "b"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "w00-fixture-essay-q3",
+     "type": "order",
+     "q": {
+      "te": "క్రమం",
+      "en": "Order"
+     },
+     "options": [
+      "one",
+      "two",
+      "three"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "id": "w00-fixture-essay-q4",
+     "type": "fill",
+     "q": {
+      "te": "ఖాళీ",
+      "en": "Fill: the ___ is blue"
+     },
+     "answer": "sky"
+    },
+    {
+     "id": "w00-fixture-essay-q5",
+     "type": "mcq",
+     "q": {
+      "te": "ఇంకొకటి",
+      "en": "One more"
+     },
+     "options": [
+      "x",
+      "y"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

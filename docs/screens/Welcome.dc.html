@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Welcome · diagnostic result</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&amp;family=Noto+Sans+Telugu:wght@400;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#B9A9FF}a:hover{color:#D6CCFF}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #17142A; color: #F3F1FA; font-family: Outfit, 'Noto Sans Telugu', sans-serif; display: flex; flex-direction: column; padding: 28px 20px 24px">
+  <span style="font-size: 13px; font-weight: 600; color: #B9A9FF">Your first test is done</span>
+  <h1 style="margin: 6px 0 0; font-size: 32px; font-weight: 900; line-height: 1.08">You're closer than you think.</h1>
+  <span style="margin-top: 8px; font-size: 14px; line-height: 1.5; color: #AAA5C4">నువ్వు అనుకున్నదానికంటే దగ్గరలో ఉన్నావ్. Goal: ప్రతి skill లో 59.</span>
+
+  <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 14px">
+    <sc-for list="{{skills}}" as="k" hint-placeholder-count="4">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <div style="display: flex; justify-content: space-between; font-size: 14px"><span style="font-weight: 600">{{k.name}}</span><span style="color: #AAA5C4">{{k.val}} now · <span style="color: #EDD063; font-weight: 700">+{{k.gap}} to go</span></span></div>
+        <div style="height: 8px; border-radius: 99px; background: #2A2650; position: relative; display: flex">
+          <span style="width: {{k.pct}}; height: 8px; border-radius: 99px; background: #B9A9FF"></span>
+          <span style="position: absolute; left: 65.5%; top: -4px; width: 2px; height: 16px; background: #EDD063"></span>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="margin-top: 22px; background: #242040; border-radius: 18px; padding: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; text-align: center">
+    <div style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 800">10</span><span style="font-size: 11px; color: #AAA5C4">weeks</span></div>
+    <div style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 800">30</span><span style="font-size: 11px; color: #AAA5C4">min a day</span></div>
+    <div style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 800; color: #F68252">1</span><span style="font-size: 11px; color: #AAA5C4">small win daily</span></div>
+  </div>
+
+  <div style="margin-top: 18px; display: flex; gap: 10px; align-items: flex-start">
+    <img src="/_blob/b104baaae8030f8ddc792a5369ebfbc3" alt="Arjun" style="flex: none; width: 40px; height: 40px; border-radius: 50%; object-fit: cover">
+    <div style="background: #242040; border-radius: 4px 16px 16px 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-size: 14px; line-height: 1.5">Impossible అనుకుంటున్నావా? ఇది test కాదు, ఒక game. Rules నేను నేర్పిస్తా. నువ్వు రోజూ వస్తే చాలు.</span>
+      <span style="font-size: 12px; color: #AAA5C4">Think it's impossible? It's a game with rules. I'll teach you the rules. You just show up daily.</span>
+    </div>
+  </div>
+
+  <a href="SoftDusk.dc.html" style="margin-top: auto; height: 52px; border-radius: 16px; background: #EDD063; color: #1A1726; text-decoration: none; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center">Start Week 1 with Arjun</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const mk = (name, val) => ({ name, val, gap: 59 - val, pct: Math.round(val / 90 * 100) + '%' });
+    return { skills: [mk('Speaking', 48), mk('Listening', 45), mk('Writing', 41), mk('Reading', 39)] };
+  }
+}
+</script>
+</body>
+</html>

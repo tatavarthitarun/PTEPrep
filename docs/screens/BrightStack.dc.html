@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Option C · Bright Stack</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&amp;family=Noto+Sans+Telugu:wght@400;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#4B2BD6}a:hover{color:#2E1597}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFF8D6; color: #15131C; font-family: Outfit, 'Noto Sans Telugu', sans-serif; display: flex; flex-direction: column">
+  <div style="padding: 20px 20px 0; display: flex; justify-content: space-between; align-items: center">
+    <span style="font-size: 15px; font-weight: 600">Hi {name}</span>
+    <div style="width: 38px; height: 38px; border-radius: 50%; background: #15131C; color: #FFE14D; display: flex; align-items: center; justify-content: center; font-weight: 800">P</div>
+  </div>
+
+  <div style="padding: 8px 20px 4px; display: flex; align-items: center; gap: 14px">
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="#FF5A1F" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 2-8 1.5 1 2.5 2.5 2.5 4.5C12 8 12.5 5 12 2z"/></svg>
+    <div style="display: flex; flex-direction: column">
+      <span style="font-size: 56px; font-weight: 900; line-height: 0.95">12</span>
+      <span style="font-size: 15px; font-weight: 600">day streak · don't break it</span>
+    </div>
+  </div>
+
+  <div style="display: flex; gap: 12px; padding: 14px 20px">
+    <sc-for list="{{stories}}" as="s" hint-placeholder-count="5">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 5px; width: 58px">
+        <div style="width: 54px; height: 54px; border-radius: 50%; border: 3px solid {{s.ring}}; box-sizing: border-box; padding: 3px">
+          <div style="width: 100%; height: 100%; border-radius: 50%; background: {{s.fill}}; color: {{s.ink}}; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px">{{s.tag}}</div>
+        </div>
+        <span style="font-size: 11px; font-weight: 600">{{s.label}}</span>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="position: relative; margin: 8px 20px 0; height: 300px">
+    <div style="position: absolute; left: 24px; right: 24px; top: 0; height: 270px; background: #D9D0FF; border-radius: 26px"></div>
+    <div style="position: absolute; left: 12px; right: 12px; top: 12px; height: 270px; background: #A996FF; border-radius: 26px"></div>
+    <div style="position: absolute; left: 0; right: 0; top: 26px; height: 274px; background: #4B2BD6; color: #FFFFFF; border-radius: 26px; padding: 20px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: #E4DCFF"><span>Card 2 of 4</span><span>8 min</span></div>
+      <span style="font-size: 30px; font-weight: 800; line-height: 1.05">Describe Image</span>
+      <span style="font-size: 14px; line-height: 1.5; color: #F1EDFF">చిత్రం చూసి 40 seconds లో చెప్పు. Template ఇస్తాను.</span>
+      <span style="font-size: 13px; color: #D9D0FF">Look at a chart, talk for 40 seconds. You get a template.</span>
+      <div style="margin-top: auto; display: flex; gap: 6px">
+        <span style="flex: 1; height: 5px; border-radius: 99px; background: #FFE14D"></span>
+        <span style="flex: 1; height: 5px; border-radius: 99px; background: #FFE14D"></span>
+        <span style="flex: 1; height: 5px; border-radius: 99px; background: #7C66E8"></span>
+        <span style="flex: 1; height: 5px; border-radius: 99px; background: #7C66E8"></span>
+      </div>
+      <button style="all: unset; cursor: pointer; background: #FFE14D; color: #15131C; height: 48px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px">Start · swipe up</button>
+    </div>
+  </div>
+
+  <div style="margin: 18px 20px 0; display: flex; gap: 10px; align-items: flex-start">
+    <img src="/_blob/b104baaae8030f8ddc792a5369ebfbc3" alt="Arjun, your coach" style="flex: none; width: 34px; height: 34px; border-radius: 50%; object-fit: cover">
+    <div style="background: #FFFFFF; border-radius: 4px 16px 16px 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 1px 0 #E8DDA6">
+      <span style="font-size: 14px; line-height: 1.45">Speaking 58. Writing ఈ వారం boss — నేను నీ పక్కనే ఉన్నా.</span>
+      <span style="font-size: 12px; color: #5A566A">Speaking 58. Writing is this week's boss — I've got you.</span>
+    </div>
+  </div>
+
+  <nav style="margin-top: auto; display: flex; justify-content: space-around; padding: 10px 0 24px; background: #FFFFFF; border-radius: 24px 24px 0 0">
+    <a href="#" style="text-decoration: none; color: #4B2BD6; font-size: 12px; font-weight: 800; padding: 8px">Home</a>
+    <a href="#" style="text-decoration: none; color: #5A566A; font-size: 12px; font-weight: 600; padding: 8px">Learn</a>
+    <a href="#" style="text-decoration: none; color: #5A566A; font-size: 12px; font-weight: 600; padding: 8px">Chat</a>
+    <a href="#" style="text-decoration: none; color: #5A566A; font-size: 12px; font-weight: 600; padding: 8px">Mock</a>
+    <a href="#" style="text-decoration: none; color: #5A566A; font-size: 12px; font-weight: 600; padding: 8px">Me</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const on = { ring: '#FF5A1F', fill: '#15131C', ink: '#FFE14D' };
+    const off = { ring: '#D8CC8F', fill: '#FFFFFF', ink: '#5A566A' };
+    return {
+      stories: [
+        { tag: 'Sp', label: 'Speaking', ...on },
+        { tag: 'Wr', label: 'Writing', ...on },
+        { tag: 'Gr', label: 'Grammar', ...off },
+        { tag: 'Re', label: 'Reading', ...off },
+        { tag: 'Li', label: 'Listening', ...off }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

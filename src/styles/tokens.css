@@ -1,0 +1,63 @@
+/* Design tokens from docs/design.md. The only place raw hex lives. */
+:root {
+  --bg: #17142A;
+  --surface: #242040;
+  --surface-2: #1F1B36;
+  --line: #3E3960;
+  --text: #F3F1FA;
+  --muted: #AAA5C4;
+  --brand: #5B47C8;
+  --brand-soft: #B9A9FF;
+  --cta: #EDD063;
+  --flame: #F68252;
+  --ok: #5BD69A;
+
+  /* supporting tokens taken from the approved mockups */
+  --on-cta: #1A1726;
+  --on-brand: #FFFFFF;
+  --track: #2A2650;
+  --brand-deep: #2A2457;
+  --card-back1: #3B3180;
+  --card-back2: #2A2457;
+  --link-hover: #D6CCFF;
+  --lavender: #D6CCFF;
+  --locked-text: #8E89A8;
+  --video-bg: #0E0C1C;
+  --video-play: #E5484D;
+  --low: #FF9A6E;
+  --seg-off: #4A4470;
+  --on-brand-soft: #E4DEFF;
+  --scrim: rgba(23, 20, 42, 0.7);
+  --white-30: rgba(255, 255, 255, 0.3);
+  --overlay: rgba(0, 0, 0, 0.7);
+
+  --r-btn: 14px;
+  --r-bubble: 16px;
+  --r-card: 20px;
+  --r-pill: 999px;
+  --tap: 44px;
+  --font: Outfit, 'Noto Sans Telugu', system-ui, sans-serif;
+}
+
+/* Day tone (optional setting) */
+:root[data-tone='day'] {
+  --bg: #F3F1F8;
+  --surface: #FFFFFF;
+  --surface-2: #FFFFFF;
+  --line: #D4D0E2;
+  --text: #1A1726;
+  --muted: #5E5975;
+  --brand-soft: #4A37B5;
+  --cta: #F2D45C;
+  --flame: #E8652F;
+  --track: #D4D0E2;
+  --brand-deep: #E6E1F8;
+  --card-back1: #A99CE8;
+  --card-back2: #D6CFF5;
+  --lavender: #4A37B5;
+  --seg-off: #D4D0E2;
+  --locked-text: #5E5975;
+  --ok: #1E8A5A;
+  --low: #C24E1C;
+  --scrim: rgba(243, 241, 248, 0.8);
+}

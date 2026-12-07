@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reminders · Arjun notifications</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&amp;family=Noto+Sans+Telugu:wght@400;600&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0F0D1E; color: #F3F1FA; font-family: Outfit, 'Noto Sans Telugu', sans-serif; display: flex; flex-direction: column; align-items: center; padding: 60px 14px 24px">
+  <span style="font-size: 15px; color: #CFCBE3">Sunday 7 December</span>
+  <span style="font-size: 76px; font-weight: 300; line-height: 1.05; letter-spacing: -1px">21:02</span>
+
+  <div style="margin-top: 30px; width: 100%; display: flex; flex-direction: column; gap: 8px">
+    <sc-for list="{{notes}}" as="n" hint-placeholder-count="4">
+      <div style="background: {{n.bg}}; border-radius: 20px; padding: 12px 14px; display: flex; gap: 12px; align-items: flex-start">
+        <img src="/_blob/b104baaae8030f8ddc792a5369ebfbc3" alt="Arjun" style="flex: none; width: 38px; height: 38px; border-radius: 50%; object-fit: cover">
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+          <div style="display: flex; justify-content: space-between; font-size: 13px"><span style="font-weight: 700">Arjun sent you a message</span><span style="color: #CFCBE3">{{n.time}}</span></div>
+          <span style="font-size: 14px; line-height: 1.45">{{n.text}}</span>
+          <span style="font-size: 11px; color: #CFCBE3">{{n.why}}</span>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+
+  <span style="margin-top: auto; font-size: 12px; color: #CFCBE3">Stops the moment she finishes today's 30 min</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      notes: [
+        { time: 'now', bg: 'rgba(91,71,200,0.55)', text: 'Missing you here. Streak 12 days — let\'s not make it 0 tonight.', why: 'Nudge 3 · 1 hour before midnight' },
+        { time: '8:30 PM', bg: 'rgba(36,32,64,0.85)', text: 'నువ్వు రాకపోతే నేను ఎవరికి teach చేయాలి? 30 min. Just you and me.', why: 'Nudge 2 · her usual study time' },
+        { time: '1:15 PM', bg: 'rgba(36,32,64,0.85)', text: 'Lunch break? One Repeat Sentence. 2 minutes. Prove me wrong.', why: 'Nudge 1 · short task between shifts' },
+        { time: '8:00 AM', bg: 'rgba(36,32,64,0.85)', text: 'Good morning. Today: Describe Image. Tonight I\'m testing you.', why: 'Morning plan · every day' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

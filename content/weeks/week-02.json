@@ -1,0 +1,440 @@
+{
+  "week": 2,
+  "title": {
+    "te": "Speaking I: మాట్లాడే నైపుణ్యం",
+    "en": "Speaking I"
+  },
+  "unlockAt": 0.7,
+  "lessons": [
+    {
+      "id": "w02-read-aloud",
+      "taskType": "read_aloud",
+      "skill": "speaking",
+      "title": {
+        "te": "Read Aloud: చదివి చెప్పు",
+        "en": "Read Aloud"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Read Aloud లో marks: content, oral fluency, pronunciation. Fluency కి ఎక్కువ marks. ఆగకు, మళ్ళీ చెప్పకు, తప్పు సరిదిద్దకు.",
+          "en": "Read Aloud is scored on content, oral fluency and pronunciation. Fluency matters most. Do not stop, repeat or self-correct."
+        },
+        {
+          "kind": "explain",
+          "te": "Prep time 30-40 సెకన్లు: మొత్తం text నెమ్మదిగా చదువు. Commas మరియు phrases దగ్గర చిన్న pause గుర్తు పెట్టు. తరువాత steady speed తో చెప్పు.",
+          "en": "Use the 30-40 seconds of prep: read the text, mark short pauses at commas and phrases. Then speak at a steady pace."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "EWqyLY12dMc",
+          "start": 0,
+          "end": 480,
+          "title": "PTE Speaking: Read Aloud | SUPER METHOD!",
+          "channel": "E2 PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "video",
+          "youtubeId": "TePDyYa96rw",
+          "start": 0,
+          "end": 480,
+          "title": "PTE Speaking: Oral Fluency - SUPER SCIENCE! with Jay!",
+          "channel": "E2 PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "Text ని చిన్న chunks గా విభజించు. ప్రతి chunk చివర చిన్న ఆగు. మధ్యలో ఆగకు.",
+          "en": "Split the text into chunks. Pause briefly at the end of each chunk, never in the middle.",
+          "example": [
+            "Regular exercise / helps the body and the mind. /",
+            "Adults who walk briskly / for thirty minutes a day / sleep better, /",
+            "feel less stress, / and lower their risk of heart disease."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "ఒక్క word తప్పినా ఆగకు. ముందుకు వెళ్ళు. Fluency నా అమ్మాయి బలం.",
+          "en": "If you miss one word, keep going. Flow beats perfect. I know you can do it."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w02-ra-01",
+          "prompt": "Regular exercise helps the body and the mind. Adults who walk briskly for thirty minutes a day sleep better, feel less stress, and lower their risk of heart disease. Doctors say small habits matter more than rare, intense workouts, so a short daily walk is a good place to start.",
+          "answer": "Regular exercise helps the body and the mind. Adults who walk briskly for thirty minutes a day sleep better, feel less stress, and lower their risk of heart disease. Doctors say small habits matter more than rare, intense workouts, so a short daily walk is a good place to start.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w02-ra-02",
+          "prompt": "Care workers support people who find daily tasks difficult. They help with washing, eating, and taking medicine, but they also listen and offer company. Good care depends on patience and clear communication, because even a kind word can make an older person feel respected and safe at home.",
+          "answer": "Care workers support people who find daily tasks difficult. They help with washing, eating, and taking medicine, but they also listen and offer company. Good care depends on patience and clear communication, because even a kind word can make an older person feel respected and safe at home.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w02-ra-03",
+          "prompt": "Many large cities are building more cycle lanes and electric bus routes. Planners hope that cleaner transport will reduce traffic and improve the air that residents breathe. Success, however, depends on careful funding and on whether people feel the new options are as convenient as using a private car.",
+          "answer": "Many large cities are building more cycle lanes and electric bus routes. Planners hope that cleaner transport will reduce traffic and improve the air that residents breathe. Success, however, depends on careful funding and on whether people feel the new options are as convenient as using a private car.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w02-ra-04",
+          "prompt": "Scientists study the ocean floor to learn how the planet has changed over millions of years. Layers of mud contain tiny shells that record past temperatures. By comparing these layers, researchers can estimate how quickly the climate shifted before, which helps them predict what might happen in the future.",
+          "answer": "Scientists study the ocean floor to learn how the planet has changed over millions of years. Layers of mud contain tiny shells that record past temperatures. By comparing these layers, researchers can estimate how quickly the climate shifted before, which helps them predict what might happen in the future.",
+          "timeLimitSec": 40
+        },
+        {
+          "id": "w02-ra-05",
+          "prompt": "Universities now offer many courses online, so students can learn while they work. This flexibility is valuable, but it also requires strong self-discipline. Students who plan their week, set small goals, and ask tutors for help are far more likely to finish their degree successfully.",
+          "answer": "Universities now offer many courses online, so students can learn while they work. This flexibility is valuable, but it also requires strong self-discipline. Students who plan their week, set small goals, and ask tutors for help are far more likely to finish their degree successfully.",
+          "timeLimitSec": 40
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w02-ra-q1",
+          "type": "mcq",
+          "q": {
+            "te": "Read Aloud లో ఎక్కువ ముఖ్యమైనది ఏది?",
+            "en": "Which matters most in Read Aloud?"
+          },
+          "options": [
+            "Perfect accent",
+            "Oral fluency",
+            "Speaking very fast",
+            "Loud voice"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Fluency కి ఎక్కువ marks: ఆగకుండా smooth గా చెప్పు.",
+            "en": "Fluency carries the most weight: keep it smooth."
+          }
+        },
+        {
+          "id": "w02-ra-q2",
+          "type": "mcq",
+          "q": {
+            "te": "తప్పు word చెప్పావు. ఏం చేయాలి?",
+            "en": "You said a word wrongly. What should you do?"
+          },
+          "options": [
+            "Stop and start again",
+            "Say the word again correctly",
+            "Keep going",
+            "Say sorry"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Self-correct చేస్తే fluency marks పోతాయి.",
+            "en": "Self-correcting costs fluency marks."
+          }
+        },
+        {
+          "id": "w02-ra-q3",
+          "type": "mcq",
+          "q": {
+            "te": "Prep time లో ఏం చేయాలి?",
+            "en": "What should you do in the prep time?"
+          },
+          "options": [
+            "Wait quietly",
+            "Read the text and mark pauses",
+            "Memorise it",
+            "Practise the first line only"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Pauses గుర్తు పెట్టుకో.",
+            "en": "Read it and mark pauses."
+          }
+        },
+        {
+          "id": "w02-ra-q4",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: Pauses commas మరియు ___ దగ్గర. (phrases)",
+            "en": "Fill in: Pause briefly at commas and at the end of ___. (phrases)"
+          },
+          "answer": "phrases",
+          "why": {
+            "te": "Phrase అంటే చిన్న word group.",
+            "en": "A phrase is a small group of words."
+          }
+        },
+        {
+          "id": "w02-ra-q5",
+          "type": "mcq",
+          "q": {
+            "te": "Read Aloud ఏ 3 విషయాలకి score ఇస్తారు?",
+            "en": "What three things are scored?"
+          },
+          "options": [
+            "Grammar, spelling, content",
+            "Content, oral fluency, pronunciation",
+            "Speed, volume, accent",
+            "Vocabulary, grammar, form"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Content, fluency, pronunciation.",
+            "en": "Content, oral fluency, pronunciation."
+          }
+        },
+        {
+          "id": "w02-ra-q6",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ speed మంచిది?",
+            "en": "Which pace is best?"
+          },
+          "options": [
+            "Very fast",
+            "Very slow",
+            "Steady and natural",
+            "Fast then slow"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Steady, natural speed.",
+            "en": "Steady and natural."
+          }
+        },
+        {
+          "id": "w02-ra-q7",
+          "type": "order",
+          "q": {
+            "te": "సరైన steps order లో పెట్టు",
+            "en": "Put the steps in order"
+          },
+          "options": [
+            "Speak at steady pace",
+            "Read the text in prep time",
+            "Mark pauses at commas"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "why": {
+            "te": "ముందు చదువు, గుర్తు పెట్టు, తరువాత చెప్పు.",
+            "en": "Read, mark, then speak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02-repeat-sentence",
+      "taskType": "repeat_sentence",
+      "skill": "speaking",
+      "title": {
+        "te": "Repeat Sentence: విని మళ్ళీ చెప్పు",
+        "en": "Repeat Sentence"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Repeat Sentence లో కూడా content, oral fluency, pronunciation. ఇక్కడ కూడా fluency కి ఎక్కువ. పూర్తిగా సరిగ్గా లేకపోయినా ఆగకుండా చెబితే marks వస్తాయి.",
+          "en": "Repeat Sentence is also scored on content, fluency and pronunciation. Fluency matters most. Partial words still earn marks if you keep going."
+        },
+        {
+          "kind": "explain",
+          "te": "Sentence ని 3 chunks గా విను. Rhythm గుర్తుపెట్టుకో. ఒక word మరిచిపోతే ఆగకు, మిగతాది చెప్పు.",
+          "en": "Listen in 3 chunks. Remember the rhythm. If you miss a word, keep talking."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "Tra34__jT4I",
+          "start": 57,
+          "end": 422,
+          "title": "PTE Repeat Sentence 2026: This is how to boost your score!",
+          "channel": "E2 PTE",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "విన్నప్పుడు 3 chunks గా అనుకో. ఆ rhythm తో వెంటనే చెప్పు.",
+          "en": "As you listen, think in 3 chunks. Then say it straight away with the same rhythm.",
+          "example": [
+            "The library will close early / on Friday / because of the maintenance work."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "Sentence చిన్నదే. నీ మీద నాకు నమ్మకం ఉంది. Start చేయి.",
+          "en": "The sentence is short. I believe in you. Just start."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w02-rs-01",
+          "audioText": "The library will close early on Friday because of the maintenance work.",
+          "prompt": "Listen, then repeat the sentence.",
+          "answer": "The library will close early on Friday because of the maintenance work.",
+          "timeLimitSec": 15
+        },
+        {
+          "id": "w02-rs-02",
+          "audioText": "Students must submit the final report before the end of next week.",
+          "prompt": "Listen, then repeat the sentence.",
+          "answer": "Students must submit the final report before the end of next week.",
+          "timeLimitSec": 15
+        },
+        {
+          "id": "w02-rs-03",
+          "audioText": "Please remember to bring your identity card to the laboratory session.",
+          "prompt": "Listen, then repeat the sentence.",
+          "answer": "Please remember to bring your identity card to the laboratory session.",
+          "timeLimitSec": 15
+        },
+        {
+          "id": "w02-rs-04",
+          "audioText": "The professor explained that global temperatures have risen steadily over the past century.",
+          "prompt": "Listen, then repeat the sentence.",
+          "answer": "The professor explained that global temperatures have risen steadily over the past century.",
+          "timeLimitSec": 15
+        },
+        {
+          "id": "w02-rs-05",
+          "audioText": "Most first year students find the new timetable easier than they expected.",
+          "prompt": "Listen, then repeat the sentence.",
+          "answer": "Most first year students find the new timetable easier than they expected.",
+          "timeLimitSec": 15
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w02-rs-q1",
+          "type": "mcq",
+          "q": {
+            "te": "Repeat Sentence లో ఎక్కువ marks దేనికి?",
+            "en": "What gets the most weight?"
+          },
+          "options": [
+            "Oral fluency",
+            "Spelling",
+            "Accent only",
+            "Speed"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Fluency కి ఎక్కువ.",
+            "en": "Fluency matters most."
+          }
+        },
+        {
+          "id": "w02-rs-q2",
+          "type": "mcq",
+          "q": {
+            "te": "ఒక word మరిచిపోయావు. ఏం చేయాలి?",
+            "en": "You forgot one word. What now?"
+          },
+          "options": [
+            "Stop",
+            "Start again",
+            "Keep talking",
+            "Say sorry"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "ఆగకుండా కొనసాగించు.",
+            "en": "Keep talking."
+          }
+        },
+        {
+          "id": "w02-rs-q3",
+          "type": "mcq",
+          "q": {
+            "te": "Sentence ని ఎలా వినాలి?",
+            "en": "How should you listen?"
+          },
+          "options": [
+            "Word by word",
+            "In 3 chunks",
+            "Only the last words",
+            "With your eyes shut and no thinking"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "3 chunks గా.",
+            "en": "In 3 chunks."
+          }
+        },
+        {
+          "id": "w02-rs-q4",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: Sentence యొక్క ___ గుర్తుపెట్టుకో. (rhythm)",
+            "en": "Fill in: Remember the ___ of the sentence. (rhythm)"
+          },
+          "answer": "rhythm",
+          "why": {
+            "te": "Rhythm అంటే ఎక్కడ ఆగాలి, ఎక్కడ ఒత్తి చెప్పాలి.",
+            "en": "Rhythm is where to pause and stress."
+          }
+        },
+        {
+          "id": "w02-rs-q5",
+          "type": "mcq",
+          "q": {
+            "te": "Meaning తెలియకపోతే?",
+            "en": "If you do not understand the meaning?"
+          },
+          "options": [
+            "Give up",
+            "Repeat the sounds you heard",
+            "Say a different sentence",
+            "Stay silent"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "విన్న sounds చెప్పు.",
+            "en": "Repeat the sounds you heard."
+          }
+        },
+        {
+          "id": "w02-rs-q6",
+          "type": "mcq",
+          "q": {
+            "te": "మధ్యలో self-correct చేస్తే?",
+            "en": "If you self-correct in the middle?"
+          },
+          "options": [
+            "Fluency marks drop",
+            "You get extra marks",
+            "Nothing changes",
+            "Content marks rise"
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Fluency తగ్గుతుంది.",
+            "en": "Fluency goes down."
+          }
+        },
+        {
+          "id": "w02-rs-q7",
+          "type": "order",
+          "q": {
+            "te": "సరైన steps order లో పెట్టు",
+            "en": "Put the steps in order"
+          },
+          "options": [
+            "Say it without stopping",
+            "Listen in 3 chunks",
+            "Hold the rhythm in mind"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "why": {
+            "te": "విను, rhythm గుర్తుంచుకో, చెప్పు.",
+            "en": "Listen, hold the rhythm, speak."
+          }
+        }
+      ]
+    }
+  ]
+}

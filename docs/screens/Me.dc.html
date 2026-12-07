@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Me · readiness</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&amp;family=Noto+Sans+Telugu:wght@400;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#B9A9FF}a:hover{color:#D6CCFF}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #17142A; color: #F3F1FA; font-family: Outfit, 'Noto Sans Telugu', sans-serif; display: flex; flex-direction: column">
+  <div style="padding: 22px 20px 0; display: flex; flex-direction: column; gap: 4px">
+    <span style="font-size: 26px; font-weight: 800">Visa readiness</span>
+    <span style="font-size: 13px; color: #AAA5C4">Ready = 65+ in every skill, twice. Then book the official mock.</span>
+  </div>
+
+  <div style="margin: 16px 20px 0; background: #242040; border-radius: 20px; padding: 16px; display: flex; align-items: center; gap: 16px">
+    <div style="flex: none; width: 96px; height: 96px; border-radius: 50%; background: conic-gradient(#EDD063 0 62%, #2A2650 62% 100%); display: flex; align-items: center; justify-content: center">
+      <div style="width: 74px; height: 74px; border-radius: 50%; background: #242040; display: flex; flex-direction: column; align-items: center; justify-content: center">
+        <span style="font-size: 24px; font-weight: 900">62%</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <span style="font-size: 16px; font-weight: 700">On track for Week 10</span>
+      <span style="font-size: 13px; color: #AAA5C4; line-height: 1.4">Visa window: 6 months. Plan finishes with 3+ months to spare.</span>
+    </div>
+  </div>
+
+  <div style="margin: 16px 20px 0; display: flex; flex-direction: column; gap: 12px">
+    <sc-for list="{{skills}}" as="k" hint-placeholder-count="4">
+      <div style="display: flex; flex-direction: column; gap: 5px">
+        <div style="display: flex; justify-content: space-between; font-size: 13px"><span style="font-weight: 600">{{k.name}}</span><span style="font-weight: 800; color: {{k.color}}">{{k.val}}</span></div>
+        <div style="height: 8px; border-radius: 99px; background: #2A2650; position: relative; display: flex">
+          <span style="width: {{k.pct}}; height: 8px; border-radius: 99px; background: {{k.color}}"></span>
+          <span style="position: absolute; left: 65.5%; top: -3px; width: 2px; height: 14px; background: #F3F1FA"></span>
+          <span style="position: absolute; left: 72.2%; top: -3px; width: 2px; height: 14px; background: #EDD063"></span>
+        </div>
+      </div>
+    </sc-for>
+    <div style="display: flex; gap: 14px; font-size: 11px; color: #AAA5C4">
+      <span style="display: flex; align-items: center; gap: 5px"><span style="width: 2px; height: 10px; background: #F3F1FA"></span>59 pass</span>
+      <span style="display: flex; align-items: center; gap: 5px"><span style="width: 2px; height: 10px; background: #EDD063"></span>65 safe</span>
+    </div>
+  </div>
+
+  <span style="margin: 18px 20px 8px; font-size: 13px; font-weight: 600; color: #AAA5C4">Last 4 weeks · 24 of 28 days</span>
+  <div style="margin: 0 20px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px">
+    <sc-for list="{{days}}" as="d" hint-placeholder-count="28">
+      <span style="height: 22px; border-radius: 6px; background: {{d.c}}"></span>
+    </sc-for>
+  </div>
+
+  <nav style="margin-top: auto; display: flex; justify-content: space-around; padding: 10px 0 24px; background: #1F1B36; border-radius: 24px 24px 0 0">
+    <a href="SoftDusk.dc.html" style="text-decoration: none; color: #AAA5C4; font-size: 12px; font-weight: 600; padding: 8px">Home</a>
+    <a href="LearnMap.dc.html" style="text-decoration: none; color: #AAA5C4; font-size: 12px; font-weight: 600; padding: 8px">Learn</a>
+    <a href="StudyChat.dc.html" style="text-decoration: none; color: #AAA5C4; font-size: 12px; font-weight: 600; padding: 8px">Chat</a>
+    <a href="MockTest.dc.html" style="text-decoration: none; color: #AAA5C4; font-size: 12px; font-weight: 600; padding: 8px">Mock</a>
+    <a href="Me.dc.html" style="text-decoration: none; color: #B9A9FF; font-size: 12px; font-weight: 800; padding: 8px">Me</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const mk = (name, val) => ({ name, val, pct: Math.round(val / 90 * 100) + '%', color: val >= 59 ? '#5BD69A' : '#B9A9FF' });
+    const miss = [3, 11, 12, 20];
+    return {
+      skills: [mk('Speaking', 61), mk('Listening', 57), mk('Writing', 52), mk('Reading', 49)],
+      days: Array.from({ length: 28 }, (_, i) => ({ c: miss.includes(i) ? '#2A2650' : '#F68252' }))
+    };
+  }
+}
+</script>
+</body>
+</html>

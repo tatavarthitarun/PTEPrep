@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "d-ra-1",
+      "taskType": "read_aloud",
+      "skill": "speaking",
+      "prompt": "Regular exercise helps the body and the mind. Adults who walk briskly for thirty minutes a day sleep better, feel less stress, and lower their risk of heart disease. Doctors say small habits matter more than rare, intense workouts, so a short daily walk is a good place to start.",
+      "answer": "Regular exercise helps the body and the mind. Adults who walk briskly for thirty minutes a day sleep better, feel less stress, and lower their risk of heart disease. Doctors say small habits matter more than rare, intense workouts, so a short daily walk is a good place to start.",
+      "timeLimitSec": 40
+    },
+    {
+      "id": "d-ra-2",
+      "taskType": "read_aloud",
+      "skill": "speaking",
+      "prompt": "Care workers support people who find daily tasks difficult. They help with washing, eating, and taking medicine, but they also listen and offer company. Good care depends on patience and clear communication, because even a kind word can make an older person feel respected and safe at home.",
+      "answer": "Care workers support people who find daily tasks difficult. They help with washing, eating, and taking medicine, but they also listen and offer company. Good care depends on patience and clear communication, because even a kind word can make an older person feel respected and safe at home.",
+      "timeLimitSec": 40
+    },
+    {
+      "id": "d-rs-1",
+      "taskType": "repeat_sentence",
+      "skill": "speaking",
+      "prompt": "Listen, then repeat the sentence.",
+      "audioText": "The museum offers free guided tours on the first Saturday of every month.",
+      "answer": "The museum offers free guided tours on the first Saturday of every month.",
+      "timeLimitSec": 15
+    },
+    {
+      "id": "d-rs-2",
+      "taskType": "repeat_sentence",
+      "skill": "speaking",
+      "prompt": "Listen, then repeat the sentence.",
+      "audioText": "Students who miss the deadline should speak to their tutor as soon as possible.",
+      "answer": "Students who miss the deadline should speak to their tutor as soon as possible.",
+      "timeLimitSec": 15
+    },
+    {
+      "id": "d-swt-1",
+      "taskType": "summarize_written_text",
+      "skill": "writing",
+      "prompt": "Many towns now have community gardens where residents grow vegetables on unused land. These gardens give people fresh food at a low cost, and they also bring neighbours together. Older people enjoy the gentle exercise, while children learn where food comes from. Some councils offer small grants to help groups start a garden, but volunteers must still organise the work and look after the plants. Research suggests that people who garden regularly report less stress and a stronger sense of belonging. However, a garden needs water, tools and steady commitment. Without these, even a good idea can fail within a year. For this reason, successful projects usually begin small, share the tasks fairly, and ask local businesses for support.",
+      "answer": "Community gardens give residents cheap fresh food, stronger bonds and less stress, but they only last when volunteers share the work and commit steadily, so successful projects start small and seek local support.",
+      "timeLimitSec": 600
+    },
+    {
+      "id": "d-g-1",
+      "taskType": "grammar",
+      "skill": "grammar",
+      "type": "mcq",
+      "q": {
+        "te": "ఏ వాక్యం సరైనది?",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        "She work in a hospital.",
+        "She works in a hospital.",
+        "She working in a hospital.",
+        "She are work in a hospital."
+      ],
+      "answer": 1,
+      "why": {
+        "te": "She తో verb కి s: works.",
+        "en": "She takes works."
+      }
+    },
+    {
+      "id": "d-g-2",
+      "taskType": "grammar",
+      "skill": "grammar",
+      "type": "mcq",
+      "q": {
+        "te": "ఏ వాక్యం సరైనది?",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        "I met a old friend yesterday.",
+        "I meet an old friend yesterday.",
+        "I met an old friend yesterday.",
+        "I met old a friend yesterday."
+      ],
+      "answer": 2,
+      "why": {
+        "te": "Yesterday = past (met), old = vowel sound: an.",
+        "en": "Past tense met and an before old."
+      }
+    },
+    {
+      "id": "d-g-3",
+      "taskType": "grammar",
+      "skill": "grammar",
+      "type": "mcq",
+      "q": {
+        "te": "ఏ వాక్యం సరైనది?",
+        "en": "Which sentence is correct?"
+      },
+      "options": [
+        "There is many patients today.",
+        "There are many patients today.",
+        "There are many patient today.",
+        "There be many patients today."
+      ],
+      "answer": 1,
+      "why": {
+        "te": "Many patients = plural: There are.",
+        "en": "Plural: There are."
+      }
+    }
+  ]
+}

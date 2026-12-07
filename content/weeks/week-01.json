@@ -1,0 +1,812 @@
+{
+  "week": 1,
+  "title": {
+    "te": "నీకు కావాల్సిన Grammar",
+    "en": "Grammar you need"
+  },
+  "unlockAt": 0.7,
+  "lessons": [
+    {
+      "id": "w01-grammar-core",
+      "taskType": "grammar",
+      "skill": "grammar",
+      "title": {
+        "te": "Grammar basics: a/an/the, verbs, tenses",
+        "en": "Grammar you need 1: articles, verbs, tenses"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "a / an / the: ఒక కొత్త వస్తువుకి a లేదా an. ఏది అని ఇద్దరికీ తెలిస్తే the. \"an\" vowel sound ముందు.\nతప్పు: I am nurse → సరైనది: I am a nurse.",
+          "en": "Use a/an for one new thing, and the when both people know which one. Use an before a vowel sound.\nWrong: I am nurse. Right: I am a nurse."
+        },
+        {
+          "kind": "explain",
+          "te": "Subject-verb agreement: he / she / it తో verb కి s. I / you / they తో s లేదు.\nతప్పు: My sister work here → సరైనది: My sister works here.",
+          "en": "With he, she, it, the verb takes s. With I, you, they it does not.\nWrong: My sister work here. Right: My sister works here."
+        },
+        {
+          "kind": "explain",
+          "te": "ఒక వాక్యంలో tense మార్చకు. Yesterday అంటే past: went, worked, saw.\nతప్పు: Yesterday I go to work → సరైనది: Yesterday I went to work.",
+          "en": "Keep one tense in a sentence. Yesterday means past: went, worked, saw.\nWrong: Yesterday I go to work. Right: Yesterday I went to work."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "-zZau_dttRY",
+          "start": 0,
+          "end": 420,
+          "title": "Articles (a, an, the) - Lesson 1 - 7 Rules For Using Articles Correctly - English Grammar",
+          "channel": "Learn English Lab (Free English Lessons)",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "Mini check: ఏది? ఒకటా, చాలానా? ఎప్పుడు? ఈ 3 ప్రశ్నలు ప్రతి వాక్యానికి అడుగు.",
+          "en": "Mini check: which one? One or many? When? Ask these 3 questions for every sentence.",
+          "example": [
+            "Which one? → a / an / the",
+            "One or many? → works / work",
+            "When? → went / go"
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "పర్ఫెక్ట్ కావాల్సిన పనిలేదు. రోజుకి 3 వాక్యాలు సరిదిద్దు. నేను చూస్తున్నా.",
+          "en": "You do not need perfect. Fix 3 sentences a day. I am watching."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w01-l1-p1",
+          "prompt": "She work in a care home since two years.",
+          "answer": "She has worked in a care home for two years.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l1-p2",
+          "prompt": "Yesterday I go to shop and buy a bread.",
+          "answer": "Yesterday I went to the shop and bought some bread.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l1-p3",
+          "prompt": "He is engineer and he work very hard.",
+          "answer": "He is an engineer and he works very hard.",
+          "timeLimitSec": 60
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w01-l1-q1",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "I want to be a nurse.",
+            "I want to be nurse.",
+            "I want to be the nurse of.",
+            "I want to be an nurse."
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Job ముందు a వస్తుంది.",
+            "en": "A job name takes a before it."
+          }
+        },
+        {
+          "id": "w01-l1-q2",
+          "type": "mcq",
+          "q": {
+            "te": "సరైన వాక్యం ఏది?",
+            "en": "Which is correct?"
+          },
+          "options": [
+            "She waited for a hour.",
+            "She waited for an hour.",
+            "She waited for hour.",
+            "She waited for the a hour."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "hour లో h వినపడదు, vowel sound ఉంది కాబట్టి an.",
+            "en": "The h in hour is silent, so it starts with a vowel sound: an hour."
+          }
+        },
+        {
+          "id": "w01-l1-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "The patients needs help.",
+            "The patients need help.",
+            "The patients is need help.",
+            "The patients needing help."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Patients అంటే many, కాబట్టి need (s లేదు).",
+            "en": "Patients is plural, so the verb is need (no s)."
+          }
+        },
+        {
+          "id": "w01-l1-q4",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: My mother ___ in a hospital. (work)",
+            "en": "Fill in: My mother ___ in a hospital. (work)"
+          },
+          "answer": "works",
+          "why": {
+            "te": "mother = she, కాబట్టి works.",
+            "en": "Mother is she, so works."
+          }
+        },
+        {
+          "id": "w01-l1-q5",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "Last week we go to the park.",
+            "Last week we went to the park.",
+            "Last week we going to the park.",
+            "Last week we goes to the park."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Last week అంటే past, so went.",
+            "en": "Last week is past, so went."
+          }
+        },
+        {
+          "id": "w01-l1-q6",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: Yesterday she ___ a very long shift. (have)",
+            "en": "Fill in: Yesterday she ___ a very long shift. (have)"
+          },
+          "answer": "had",
+          "why": {
+            "te": "Yesterday కాబట్టి past: had.",
+            "en": "Yesterday needs past: had."
+          }
+        },
+        {
+          "id": "w01-l1-q7",
+          "type": "order",
+          "q": {
+            "te": "ఈ words ని సరైన order లో పెట్టు",
+            "en": "Put in order: [is, She, a, carer]"
+          },
+          "options": [
+            "is",
+            "She",
+            "a",
+            "carer"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "why": {
+            "te": "She is a carer.",
+            "en": "She is a carer."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01-grammar-nouns",
+      "taskType": "grammar",
+      "skill": "grammar",
+      "title": {
+        "te": "Grammar: plurals, in/on/at, there is/are",
+        "en": "Grammar you need 2: nouns, prepositions, there is/are"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Countable వాటికి many + plural: many books. Uncountable (water, advice, information) కి s పెట్టకు, much వాడు.\nతప్పు: informations → సరైనది: information.",
+          "en": "Countable nouns take many and a plural. Uncountable nouns (water, advice, information) take no s and use much.\nWrong: informations. Right: information."
+        },
+        {
+          "kind": "explain",
+          "te": "Time కి: at 5 pm, on Monday, in June. Place కి: at home, on the table, in the room.\nతప్పు: I woke up in 6 am → at 6 am.",
+          "en": "Time: at 5 pm, on Monday, in June. Place: at home, on the table, in the room.\nWrong: in 6 am. Right: at 6 am."
+        },
+        {
+          "kind": "explain",
+          "te": "There is + ఒకటి. There are + చాలా. There is two books అని చెప్పకు.\nThere are two books on the desk.",
+          "en": "There is + one thing. There are + many things.\nWrong: There is two books. Right: There are two books."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "YsagocS1wGo",
+          "start": 0,
+          "end": 358,
+          "title": "English Grammar Tricks - Countable & Uncountable Nouns",
+          "channel": "Learn English with Rebecca · engVid",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "Check: తరువాత వచ్చే noun ఒకటా చాలానా? అదే is/are ని, s ని నిర్ణయిస్తుంది.",
+          "en": "Check: is the next noun one or many? That decides is/are and the s.",
+          "example": [
+            "There is / one patient",
+            "There are / three patients",
+            "I need / some advice"
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "చిన్న మాటలే పెద్ద marks తీసుకుంటాయి: in, on, at, s. నువ్వు పట్టుకుంటావు.",
+          "en": "Little words cost big marks: in, on, at, s. You will catch them."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w01-l2-p1",
+          "prompt": "There is many peoples in the waiting room.",
+          "answer": "There are many people in the waiting room.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l2-p2",
+          "prompt": "I start work in 7 am on the Monday.",
+          "answer": "I start work at 7 am on Monday.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l2-p3",
+          "prompt": "Can you give me some informations about this medicines?",
+          "answer": "Can you give me some information about this medicine?",
+          "timeLimitSec": 60
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w01-l2-q1",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "She gave me many advices.",
+            "She gave me much advices.",
+            "She gave me some advice.",
+            "She gave me an advices."
+          ],
+          "answer": 2,
+          "why": {
+            "te": "advice ఒక uncountable; s లేదు.",
+            "en": "Advice is uncountable: no s."
+          }
+        },
+        {
+          "id": "w01-l2-q2",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "The meeting is in 9 am.",
+            "The meeting is on 9 am.",
+            "The meeting is at 9 am.",
+            "The meeting is at the 9 am."
+          ],
+          "answer": 2,
+          "why": {
+            "te": "గంటకి at.",
+            "en": "Use at for clock times."
+          }
+        },
+        {
+          "id": "w01-l2-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "There is three nurses today.",
+            "There are three nurses today.",
+            "There be three nurses today.",
+            "There am three nurses today."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Three nurses = many, so are.",
+            "en": "Three nurses is plural, so are."
+          }
+        },
+        {
+          "id": "w01-l2-q4",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: My birthday is ___ February. (in / on / at)",
+            "en": "Fill in: My birthday is ___ February. (in / on / at)"
+          },
+          "answer": "in",
+          "why": {
+            "te": "నెలకి in.",
+            "en": "Use in for months."
+          }
+        },
+        {
+          "id": "w01-l2-q5",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: We have a meeting ___ Friday. (in / on / at)",
+            "en": "Fill in: We have a meeting ___ Friday. (in / on / at)"
+          },
+          "answer": "on",
+          "why": {
+            "te": "రోజుకి on.",
+            "en": "Use on for days."
+          }
+        },
+        {
+          "id": "w01-l2-q6",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "I need some informations.",
+            "I need some information.",
+            "I need an information.",
+            "I need many information."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "information కి plural లేదు.",
+            "en": "Information has no plural."
+          }
+        },
+        {
+          "id": "w01-l2-q7",
+          "type": "order",
+          "q": {
+            "te": "ఈ words ని సరైన order లో పెట్టు",
+            "en": "Put in order: [on, There, a, is, table, the, cup]"
+          },
+          "options": [
+            "on",
+            "There",
+            "a",
+            "is",
+            "table",
+            "the",
+            "cup"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            6,
+            0,
+            5,
+            4
+          ],
+          "why": {
+            "te": "There is a cup on the table.",
+            "en": "There is a cup on the table."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01-grammar-sentences",
+      "taskType": "grammar",
+      "skill": "grammar",
+      "title": {
+        "te": "Grammar: full stops, capitals, connectors",
+        "en": "Grammar you need 3: sentences, punctuation, connectors"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "ప్రతి వాక్యంలో subject + verb ఉండాలి. లేకపోతే అది fragment.\nతప్పు: Because I was tired. → I stayed home because I was tired.",
+          "en": "Every sentence needs a subject and a verb. Without them it is a fragment.\nWrong: Because I was tired. Right: I stayed home because I was tired."
+        },
+        {
+          "kind": "explain",
+          "te": "రెండు ఆలోచనలని comma తో కలపకు (run-on). Full stop పెట్టు లేదా and / but / because వాడు.\nI was tired. I went home.",
+          "en": "Do not join two ideas with only a comma. Use a full stop or and / but / because.\nI was tired, so I went home."
+        },
+        {
+          "kind": "explain",
+          "te": "Capital letter: వాక్యం మొదట, పేర్లు, I, నెలలు, రోజులు. Connectors: however (కానీ), therefore (అందుకే), because (ఎందుకంటే).",
+          "en": "Capital letters: start of a sentence, names, I, months, days. Connectors: however, therefore, because."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "CBK5neCZOy8",
+          "start": 0,
+          "end": 102,
+          "title": "Stop These Writing Mistakes! Fragments, Run-Ons & Comma Splices Explained",
+          "channel": "Dr English",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "Writing లో ఈ pattern వాడు: Idea. However, opposite idea. Therefore, result.",
+          "en": "In writing use this pattern: Idea. However, opposite idea. Therefore, result.",
+          "example": [
+            "Care work is hard.",
+            "However, it is rewarding.",
+            "Therefore, many people choose it."
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "చిన్న వాక్యాలు, సరైన full stop. Long వాక్యం కంటే correct వాక్యం ఎక్కువ marks.",
+          "en": "Short sentences with a full stop beat long messy ones. Correct beats fancy."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w01-l3-p1",
+          "prompt": "Because the traffic was bad. We were late.",
+          "answer": "We were late because the traffic was bad.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l3-p2",
+          "prompt": "i work in a care home, i like my job.",
+          "answer": "I work in a care home. I like my job.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l3-p3",
+          "prompt": "The work is hard, therefore many people enjoy it.",
+          "answer": "The work is hard. However, many people enjoy it.",
+          "timeLimitSec": 60
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w01-l3-q1",
+          "type": "mcq",
+          "q": {
+            "te": "ఏది పూర్తి వాక్యం?",
+            "en": "Which is a complete sentence?"
+          },
+          "options": [
+            "Because it was raining.",
+            "When we arrived at the hospital.",
+            "The doctor arrived early.",
+            "Going to the market."
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Subject (doctor) + verb (arrived).",
+            "en": "It has a subject (doctor) and a verb (arrived)."
+          }
+        },
+        {
+          "id": "w01-l3-q2",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "I was late, I missed the bus.",
+            "I was late. I missed the bus.",
+            "I was late I missed the bus.",
+            "I was late, missed bus."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "రెండు ఆలోచనలు, రెండు వాక్యాలు.",
+            "en": "Two ideas, two sentences."
+          }
+        },
+        {
+          "id": "w01-l3-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "we live in london.",
+            "We live in london.",
+            "We live in London.",
+            "we live in London."
+          ],
+          "answer": 2,
+          "why": {
+            "te": "వాక్యం మొదట, London కి capital.",
+            "en": "Capital for the first word and for London."
+          }
+        },
+        {
+          "id": "w01-l3-q4",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: The exam was hard. ___, she passed. (However / Because)",
+            "en": "Fill in: The exam was hard. ___, she passed. (However / Because)"
+          },
+          "answer": "However",
+          "why": {
+            "te": "కష్టం కానీ pass: opposite idea, so However.",
+            "en": "Hard but passed: opposite ideas, so However."
+          }
+        },
+        {
+          "id": "w01-l3-q5",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: She was ill, ___ she stayed at home. (so / but)",
+            "en": "Fill in: She was ill, ___ she stayed at home. (so / but)"
+          },
+          "answer": "so",
+          "why": {
+            "te": "ఫలితం కాబట్టి so.",
+            "en": "It is a result, so so."
+          }
+        },
+        {
+          "id": "w01-l3-q6",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "I like tea however I prefer coffee.",
+            "I like tea. However, I prefer coffee.",
+            "I like tea, however I prefer coffee.",
+            "I like tea however, I prefer coffee."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "However ముందు full stop, తరువాత comma.",
+            "en": "Full stop before However, comma after."
+          }
+        },
+        {
+          "id": "w01-l3-q7",
+          "type": "mcq",
+          "q": {
+            "te": "ఏది సరైనది?",
+            "en": "Which is correct?"
+          },
+          "options": [
+            "I will see you on monday.",
+            "I will see you on Monday.",
+            "i will see you on Monday.",
+            "I will see you on MONday."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "రోజులకి capital.",
+            "en": "Days start with a capital letter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01-grammar-questions",
+      "taskType": "grammar",
+      "skill": "grammar",
+      "title": {
+        "te": "Grammar: comparing, questions, spelling",
+        "en": "Grammar you need 4: comparatives, questions, spelling traps"
+      },
+      "cards": [
+        {
+          "kind": "explain",
+          "te": "Short adjective కి -er: taller. Long adjective కి more: more expensive. than వాడు. \"more taller\" తప్పు.\nThis bus is cheaper than that one.",
+          "en": "Short adjectives take -er: taller. Long ones take more: more expensive. Use than. Never \"more taller\".\nThis bus is cheaper than that one."
+        },
+        {
+          "kind": "explain",
+          "te": "Questions: question word + helper (do/does/did/is) + subject + verb.\nతప్పు: Where you live? → Where do you live?",
+          "en": "Questions: question word + helper (do/does/did/is) + subject + verb.\nWrong: Where you live? Right: Where do you live?"
+        },
+        {
+          "kind": "explain",
+          "te": "Spelling traps: receive (i before e కాదు), definitely, separate, necessary, government. Writing లో అనుమానం ఉంటే సులభమైన word వాడు.",
+          "en": "Spelling traps: receive, definitely, separate, necessary, government. If unsure in writing, use a simpler word."
+        },
+        {
+          "kind": "video",
+          "youtubeId": "tNQERnJs4_Y",
+          "start": 0,
+          "end": 353,
+          "title": "Questions in English (Word Order)",
+          "channel": "Teachers Mark and Matt",
+          "verified": "2026-12-07"
+        },
+        {
+          "kind": "template",
+          "te": "Question formula: Where + do + you + live? ఒక్కో ముక్క ఒక్కో చోట.",
+          "en": "Question formula: Where + do + you + live? One piece in each place.",
+          "example": [
+            "Where",
+            "do",
+            "you",
+            "live?"
+          ]
+        },
+        {
+          "kind": "tip",
+          "te": "Spelling కోసం ఈ 5 words ని ఈ వారం ఒకసారి రాసి చూడు. ఇది నాకు ఇష్టం, నువ్వు చేస్తావు.",
+          "en": "Write those 5 spelling words once this week. I like it when you do the small things."
+        }
+      ],
+      "practice": [
+        {
+          "id": "w01-l4-p1",
+          "prompt": "My new job is more better than my old job.",
+          "answer": "My new job is better than my old job.",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l4-p2",
+          "prompt": "What time you finish work today?",
+          "answer": "What time do you finish work today?",
+          "timeLimitSec": 60
+        },
+        {
+          "id": "w01-l4-p3",
+          "prompt": "I will recieve the seperate letter tomorrow.",
+          "answer": "I will receive the separate letter tomorrow.",
+          "timeLimitSec": 60
+        }
+      ],
+      "quiz": [
+        {
+          "id": "w01-l4-q1",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "She is more taller than me.",
+            "She is taller than me.",
+            "She is tallest than me.",
+            "She is more tall than me."
+          ],
+          "answer": 1,
+          "why": {
+            "te": "Short word కి -er, more వద్దు.",
+            "en": "Short adjective: -er, no more."
+          }
+        },
+        {
+          "id": "w01-l4-q2",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "This course is more expensive than that one.",
+            "This course is expensiver than that one.",
+            "This course is more expensive that that one.",
+            "This course is most expensive than that one."
+          ],
+          "answer": 0,
+          "why": {
+            "te": "Long word కి more, than తో.",
+            "en": "Long adjective: more, with than."
+          }
+        },
+        {
+          "id": "w01-l4-q3",
+          "type": "mcq",
+          "q": {
+            "te": "ఏ వాక్యం సరైనది?",
+            "en": "Which sentence is correct?"
+          },
+          "options": [
+            "Where you work?",
+            "Where work you?",
+            "Where do you work?",
+            "Where you do work?"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "Question word + do + you + verb.",
+            "en": "Question word + do + you + verb."
+          }
+        },
+        {
+          "id": "w01-l4-q4",
+          "type": "fill",
+          "q": {
+            "te": "ఖాళీ నింపు: What time ___ the shift start? (do / does)",
+            "en": "Fill in: What time ___ the shift start? (do / does)"
+          },
+          "answer": "does",
+          "why": {
+            "te": "shift = it, కాబట్టి does.",
+            "en": "The shift is it, so does."
+          }
+        },
+        {
+          "id": "w01-l4-q5",
+          "type": "order",
+          "q": {
+            "te": "ఈ words ని సరైన order లో పెట్టు",
+            "en": "Put in order: [you, do, Why, here, work]"
+          },
+          "options": [
+            "you",
+            "do",
+            "Why",
+            "here",
+            "work"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            4,
+            3
+          ],
+          "why": {
+            "te": "Why do you work here? ",
+            "en": "Why do you work here?"
+          }
+        },
+        {
+          "id": "w01-l4-q6",
+          "type": "mcq",
+          "q": {
+            "te": "సరైన spelling ఏది?",
+            "en": "Which spelling is correct?"
+          },
+          "options": [
+            "recieve",
+            "receive",
+            "receve",
+            "receeve"
+          ],
+          "answer": 1,
+          "why": {
+            "te": "receive: c తరువాత ei.",
+            "en": "receive: ei after c."
+          }
+        },
+        {
+          "id": "w01-l4-q7",
+          "type": "mcq",
+          "q": {
+            "te": "సరైన spelling ఏది?",
+            "en": "Which spelling is correct?"
+          },
+          "options": [
+            "definately",
+            "definitly",
+            "definitely",
+            "defanitely"
+          ],
+          "answer": 2,
+          "why": {
+            "te": "definitely.",
+            "en": "definitely."
+          }
+        }
+      ]
+    }
+  ]
+}
