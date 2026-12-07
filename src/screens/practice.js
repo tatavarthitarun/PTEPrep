@@ -2,16 +2,17 @@ import { h, icons, waveSvg, fmtSec } from '../lib/dom.js';
 import { findLesson, getDiagnostic } from '../lib/content.js';
 import { getState, addAttempt, updateProfile } from '../lib/store.js';
 import { markSpeaking, markWriting } from '../lib/ai.js';
-import { isSpeakingTask, countWords } from '../lib/prompts.js';
+import { isSpeakingTask, countWords, subLabel } from '../lib/prompts.js';
+import { maxRecordSec } from '../lib/limits.js';
 import { holdToRecord, playBlob } from '../lib/recorder.js';
-import { speak, stopSpeaking } from '../lib/tts.js';
+import { stopSpeaking } from '../lib/tts.js';
 import { clampScore, PASS } from '../lib/progress.js';
 import { taskLabel } from '../lib/plan.js';
 import { avatarLink, bubbleTeEn } from './ui.js';
+import { listenPlayer, questionCard } from './quizcard.js';
 
 const WRITING_LIMITS = { write_essay: [200, 300], summarize_written_text: [5, 75], summarize_spoken_text: [50, 70] };
 const chipClass = (v) => (v >= PASS ? 'good' : v >= 50 ? 'mid' : 'low');
-const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export default function practice({ lessonId }) {
   const isDiag = lessonId === 'diagnostic';
@@ -40,20 +41,15 @@ export default function practice({ lessonId }) {
   const typing = () => add(h('div', { class: 'bubble' }, h('span', { class: 'typing' }, 'Arjun is listening…')));
 
   /* ---------- practice items ---------- */
-  function listenPlayer(text) {
-    const lab = h('span', { class: 'lab' }, 'Tap to listen');
-    const btn = h('button', { 'aria-label': 'Play the audio' }, icons.play(16));
-    btn.onclick = () => { lab.textContent = 'Playing…'; speak(text, { onEnd: () => { lab.textContent = 'Played, tap to replay'; } }); };
-    return h('div', { class: 'listen' }, btn, h('span', { class: 'track' }), lab);
-  }
-
   function postItem() {
     const item = items[idx];
     const taskType = item.taskType || lesson.taskType;
     sub.textContent = `${taskLabel(taskType)} · ${idx + 1} of ${items.length}`;
     refreshPill();
     const speaking = isSpeakingTask(taskType);
-    const intro = item.audioText && speaking
+    const intro = taskType === 'write_from_dictation'
+      ? ['ఒక్కసారి విను, విన్నది exact గా టైప్ చెయ్యి. Spelling ముఖ్యం.', 'Listen, then type exactly what you hear. Spelling counts.']
+      : item.audioText && speaking
       ? ['ఒక్కసారి విను, తర్వాత అలాగే చెప్పు. Ready?', 'Listen once, then repeat. Ready?']
       : speaking ? ['ఇది గట్టిగా చెప్పు. Ready?', 'Say this out loud. Ready?']
       : ['నీ answer రాయి. Ready?', 'Write your answer. Ready?'];
@@ -69,7 +65,7 @@ export default function practice({ lessonId }) {
     const line = res.line.startsWith(String(res.score)) ? res.line : `${res.score}. ${res.line}`;
     const b = h('div', { class: 'bubble' }, h('span', { style: `font-size:15px;font-weight:700;${res.score >= PASS ? 'color:var(--cta)' : ''}` }, line));
     const chips = Object.entries(res.sub).filter(([, v]) => v != null);
-    if (chips.length) b.append(h('div', { class: 'chips' }, chips.map(([k, v]) => h('span', { class: `chip ${chipClass(v)}` }, `${cap(k)} ${v}`))));
+    if (chips.length) b.append(h('div', { class: 'chips' }, chips.map(([k, v]) => h('span', { class: `chip ${chipClass(v)}` }, `${subLabel(k)} ${v}`))));
     if (res.fixTe) b.append(h('span', { class: 'te-line' }, res.fixTe));
     if (res.fixEn) b.append(h('span', { class: 'en-line' }, res.fixEn));
     return b;
@@ -96,7 +92,7 @@ export default function practice({ lessonId }) {
     const slot = h('div', { style: 'width:100%' });
     rec?.destroy();
     rec = holdToRecord(btn, {
-      maxSec: item.timeLimitSec || 40,
+      maxSec: maxRecordSec(taskType),
       onState: (s) => {
         btn.classList.toggle('live', s === 'recording');
         hint.textContent = { recording: 'Recording… let go to send', denied: 'Microphone is blocked. Allow it in your browser settings.', short: 'Too short. Hold a little longer.', idle: 'Hold to answer' }[s];
@@ -166,51 +162,12 @@ export default function practice({ lessonId }) {
     const q = quiz[qi];
     sub.textContent = `Quiz · ${qi + 1} of ${quiz.length}`;
     composer.replaceChildren();
-    const card = h('div', { class: 'quiz-card' }, h('span', { class: 'q-te te' }, q.q.te), h('span', { class: 'q-en' }, q.q.en));
-    const body = h('div', { style: 'display:flex;flex-direction:column;gap:8px' });
-    card.append(body);
-    add(card);
-    const done = (ok, shown) => {
+    add(questionCard(q, (ok) => {
       correct += ok ? 1 : 0;
       if (q.skill) { const s = (perSkill[q.skill] ||= { ok: 0, n: 0 }); s.n++; s.ok += ok ? 1 : 0; }
-      card.append(h('span', { class: 'why', style: `color:${ok ? 'var(--ok)' : 'var(--flame)'};font-weight:700` }, ok ? 'Correct' : `Not this time${shown ? `: ${shown}` : ''}`));
-      if (q.why) card.append(h('span', { class: 'why te' }, q.why.te), h('span', { class: 'q-en' }, q.why.en));
       composer.replaceChildren(h('button', { class: 'btn cta', style: 'width:100%', onclick: () => { qi++; qi < quiz.length ? showQuestion() : finish(); } }, qi < quiz.length - 1 ? 'Next' : 'See result'));
       scroll();
-    };
-    if (q.type === 'mcq') {
-      q.options.forEach((o, k) => {
-        const b = h('button', { class: 'opt' }, o);
-        b.onclick = () => {
-          body.querySelectorAll('.opt').forEach((x, j) => { x.disabled = true; x.classList.toggle('right', j === q.answer); x.classList.toggle('wrong', j === k && k !== q.answer); });
-          done(k === q.answer, q.options[q.answer]);
-        };
-        body.append(b);
-      });
-    } else if (q.type === 'order') {
-      const picked = [];
-      const line = h('span', { class: 'q-en' }, 'Tap in the right order.');
-      const btns = q.options.map((o, k) => {
-        const b = h('button', { class: 'opt' }, o);
-        b.onclick = () => {
-          picked.push(k); b.disabled = true; b.classList.add('sel'); b.textContent = `${picked.length}. ${o}`;
-          if (picked.length === q.options.length) {
-            const ok = picked.every((p, j) => p === q.answer[j]);
-            btns.forEach((x) => { x.disabled = true; });
-            done(ok, q.answer.map((a) => q.options[a]).join(' → '));
-          }
-        };
-        return b;
-      });
-      body.append(line, ...btns);
-    } else {
-      const input = h('input', { class: 'fill-input', 'aria-label': 'Your answer', autocomplete: 'off', autocapitalize: 'none' });
-      const check = h('button', { class: 'btn ghost', style: 'min-height:44px', onclick: () => {
-        input.disabled = check.disabled = true;
-        done(input.value.trim().toLowerCase() === String(q.answer).trim().toLowerCase(), q.answer);
-      } }, 'Check');
-      body.append(input, check);
-    }
+    }));
   }
 
   function finish() {

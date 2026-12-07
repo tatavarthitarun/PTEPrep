@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   localDate, addDays, streak, recentDays, recordSkill, skillScore, clampScore, isCleared, lessonUnlocked, weekUnlocked, weekStatus,
-  currentLesson, readiness, todayPlan, chatGate, deriveState, flattenLessons,
+  currentLesson, readiness, todayPlan, chatGate, deriveState, flattenLessons, warmupItems, activitySummary,
 } from '../src/lib/progress.js';
 
 const L = (id) => ({ id });
@@ -146,5 +146,34 @@ describe('deriveState', () => {
     expect(s.streak.count).toBe(0);
     expect(s.diagnostic).toBeNull();
     expect(s.readiness.percent).toBe(0);
+  });
+});
+
+describe('grammar warm-up', () => {
+  const q = (id) => ({ id, type: 'mcq', q: { te: 't', en: 'e' }, options: ['a', 'b'], answer: 0 });
+  const w = [{ week: 1, lessons: [{ id: 'g1', quiz: Array.from({ length: 12 }, (_, i) => q(`q${i}`)) }] }];
+  it('gives 5 questions a day, a different set the next day, wrapping through the pool', () => {
+    const d1 = warmupItems(w, '2026-12-07'), d2 = warmupItems(w, '2026-12-08');
+    expect(d1).toHaveLength(5); expect(d1[0].skill).toBe('grammar');
+    expect(d1.map((x) => x.id)).not.toEqual(d2.map((x) => x.id));
+    expect(warmupItems(w, '2026-12-07').map((x) => x.id)).toEqual(d1.map((x) => x.id)); // deterministic
+    const seen = new Set(Array.from({ length: 12 }, (_, i) => warmupItems(w, `2026-12-${String(i + 1).padStart(2, '0')}`).map((x) => x.id)).flat());
+    expect(seen.size).toBe(12);
+  });
+  it('is empty without week 1 quiz items', () => { expect(warmupItems([], '2026-12-07')).toEqual([]); expect(warmupItems([{ week: 2, lessons: [] }], '2026-12-07')).toEqual([]); });
+  it('warm-up step is done only after a warmup attempt (when there is something to ask)', () => {
+    const now = Date.UTC(2026, 11, 7, 12, 0);
+    const lesson = { id: 'a', quiz: [q('x')] };
+    const wk = [{ week: 1, lessons: [lesson] }];
+    const open = { id: '1', kind: 'open', ts: Date.UTC(2026, 11, 7, 10) };
+    expect(deriveState([open], wk, 'Europe/London', now).plan.next.key).toBe('warmup');
+    const withWarm = deriveState([open, { id: '2', kind: 'warmup', skill: 'grammar', pct: 1, ts: Date.UTC(2026, 11, 7, 11) }], wk, 'Europe/London', now);
+    expect(withWarm.plan.steps[0].done).toBe(true);
+  });
+  it('builds the compact activity summary', () => {
+    const now = Date.UTC(2026, 11, 7, 12, 0);
+    const wk = [{ week: 1, lessons: [{ id: 'a', title: { en: 'Articles' } }] }];
+    const derived = deriveState([{ id: '1', kind: 'practice', skill: 'speaking', score: 50, ts: Date.UTC(2026, 11, 7, 10) }], wk, 'Europe/London', now);
+    expect(activitySummary({ derived, weeks: wk, studyHours: [20], todayDoneDate: null })).toEqual({ lastActiveDate: '2026-12-07', streak: 1, nextLessonTitle: 'Articles', studyHours: [20], todayDoneDate: null });
   });
 });

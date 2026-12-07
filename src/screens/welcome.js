@@ -12,7 +12,7 @@ export default function welcome() {
   const markPct = pctOf(PASS);
 
   const bars = diag
-    ? h('div', { class: 'bars' }, SKILLS4.filter((s) => diag[s] != null).map((s) => {
+    ? h('div', { class: 'bars' }, [...SKILLS4, 'grammar'].filter((s) => diag[s] != null).map((s) => {
         const v = diag[s]; const gap = Math.max(0, PASS - v);
         return h('div', {},
           h('div', { class: 'bar-head' }, h('b', {}, SKILL_LABEL[s]), h('span', { class: 'muted' }, `${v} now · `, h('span', { class: 'gap-to' }, gap ? `+${gap} to go` : 'there already'))),

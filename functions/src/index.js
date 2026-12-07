@@ -1,17 +1,15 @@
 // PTEPrep Cloud Functions (2nd gen, europe-west2). Deploy with `firebase deploy --only functions`.
-import { readdirSync, readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { onSchedule } from 'firebase-functions/v2/scheduler';
 import { logger } from 'firebase-functions/v2';
 import { initializeApp } from 'firebase-admin/app';
 import { getFirestore, FieldValue } from 'firebase-admin/firestore';
 import { getMessaging } from 'firebase-admin/messaging';
+import { getAuth } from 'firebase-admin/auth';
 import { GoogleGenAI } from '@google/genai';
-import { planReminder, daysMissed, shouldAlertCoach, localParts, DEFAULT_TZ } from './planner.js';
+import { planReminder, daysMissed, shouldAlertCoach, localParts, readActivity, DEFAULT_TZ } from './planner.js';
+import { isAllowedEmail } from './allow.js';
 import { reminderPrompt, cleanMessage, fallbackMessage } from './messages.js';
-import { MODEL_NAME } from './shared/model.js';
-import { localDate, streak as calcStreak, currentLesson } from './shared/progress.js';
+import { REMINDER_MODEL } from './shared/model.js';
 
 initializeApp();
 const db = getFirestore();
@@ -19,16 +17,13 @@ const REGION = 'europe-west2';
 const SLOT_ORDER = ['morning', 'midday', 'usual', 'late'];
 const BAD_TOKEN = ['messaging/registration-token-not-registered', 'messaging/invalid-registration-token', 'messaging/invalid-argument'];
 
-const weeksDir = join(dirname(fileURLToPath(import.meta.url)), 'shared', 'weeks');
-const weeks = readdirSync(weeksDir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(weeksDir, f), 'utf8')));
-
 /** Gemini on Vertex AI (global endpoint). Returns a cleaned line or null on any problem. */
 async function aiMessage(ctx) {
   try {
     const ai = new GoogleGenAI({ vertexai: true, project: process.env.GCLOUD_PROJECT, location: 'global' });
     const { system, user } = reminderPrompt(ctx);
     const res = await ai.models.generateContent({
-      model: MODEL_NAME,
+      model: REMINDER_MODEL,
       contents: user,
       config: { systemInstruction: system, maxOutputTokens: 200, temperature: 0.9 },
     });
@@ -62,15 +57,20 @@ async function coachDevices() {
   return refs;
 }
 
+/** Invite allowlist: a user whose email is not in config/app.allowedEmails gets no reminders and no AI call. */
+async function isInvited(uid, allowedEmails) {
+  try { return isAllowedEmail((await getAuth().getUser(uid)).email, allowedEmails); } catch { return false; }
+}
+
 async function processUser(uid, deviceRefs, nowMs, coachRefs) {
   const userSnap = await db.doc(`users/${uid}`).get();
   const u = userSnap.data() ?? {};
   const tz = u.tz || DEFAULT_TZ;
   const { date: today } = localParts(nowMs, tz);
 
-  const attempts = (await db.collection(`users/${uid}/attempts`).orderBy('ts', 'desc').limit(300).get()).docs.map((d) => d.data());
-  const dates = [...new Set(attempts.map((a) => localDate(a.ts, tz)))].sort();
-  const last = dates.at(-1) ?? null;
+  // The client keeps users/{uid}.activity up to date after every completed item; no attempts are read here.
+  const act = readActivity(u, today);
+  const last = act.lastActiveDate;
   const missed = daysMissed(last, today);
 
   // Coach alert: once per streak break.
@@ -83,16 +83,12 @@ async function processUser(uid, deviceRefs, nowMs, coachRefs) {
 
   const remRef = db.doc(`users/${uid}/reminders/${today}`);
   const sent = (await remRef.get()).data()?.sent ?? [];
-  const plan = planReminder({ nowMs, tz, studyHours: u.studyHours, todayDoneDate: u.todayDoneDate, sent });
+  const plan = planReminder({ nowMs, tz, studyHours: act.studyHours, todayDoneDate: act.todayDoneDate, sent });
   if (!plan.send) return;
 
-  const best = {};
-  for (const a of attempts) if (a.kind === 'quiz' && a.lessonId) best[a.lessonId] = Math.max(best[a.lessonId] ?? 0, a.pct ?? 0);
-  const cur = currentLesson(weeks, best);
-  const streakCount = calcStreak(dates, today).count;
-  const ctx = { slot: plan.slot, streak: streakCount, nextLesson: cur?.lesson.title.en ?? '', missed };
+  const ctx = { slot: plan.slot, streak: act.streak, nextLesson: act.nextLessonTitle, missed };
   const dayNumber = Math.floor(Date.parse(today) / 86400000);
-  const body = (await aiMessage(ctx)) ?? fallbackMessage({ streak: streakCount, dayNumber, slotIndex: SLOT_ORDER.indexOf(plan.slot) });
+  const body = (await aiMessage(ctx)) ?? fallbackMessage({ streak: act.streak, dayNumber, slotIndex: SLOT_ORDER.indexOf(plan.slot) });
 
   // Record first so a crash mid-send can never double-send.
   await remRef.set({ sent: FieldValue.arrayUnion(plan.slot), updatedAt: FieldValue.serverTimestamp() }, { merge: true });
@@ -111,7 +107,10 @@ export const reminderTick = onSchedule({ schedule: 'every 30 minutes', region: R
   }
   if (!byUser.size) return;
   const coachRefs = await coachDevices();
+  const allowedEmails = (await db.doc('config/app').get()).data()?.allowedEmails ?? [];
   for (const [uid, refs] of byUser) {
-    try { await processUser(uid, refs, nowMs, coachRefs); } catch (e) { logger.error('reminder failed for user', { uid, err: e?.message }); }
+    try {
+      if (!(await isInvited(uid, allowedEmails))) { logger.info('skipping uninvited user', { uid }); continue; }
+      await processUser(uid, refs, nowMs, coachRefs); } catch (e) { logger.error('reminder failed for user', { uid, err: e?.message }); }
   }
 });

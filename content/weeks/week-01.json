@@ -27,8 +27,8 @@
         },
         {
           "kind": "explain",
-          "te": "ఒక వాక్యంలో tense మార్చకు. Yesterday అంటే past: went, worked, saw.\nతప్పు: Yesterday I go to work → సరైనది: Yesterday I went to work.",
-          "en": "Keep one tense in a sentence. Yesterday means past: went, worked, saw.\nWrong: Yesterday I go to work. Right: Yesterday I went to work."
+          "te": "Time స్పష్టంగా ఉంచు: కారణం లేకుండా tense మార్చకు. Yesterday అంటే past: went, worked, saw. కారణం ఉంటే మార్చొచ్చు.\nతప్పు: Yesterday I go to work → సరైనది: Yesterday I went to work.\nసరైన mixed: I worked here last year, and now I work at a new clinic.",
+          "en": "Keep the time clear: don't switch tense without a reason. Yesterday means past: went, worked, saw. A real change of time is fine.\nWrong: Yesterday I go to work. Right: Yesterday I went to work.\nCorrect mixed tense: I worked here last year, and now I work at a new clinic."
         },
         {
           "kind": "video",

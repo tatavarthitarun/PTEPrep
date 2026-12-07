@@ -16,6 +16,7 @@ export const findLesson = (id) => {
  * content/diagnostic.json is written by another worker. Accepted shapes:
  *  - lesson-like: { practice: [...], quiz: [...] }
  *  - { items: [{ id, skill, taskType, prompt, audioText?, timeLimitSec? }], quiz?: [...] }
+ *    (items with type mcq|order|fill and a q are auto-marked quiz questions and move to the quiz, keeping skill)
  *  - { lessons: [lesson, ...] }  (practice/quiz of all lessons are concatenated)
  * Returns { title, lesson } where lesson is a normalised lesson-shaped object, or null when absent/unusable.
  */
@@ -34,7 +35,11 @@ export function normaliseDiagnostic(d) {
     practice = tag(d.items || d.practice || [], d.skill, d.taskType);
     quiz = d.quiz || [];
   }
-  practice = practice.filter((p) => p.skill && p.taskType);
-  if (!practice.length) return null;
+  // Auto-marked questions (mcq | order | fill) written as items go to the quiz, tagged with their skill so the
+  // check can report a score per skill (reading, listening, grammar). Everything else is AI or code marked practice.
+  const autoMarked = (p) => ['mcq', 'order', 'fill'].includes(p.type);
+  quiz = [...practice.filter((p) => autoMarked(p) && p.skill).map((p) => ({ ...p })), ...quiz];
+  practice = practice.filter((p) => p.skill && p.taskType && !autoMarked(p));
+  if (!practice.length && !quiz.length) return null;
   return { title: d.title, lesson: { id: 'diagnostic', title: d.title || { te: 'నీ 10-నిమిషాల check', en: 'Your 10-minute check' }, skill: 'speaking', taskType: 'diagnostic', cards: [], practice, quiz } };
 }

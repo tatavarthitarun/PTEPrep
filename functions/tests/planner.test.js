@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { planReminder, usualMinutes, slotsFor, localParts, daysMissed, shouldAlertCoach, MAX_PER_DAY } from '../src/planner.js';
+import { readActivity, planReminder, usualMinutes, slotsFor, localParts, daysMissed, shouldAlertCoach, MAX_PER_DAY } from '../src/planner.js';
 import { cleanMessage, fallbackMessage, FALLBACKS } from '../src/messages.js';
 
 const utc = (s) => Date.parse(s);
@@ -93,5 +93,25 @@ describe('messages', () => {
     expect(cleanMessage('x'.repeat(141))).toBeNull();
     expect(cleanMessage('')).toBeNull();
     expect(cleanMessage(undefined)).toBeNull();
+  });
+});
+
+describe('activity summary (client-written, no attempts scan)', () => {
+  const activity = { lastActiveDate: '2026-12-06', streak: 5, nextLessonTitle: 'Read Aloud', studyHours: [19, 19, 20], todayDoneDate: '2026-12-06' };
+  it('reads the compact summary and keeps a live streak', () => {
+    expect(readActivity({ activity }, '2026-12-07')).toEqual({ lastActiveDate: '2026-12-06', streak: 5, nextLessonTitle: 'Read Aloud', studyHours: [19, 19, 20], todayDoneDate: '2026-12-06' });
+  });
+  it('a stored streak is zero once a whole day was missed', () => {
+    expect(readActivity({ activity }, '2026-12-08').streak).toBe(0);
+  });
+  it('feeds the planner and missed-day alert', () => {
+    const a = readActivity({ activity }, '2026-12-07');
+    expect(planReminder({ nowMs: Date.parse('2026-12-07T19:00:00Z'), studyHours: a.studyHours, todayDoneDate: a.todayDoneDate })).toMatchObject({ send: true, slot: 'usual' });
+    const stale = readActivity({ activity }, '2026-12-09');
+    expect(shouldAlertCoach({ missed: daysMissed(stale.lastActiveDate, '2026-12-09'), lastActiveDate: stale.lastActiveDate })).toBe(true);
+  });
+  it('no summary yet means nothing known, never a crash', () => {
+    expect(readActivity({}, '2026-12-07')).toMatchObject({ lastActiveDate: null, streak: 0, nextLessonTitle: '' });
+    expect(readActivity(undefined, '2026-12-07').lastActiveDate).toBeNull();
   });
 });

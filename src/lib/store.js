@@ -1,9 +1,10 @@
 // App state: profile + attempt log + chat. localStorage cache first (instant open), Firestore for sync.
 // Firestore layout: users/{uid} (name, tz, tone, diagnostic), users/{uid}/attempts/{autoId}, users/{uid}/chat/personal.
-import { doc, getDoc, setDoc, collection, getDocs, query, orderBy, limit } from 'firebase/firestore';
+import { doc, getDoc, setDoc, collection, getDocs, query, orderBy, limit, runTransaction } from 'firebase/firestore';
 import { db } from './firebase.js';
 import { getWeeks } from './content.js';
-import { deriveState, DEFAULT_TZ, localDate } from './progress.js';
+import { deriveState, DEFAULT_TZ, localDate, activitySummary } from './progress.js';
+import { consume } from './limits.js';
 
 const KEY = 'pte.state.v1';
 const listeners = new Set();
@@ -79,17 +80,41 @@ export function addAttempt(attempt) {
   return a;
 }
 
-/** When today's 30 min finishes, tell the reminder planner (stops nudges) and log the usual study hour. */
+/**
+ * After every completed item: write the compact users/{uid}.activity summary (lastActiveDate, streak, nextLessonTitle,
+ * studyHours, todayDoneDate). The reminder function reads only this, never the attempts. Also notes the day finishing.
+ */
 function trackDay() {
   const d = state.derived;
-  if (!uid || d.plan.minLeft > 0 || state.profile.todayDoneDate === d.today) return;
-  const tz = tzOf();
-  const first = state.attempts.find((x) => localDate(x.ts, tz) === d.today);
-  const hour = first ? Number(new Intl.DateTimeFormat('en-GB', { timeZone: tz, hour: '2-digit', hourCycle: 'h23' }).format(first.ts)) : null;
-  const studyHours = hour == null ? state.profile.studyHours || [] : [...(state.profile.studyHours || []), hour].slice(-14);
-  Object.assign(state.profile, { todayDoneDate: d.today, studyHours });
-  setDoc(doc(db, 'users', uid), { todayDoneDate: d.today, studyHours }, { merge: true }).catch((e) => console.warn(e));
+  if (!uid) return;
+  if (d.plan.minLeft <= 0 && state.profile.todayDoneDate !== d.today) {
+    const tz = tzOf();
+    const first = state.attempts.find((x) => localDate(x.ts, tz) === d.today);
+    const hour = first ? Number(new Intl.DateTimeFormat('en-GB', { timeZone: tz, hour: '2-digit', hourCycle: 'h23' }).format(first.ts)) : null;
+    const studyHours = hour == null ? state.profile.studyHours || [] : [...(state.profile.studyHours || []), hour].slice(-14);
+    Object.assign(state.profile, { todayDoneDate: d.today, studyHours });
+  }
+  const activity = activitySummary({ derived: d, weeks: getWeeks(), studyHours: state.profile.studyHours, todayDoneDate: state.profile.todayDoneDate });
+  setDoc(doc(db, 'users', uid), { todayDoneDate: activity.todayDoneDate, studyHours: activity.studyHours, activity }, { merge: true }).catch((e) => console.warn(e));
   writeCache();
+}
+
+/**
+ * Daily soft cap on AI calls, stored in users/{uid}/usage/{local date} as {marks, chats}.
+ * kind: 'marks' | 'chats'. Resolves true when the call may go ahead (and counts it), false at the cap.
+ * Fails open if Firestore is unreachable (it is a cost guard, not a security boundary).
+ */
+export async function useQuota(kind) {
+  if (!uid) return true;
+  const ref = doc(db, 'users', uid, 'usage', localDate(Date.now(), tzOf()));
+  try {
+    return await runTransaction(db, async (tx) => {
+      const snap = await tx.get(ref);
+      const { ok, usage } = consume(snap.exists() ? snap.data() : {}, kind);
+      if (ok) tx.set(ref, usage, { merge: true });
+      return ok;
+    });
+  } catch (e) { console.warn('quota check failed, allowing', e); return true; }
 }
 
 export function updateProfile(patch) {

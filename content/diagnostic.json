@@ -36,12 +36,45 @@
       "timeLimitSec": 15
     },
     {
+      "id": "d-di-1",
+      "taskType": "describe_image",
+      "skill": "speaking",
+      "prompt": "Bar chart (shown as data because there is no picture yet): Cups of tea sold at a cafe in one week. Monday 20, Tuesday 35, Wednesday 30, Thursday 50, Friday 65, Saturday 80. Describe it: say what the chart is about, the main trend, one comparison, and a short conclusion. You have 40 seconds.",
+      "answer": "The bar chart shows how many cups of tea a cafe sold each day from Monday to Saturday. Sales rose steadily through the week, with a small dip on Wednesday. Saturday was the busiest day at 80 cups, four times Monday's 20. Overall, tea sales grow towards the weekend.",
+      "imageNote": "Text stand-in for an image",
+      "timeLimitSec": 40
+    },
+    {
+      "id": "d-rts-1",
+      "taskType": "respond_to_situation",
+      "skill": "speaking",
+      "prompt": "Situation: You are a care worker. Mrs Rao's daughter phones because her mother skipped lunch today and she is worried. Reassure her, say what you will do, and say when you will update her. You have 10 seconds to prepare and 40 seconds to speak.",
+      "answer": "Hello, thank you for calling. I understand you are worried. I will sit with your mother now, offer her a light meal she likes, and check how she is feeling. I will call you back this evening to let you know how she is.",
+      "timeLimitSec": 40
+    },
+    {
       "id": "d-swt-1",
       "taskType": "summarize_written_text",
       "skill": "writing",
       "prompt": "Many towns now have community gardens where residents grow vegetables on unused land. These gardens give people fresh food at a low cost, and they also bring neighbours together. Older people enjoy the gentle exercise, while children learn where food comes from. Some councils offer small grants to help groups start a garden, but volunteers must still organise the work and look after the plants. Research suggests that people who garden regularly report less stress and a stronger sense of belonging. However, a garden needs water, tools and steady commitment. Without these, even a good idea can fail within a year. For this reason, successful projects usually begin small, share the tasks fairly, and ask local businesses for support.",
       "answer": "Community gardens give residents cheap fresh food, stronger bonds and less stress, but they only last when volunteers share the work and commit steadily, so successful projects start small and seek local support.",
       "timeLimitSec": 600
+    },
+    {
+      "id": "d-wfd-1",
+      "taskType": "write_from_dictation",
+      "skill": "writing",
+      "prompt": "Listen once, then type the sentence exactly.",
+      "audioText": "The library will close early on Friday for staff training.",
+      "answer": "The library will close early on Friday for staff training."
+    },
+    {
+      "id": "d-wfd-2",
+      "taskType": "write_from_dictation",
+      "skill": "writing",
+      "prompt": "Listen once, then type the sentence exactly.",
+      "audioText": "Please bring your identification to the first appointment.",
+      "answer": "Please bring your identification to the first appointment."
     },
     {
       "id": "d-g-1",
@@ -105,6 +138,71 @@
         "te": "Many patients = plural: There are.",
         "en": "Plural: There are."
       }
+    },
+    {
+      "id": "d-rf-1",
+      "taskType": "reading_fib",
+      "skill": "reading",
+      "type": "mcq",
+      "q": {
+        "te": "ఖాళీకి సరైన word ఎంచుకో: 'The council plans to ___ the old library next year.'",
+        "en": "Choose the word that fits: 'The council plans to ___ the old library next year.'"
+      },
+      "options": [
+        "renovate",
+        "renovation",
+        "renovated",
+        "renovating"
+      ],
+      "answer": 0,
+      "why": {
+        "te": "'plans to' తర్వాత verb యొక్క base form: renovate.",
+        "en": "After 'plans to' we need the base verb: renovate."
+      }
+    },
+    {
+      "id": "d-rf-2",
+      "taskType": "reading_fib",
+      "skill": "reading",
+      "type": "mcq",
+      "q": {
+        "te": "ఖాళీకి సరైన word ఎంచుకో: 'Heavy rain made the roads ___, so many buses were late.'",
+        "en": "Choose the word that fits: 'Heavy rain made the roads ___, so many buses were late.'"
+      },
+      "options": [
+        "slippery",
+        "slipping",
+        "slip",
+        "slipped"
+      ],
+      "answer": 0,
+      "why": {
+        "te": "'made the roads ___' అంటే roads ఎలా ఉన్నాయో చెప్పే adjective కావాలి: slippery.",
+        "en": "'Made the roads ___' needs an adjective: slippery."
+      }
+    },
+    {
+      "id": "d-lm-1",
+      "taskType": "listening_mcq_single",
+      "skill": "listening",
+      "type": "mcq",
+      "audioText": "The community centre is starting a new evening class for beginners. The class meets every Tuesday at seven, and the first lesson is free. After that, each lesson costs five pounds, which must be paid in advance.",
+      "q": {
+        "te": "Audio విను. మొదటి lesson గురించి ఏది నిజం?",
+        "en": "Listen. What is true about the first lesson?"
+      },
+      "options": [
+        "It is free",
+        "It costs five pounds",
+        "It is on Monday",
+        "It is for advanced students"
+      ],
+      "answer": 0,
+      "why": {
+        "te": "'the first lesson is free' అని చెప్పారు.",
+        "en": "The speaker said the first lesson is free."
+      }
     }
-  ]
+  ],
+  "note": "Describe Image uses chart data given as text in the prompt because no image assets exist yet; swap for a real image later. All items are original."
 }

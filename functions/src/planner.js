@@ -61,3 +61,20 @@ export function daysMissed(lastActiveDate, today) {
 
 /** Alert the coach once per streak break: 2+ missed days and not yet alerted for this last-active date. */
 export const shouldAlertCoach = ({ missed, lastActiveDate, alertedFor }) => missed >= 2 && !!lastActiveDate && alertedFor !== lastActiveDate;
+
+/**
+ * Read the compact summary the app writes to users/{uid}.activity (so the tick never scans attempts).
+ * Missing summary -> nothing known (lastActiveDate null). A stored streak only counts while today or yesterday was active.
+ */
+export function readActivity(userDoc, today) {
+  const a = userDoc?.activity && typeof userDoc.activity === 'object' ? userDoc.activity : {};
+  const last = typeof a.lastActiveDate === 'string' ? a.lastActiveDate : null;
+  const alive = last != null && daysMissed(last, today) === 0;
+  return {
+    lastActiveDate: last,
+    streak: alive ? Math.max(0, Number(a.streak) || 0) : 0,
+    nextLessonTitle: typeof a.nextLessonTitle === 'string' ? a.nextLessonTitle : '',
+    studyHours: Array.isArray(a.studyHours) ? a.studyHours : userDoc?.studyHours,
+    todayDoneDate: a.todayDoneDate ?? userDoc?.todayDoneDate ?? null,
+  };
+}

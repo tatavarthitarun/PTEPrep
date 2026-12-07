@@ -1,6 +1,6 @@
 // Pure progress logic. No DOM, no Firebase. Unit-tested in tests/progress.test.js.
 export const PASS = 59;          // real exam target
-export const SAFE = 65;          // in-app pass line (buffer over 59)
+export const SAFE = 65;          // app readiness buffer over the official 59 (B2). NOT an official requirement.
 export const UNLOCK_AT = 0.7;    // quiz share needed to clear a lesson
 export const GATE_N = 3;         // practice items needed today to open personal chat
 export const DEFAULT_TZ = 'Europe/London';
@@ -58,6 +58,35 @@ export function skillScore(list = []) {
 /* ---------- lessons & weeks ---------- */
 
 export const isCleared = (pct, unlockAt = UNLOCK_AT) => pct >= unlockAt;
+
+/* ---------- daily grammar warm-up ---------- */
+
+export const WARMUP_N = 5;
+
+/**
+ * Spaced revisit of the Week 1 grammar rules: five quiz questions a day, walking through the whole Week 1 quiz pool
+ * so every rule comes back every pool/5 days. Deterministic per date. [] when Week 1 has no quiz items.
+ */
+export function warmupItems(weeks, dateStr, n = WARMUP_N) {
+  const w1 = (weeks || []).find((w) => w.week === 1);
+  const pool = (w1?.lessons ?? []).flatMap((l) => (l.quiz ?? []).map((q) => ({ ...q, skill: 'grammar' })));
+  if (!pool.length) return [];
+  const day = Math.floor(Date.parse(dateStr) / 86400000);
+  const count = Math.min(n, pool.length);
+  return Array.from({ length: count }, (_, i) => pool[(((day * n) + i) % pool.length + pool.length) % pool.length]);
+}
+
+/** Compact summary the client writes to users/{uid}.activity so reminders never scan attempts. */
+export function activitySummary({ derived, weeks, studyHours = [], todayDoneDate = null }) {
+  const cur = currentLesson(weeks, derived.best);
+  return {
+    lastActiveDate: derived.lastActiveDate ?? null,
+    streak: derived.streak.count,
+    nextLessonTitle: cur?.lesson.title?.en ?? '',
+    studyHours: (studyHours || []).slice(-14),
+    todayDoneDate: todayDoneDate ?? null,
+  };
+}
 
 /** Flat ordered list [{lesson, week}] */
 export function flattenLessons(weeks) {
@@ -145,7 +174,7 @@ export function chatGate(practiceToday) {
 /* ---------- derive everything from the attempt log ---------- */
 
 /**
- * attempt: {id, kind: 'open'|'lesson'|'practice'|'quiz'|'diagnostic'|'mock', ts, lessonId?, skill?, score?, pct?, scores?}
+ * attempt: {id, kind: 'open'|'lesson'|'warmup'|'practice'|'quiz'|'diagnostic'|'mock', ts, lessonId?, skill?, score?, pct?, scores?}
  */
 export function deriveState(attempts, weeks, tz = DEFAULT_TZ, nowMs = Date.now()) {
   const today = localDate(nowMs, tz);
@@ -168,7 +197,8 @@ export function deriveState(attempts, weeks, tz = DEFAULT_TZ, nowMs = Date.now()
   const diag = Object.fromEntries(Object.entries(diagnostic).map(([k, v]) => [k, clampScore(v.reduce((a, b) => a + b, 0) / v.length)]));
   const practiceToday = todays.filter((a) => a.kind === 'practice').length;
   const done = {
-    warmup: todays.some((a) => ['open', 'lesson', 'practice', 'quiz'].includes(a.kind)),
+    // 5-minute grammar warm-up: done once a warm-up is logged today (nothing to ask when Week 1 has no quiz items).
+    warmup: todays.some((a) => a.kind === 'warmup') || !warmupItems(weeks, today).length,
     lesson: todays.some((a) => ['lesson', 'practice', 'quiz'].includes(a.kind)),
     practice: practiceToday >= GATE_N,
     quiz: todays.some((a) => a.kind === 'quiz'),
@@ -176,6 +206,7 @@ export function deriveState(attempts, weeks, tz = DEFAULT_TZ, nowMs = Date.now()
   return {
     today,
     streak: streak(dates, today),
+    lastActiveDate: dates.at(-1) ?? null,
     days: recentDays(dates, today, 28),
     best,
     scores,

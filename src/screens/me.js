@@ -4,6 +4,7 @@ import { logOut } from '../lib/firebase.js';
 import { PASS, SAFE, SKILLS4 } from '../lib/progress.js';
 import { screen, SKILL_LABEL, scoreTone } from './ui.js';
 import { pushCard } from './pushcard.js';
+import { unregisterPush } from '../lib/push.js';
 
 export default function me() {
   const { derived: d, profile } = getState();
@@ -30,13 +31,13 @@ export default function me() {
   };
 
   const body = h('div', {},
-    h('div', { class: 'title-block' }, h('h1', {}, 'Visa readiness'), h('p', {}, 'Ready = 65+ in every skill, twice. Then book the official mock.')),
+    h('div', { class: 'title-block' }, h('h1', {}, 'Visa readiness'), h('p', {}, 'Official B2 is 59+ in every skill. Ready in this app = 65+ in every skill, twice (our extra buffer). Then book the official mock.')),
     h('div', { class: 'ready-card' },
       h('div', { class: 'donut', role: 'img', 'aria-label': `Readiness ${r.percent} percent`, style: `background:conic-gradient(var(--cta) 0 ${r.percent}%, var(--track) ${r.percent}% 100%)` }, h('div', {}, `${r.percent}%`)),
       h('div', {}, h('b', {}, r.ready ? 'Ready. Book the official mock.' : `${r.mocksPassed} of 2 mock passes at 65+`),
         h('p', {}, r.ready ? 'Two mocks at 65+ in every skill.' : "You're closer than you think. Keep the streak going."))),
     h('div', { class: 'skill-bars' }, ...bars,
-      h('div', { class: 'legend' }, h('span', {}, h('i'), '59 pass'), h('span', {}, h('i', { class: 'safe' }), '65 safe'))),
+      h('div', { class: 'legend' }, h('span', {}, h('i'), '59 pass'), h('span', {}, h('i', { class: 'safe' }), '65 app buffer'))),
     h('div', { class: 'grid-title' }, `Last 4 weeks · ${onDays} of 28 days`),
     h('div', { class: 'days', role: 'img', 'aria-label': `${onDays} active days out of the last 28` }, d.days.map((x) => h('span', { class: x.on ? 'on' : '' }))),
     h('div', { class: 'settings' },
@@ -44,6 +45,6 @@ export default function me() {
       h('label', {}, 'Name', nameIn),
       h('div', {}, h('div', { class: 'muted', style: 'font-size:13px;margin-bottom:4px' }, 'Look'), h('div', { class: 'seg' }, tone('dusk', 'Dusk'), tone('day', 'Day'))),
       pushCard(),
-      h('button', { class: 'btn ghost', onclick: async () => { await logOut(); clearLocal(); } }, 'Sign out')));
+      h('button', { class: 'btn ghost', onclick: async () => { await unregisterPush(); await logOut(); clearLocal(); } }, 'Sign out')));
   return screen(body, { nav: 'me' });
 }

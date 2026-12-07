@@ -3,6 +3,7 @@ import { getState, saveChat } from '../lib/store.js';
 import { arjunChat } from '../lib/ai.js';
 import { holdToRecord, playBlob } from '../lib/recorder.js';
 import { currentLesson } from '../lib/progress.js';
+import { maxRecordSec } from '../lib/limits.js';
 import { getWeeks } from '../lib/content.js';
 import { taskLabel } from '../lib/plan.js';
 import { avatarImg, arjunBubble } from './ui.js';
@@ -66,7 +67,7 @@ export default function chat() {
   sendBtn.onclick = submit;
   input.onkeydown = (e) => { if (e.key === 'Enter') submit(); };
   const mic = h('button', { class: 'rec-btn', 'aria-label': 'Hold to record a voice note' }, icons.mic(22));
-  rec = holdToRecord(mic, { maxSec: 60, onState: (s) => mic.classList.toggle('live', s === 'recording'), onDone: (blob, secs) => send({ audioBlob: blob, secs }) });
+  rec = holdToRecord(mic, { maxSec: maxRecordSec('chat'), onState: (s) => mic.classList.toggle('live', s === 'recording'), onDone: (blob, secs) => send({ audioBlob: blob, secs }) });
 
   const root = h('main', { class: 'screen', style: 'overflow:hidden;padding:0' },
     h('div', { class: 'chat-head' },

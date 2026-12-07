@@ -17,8 +17,8 @@
       "cards": [
         {
           "kind": "explain",
-          "te": "Read Aloud లో marks: content, oral fluency, pronunciation. Fluency కి ఎక్కువ marks. ఆగకు, మళ్ళీ చెప్పకు, తప్పు సరిదిద్దకు.",
-          "en": "Read Aloud is scored on content, oral fluency and pronunciation. Fluency matters most. Do not stop, repeat or self-correct."
+          "te": "Read Aloud లో marks: content, oral fluency, pronunciation. మూడూ లెక్కలోకి వస్తాయి. ఆగకు, మళ్ళీ చెప్పకు, తప్పు సరిదిద్దకు.",
+          "en": "Read Aloud is scored on content, oral fluency and pronunciation. All three count. Do not stop, repeat or self-correct."
         },
         {
           "kind": "explain",
@@ -55,7 +55,7 @@
         },
         {
           "kind": "tip",
-          "te": "ఒక్క word తప్పినా ఆగకు. ముందుకు వెళ్ళు. Fluency నా అమ్మాయి బలం.",
+          "te": "ఒక్క word తప్పినా ఆగకు. ముందుకు వెళ్ళు. Flow ఉంటే marks వస్తాయి.",
           "en": "If you miss one word, keep going. Flow beats perfect. I know you can do it."
         }
       ],
@@ -96,19 +96,19 @@
           "id": "w02-ra-q1",
           "type": "mcq",
           "q": {
-            "te": "Read Aloud లో ఎక్కువ ముఖ్యమైనది ఏది?",
-            "en": "Which matters most in Read Aloud?"
+            "te": "Read Aloud scoring గురించి ఏది నిజం?",
+            "en": "Which is true about Read Aloud scoring?"
           },
           "options": [
-            "Perfect accent",
-            "Oral fluency",
-            "Speaking very fast",
-            "Loud voice"
+            "Only fluency counts",
+            "Content, fluency and pronunciation all count",
+            "Only pronunciation counts",
+            "A loud voice earns marks"
           ],
           "answer": 1,
           "why": {
-            "te": "Fluency కి ఎక్కువ marks: ఆగకుండా smooth గా చెప్పు.",
-            "en": "Fluency carries the most weight: keep it smooth."
+            "te": "మూడూ లెక్కలోకి వస్తాయి: సరైన words, smooth flow, స్పష్టమైన pronunciation.",
+            "en": "All three traits count: right words, smooth flow, clear pronunciation."
           }
         },
         {
@@ -235,8 +235,8 @@
       "cards": [
         {
           "kind": "explain",
-          "te": "Repeat Sentence లో కూడా content, oral fluency, pronunciation. ఇక్కడ కూడా fluency కి ఎక్కువ. పూర్తిగా సరిగ్గా లేకపోయినా ఆగకుండా చెబితే marks వస్తాయి.",
-          "en": "Repeat Sentence is also scored on content, fluency and pronunciation. Fluency matters most. Partial words still earn marks if you keep going."
+          "te": "Repeat Sentence లో కూడా content, oral fluency, pronunciation. మూడూ లెక్కలోకి వస్తాయి. Content marks సరైన words, సరైన order కి వస్తాయి. ఆగకు, self-correct చేయకు.",
+          "en": "Repeat Sentence is also scored on content, fluency and pronunciation. All three count. The content score rewards correct words in the right order. Do not stop or self-correct."
         },
         {
           "kind": "explain",
@@ -308,19 +308,19 @@
           "id": "w02-rs-q1",
           "type": "mcq",
           "q": {
-            "te": "Repeat Sentence లో ఎక్కువ marks దేనికి?",
-            "en": "What gets the most weight?"
+            "te": "Repeat Sentence లో content score దేనికి వస్తుంది?",
+            "en": "What does the content score reward in Repeat Sentence?"
           },
           "options": [
-            "Oral fluency",
+            "Correct words in the right order",
             "Spelling",
             "Accent only",
             "Speed"
           ],
           "answer": 0,
           "why": {
-            "te": "Fluency కి ఎక్కువ.",
-            "en": "Fluency matters most."
+            "te": "సరైన words, సరైన order కి content marks.",
+            "en": "Content rewards correct words in the right order."
           }
         },
         {

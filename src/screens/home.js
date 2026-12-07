@@ -31,7 +31,9 @@ export default function home() {
       h('h2', {}, cur.lesson.title.en || taskLabel(cur.lesson.taskType)),
       h('p', { class: 'te' }, explain?.te || cur.lesson.title.te),
       h('div', { class: 'segs' }, d.plan.steps.map((s) => h('i', { class: s.done ? 'on' : '' }))),
-      h('a', { class: 'go', href: `#/lesson/${cur.lesson.id}` }, d.plan.minLeft ? "Start today's 30 min" : "Review today's lesson"));
+      step?.key === 'warmup'
+        ? h('a', { class: 'go', href: '#/warmup' }, 'Start the 5-min grammar warm-up')
+        : h('a', { class: 'go', href: `#/lesson/${cur.lesson.id}` }, d.plan.minLeft ? "Continue today's 30 min" : "Review today's lesson"));
   } else {
     card = h('div', { class: 'card' },
       h('div', { class: 'meta' }, h('span', {}, 'Today')),

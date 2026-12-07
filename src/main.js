@@ -15,6 +15,12 @@ import learn from './screens/learn.js';
 import me from './screens/me.js';
 import arjun from './screens/arjun.js';
 import chat from './screens/chat.js';
+import warmup from './screens/warmup.js';
+import denied from './screens/denied.js';
+import { setAiAllowed } from './lib/ai.js';
+import { isAllowedEmail } from './lib/allow.js';
+import { db } from './lib/firebase.js';
+import { doc, getDoc } from 'firebase/firestore';
 
 const app = document.getElementById('app');
 
@@ -27,6 +33,7 @@ route('/learn', learn);
 route('/me', me);
 route('/arjun', arjun);
 route('/chat', chat);
+route('/warmup', warmup);
 // "Chat" tab: study chat for the current lesson
 route('/practice', () => {
   const cur = currentLesson(getWeeks(), getState().derived.best);
@@ -38,24 +45,51 @@ let signedIn = false;
 setGuard(() => signedIn);
 const entry = () => (localStorage.getItem('pte.welcomed') ? '/home' : '/welcome');
 
+const allowKey = (uid) => `pte.allowed.${uid}`;
+
+/** Invite allowlist (Firestore config/app.allowedEmails). Offline or unreachable: trust the last known answer. */
+async function checkAllowed(user) {
+  try {
+    const snap = await getDoc(doc(db, 'config', 'app'));
+    const ok = isAllowedEmail(user.email, snap.data()?.allowedEmails);
+    if (ok) localStorage.setItem(allowKey(user.uid), '1'); else localStorage.removeItem(allowKey(user.uid));
+    return ok;
+  } catch (e) {
+    console.warn('allowlist check failed', e);
+    return localStorage.getItem(allowKey(user.uid)) === '1';
+  }
+}
+
 async function boot() {
   finishRedirect();
   // Open instantly from the local cache while Firebase restores the session.
   const cached = lastUid();
-  if (cached) { hydrateFromCache(cached); signedIn = true; if (!location.hash) location.hash = '#' + entry(); start(app, entry()); }
+  if (cached) {
+    setAiAllowed(localStorage.getItem(allowKey(cached)) === '1');
+    hydrateFromCache(cached); signedIn = true; if (!location.hash) location.hash = '#' + entry(); start(app, entry());
+  }
   onUser(async (user) => {
     if (!user) {
       signedIn = false;
+      setAiAllowed(false);
       app.replaceChildren(signin());
       return;
     }
+    // Not on the invite list: no data sync, no push, and no AI calls at all.
+    if (!(await checkAllowed(user))) {
+      signedIn = false;
+      setAiAllowed(false);
+      app.replaceChildren(denied());
+      return;
+    }
+    setAiAllowed(true);
     const first = !signedIn;
     if (user.uid !== cached || first) hydrateFromCache(user.uid);
     signedIn = true;
     if (first) { if (!location.hash) location.hash = '#' + entry(); start(app, entry()); }
     await syncFromCloud(user);
     refreshPushToken();
-    if (!['/lesson', '/practice', '/chat'].some((p) => here().startsWith(p))) render(app, entry()); // refresh tab screens with cloud data
+    if (!['/lesson', '/practice', '/chat', '/warmup'].some((p) => here().startsWith(p))) render(app, entry()); // refresh tab screens with cloud data
   });
 }
 
