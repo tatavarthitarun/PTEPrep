@@ -11,7 +11,7 @@ export function drawShareCard({ streak, pct, lessonTitle }) {
   g.fillStyle = grad; g.fillRect(0, 0, 1080, 1920);
   g.textAlign = 'center';
   g.fillStyle = css('--brand-soft'); g.font = `700 54px ${font}`;
-  g.fillText('PTE with Arjun', 540, 220);
+  g.fillText('PTE with Rahul', 540, 220);
 
   g.strokeStyle = css('--cta'); g.lineWidth = 36; g.beginPath(); g.arc(540, 820, 280, 0, Math.PI * 2); g.stroke();
   g.fillStyle = css('--text'); g.font = `900 220px ${font}`; g.fillText(`${Math.round(pct * 100)}%`, 540, 880);
@@ -19,7 +19,7 @@ export function drawShareCard({ streak, pct, lessonTitle }) {
 
   g.fillStyle = css('--flame'); g.font = `900 150px ${font}`; g.fillText(`${streak} day streak`, 540, 1450);
   g.fillStyle = css('--text'); g.font = `800 64px ${font}`; g.fillText('closer to 59, every day', 540, 1560);
-  g.fillStyle = css('--muted'); g.font = `600 52px ${font}`; g.fillText('with Arjun', 540, 1760);
+  g.fillStyle = css('--muted'); g.font = `600 52px ${font}`; g.fillText('with Rahul', 540, 1760);
   return c;
 }
 
@@ -28,7 +28,7 @@ export async function shareCard(data) {
   const blob = await new Promise((res) => canvas.toBlob(res, 'image/png'));
   const file = new File([blob], 'pte-with-arjun.png', { type: 'image/png' });
   if (navigator.canShare?.({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: 'PTE with Arjun' }); return 'shared'; } catch (e) { if (e.name === 'AbortError') return 'cancelled'; }
+    try { await navigator.share({ files: [file], title: 'PTE with Rahul' }); return 'shared'; } catch (e) { if (e.name === 'AbortError') return 'cancelled'; }
   }
   const url = URL.createObjectURL(blob);
   const a = Object.assign(document.createElement('a'), { href: url, download: 'pte-with-arjun.png' });

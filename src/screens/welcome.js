@@ -35,7 +35,7 @@ export default function welcome() {
       h('div', {}, h('b', { style: 'color:var(--flame)' }, '1'), h('span', {}, 'small win daily'))),
     h('div', { class: 'arjun-row', style: 'margin-top:18px' }, avatarLink(40),
       bubbleTeEn("Impossible అనుకుంటున్నావా? ఇది test కాదు, ఒక game. Rules నేను నేర్పిస్తా. నువ్వు రోజూ వస్తే చాలు.", "Think it's impossible? It's a game with rules. I'll teach you the rules. You just show up daily.")),
-    h('a', { class: 'btn cta', href: '#/home', style: 'margin-top:auto' }, 'Start Week 1 with Arjun'));
+    h('a', { class: 'btn cta', href: '#/home', style: 'margin-top:auto' }, 'Start Week 1 with Rahul'));
   body.querySelector('.arjun-row .avatar-link').style.minWidth = '40px';
   localStorage.setItem('pte.welcomed', '1');
   return screen(body, { cls: 'welcome' });

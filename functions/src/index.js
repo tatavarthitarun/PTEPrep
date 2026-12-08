@@ -39,7 +39,7 @@ async function push(refs, { body, url }) {
   if (!refs.length) return 0;
   const res = await getMessaging().sendEachForMulticast({
     tokens: refs.map((r) => r.id),
-    data: { title: 'Arjun sent you a message', body, url },
+    data: { title: 'Rahul sent you a message', body, url },
     webpush: { headers: { Urgency: 'high', TTL: '7200' } },
   });
   await Promise.all(res.responses.map((r, i) => (!r.success && BAD_TOKEN.includes(r.error?.code) ? refs[i].delete() : null)));

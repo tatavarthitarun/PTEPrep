@@ -1,4 +1,4 @@
-// Client-side output check for Arjun's chat replies. Clearly prohibited content is replaced by a steer-back line.
+// Client-side output check for Rahul's chat replies. Clearly prohibited content is replaced by a steer-back line.
 // This is a backstop for the persona hard limits in docs/arjun.md, not a full moderation system.
 const SEXUAL = /\b(sex|sexy|sexual|sexting|nude|nudes|naked|porn|porno|horny|erotic|orgasm|boobs|nipples?|dick|pussy|blowjob|make love|kiss me|turn me on)\b/i;
 const PHOTO_REQUEST = /\b(send|share|show|give)\b[^.?!\n]{0,25}\b(photo|photos|pic|pics|picture|pictures|selfie|selfies)\b/i;

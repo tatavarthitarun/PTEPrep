@@ -35,7 +35,7 @@ export default function warmup() {
   add(bubbleTeEn('5 నిమిషాల grammar warm-up. పాత rules మళ్ళీ చూద్దాం.', 'Five-minute grammar warm-up. Old rules come back so they stick.'));
   show();
   return h('main', { class: 'screen', style: 'overflow:hidden;padding:0' },
-    h('div', { class: 'chat-head' }, avatarLink(42), h('div', { class: 'who' }, h('b', {}, 'Arjun · warm-up'), sub),
+    h('div', { class: 'chat-head' }, avatarLink(42), h('div', { class: 'who' }, h('b', {}, 'Rahul · warm-up'), sub),
       h('a', { class: 'icon-btn', href: '#/home', 'aria-label': 'Leave warm-up' }, icons.close(20))),
     thread, composer);
 }

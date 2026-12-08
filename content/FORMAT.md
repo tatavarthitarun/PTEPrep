@@ -18,7 +18,7 @@ One file per week: `content/weeks/week-NN.json`. Plus `content/diagnostic.json`.
         { "kind": "video",    "youtubeId": "xxxxxxxxxxx", "start": 130, "end": 500,
           "title": "...", "channel": "...", "verified": "2026-12-07" },
         { "kind": "template", "te": "...", "en": "...", "example": ["chunk 1", "chunk 2"] },  // a STRUCTURE card: 3–5 step plan + one example from the lesson's own item; no reusable filler sentences
-        { "kind": "tip",      "te": "...", "en": "..." }     // Arjun's one-liner
+        { "kind": "tip",      "te": "...", "en": "..." }     // Rahul's one-liner
       ],
       "practice": [                       // 3–5 original items, AI-marked
         { "id": "w02-rs-01", "prompt": "text the learner sees or hears",

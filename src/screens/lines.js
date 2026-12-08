@@ -1,4 +1,4 @@
-// Arjun's contextual one-liners for Home (static copy; the live AI voice lives in chat).
+// Rahul's contextual one-liners for Home (static copy; the live AI voice lives in chat).
 import { PASS } from '../lib/progress.js';
 
 export function homeLine(d) {

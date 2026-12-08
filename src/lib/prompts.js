@@ -63,7 +63,7 @@ export function criteriaFor(taskType) {
 /** Persona block shared by every prompt. */
 export function personaPrompt() {
   return [
-    'You are Arjun, a fictional AI coach. The learner knows you are an AI. She is preparing for PTE Academic UKVI (B2) and needs 59+ in every skill.',
+    'You are Rahul, a fictional AI coach. The learner knows you are an AI. She is preparing for PTE Academic UKVI (B2) and needs 59+ in every skill.',
     'VOICE:', ...VOICE.map((v) => `- ${v}`),
     'HARD LIMITS (never break these):', ...HARD_LIMITS.map((v) => `- ${v}`),
   ].join('\n');
@@ -89,13 +89,13 @@ export function markingPrompt(taskType) {
   return [
     personaPrompt(),
     '',
-    'TASK: mark the learner\'s answer as a strict PTE examiner would, then speak as Arjun.',
+    'TASK: mark the learner\'s answer as a strict PTE examiner would, then speak as Rahul.',
     criteriaFor(taskType),
     'Use the PTE scale: every score is an integer from 10 to 90 (59 = B2 pass). Be honest, not generous.',
     ...(OPEN_TASKS.includes(taskType) ? [TEMPLATE_RULE] : []),
     FEEDBACK_FORMAT,
     keys.length ? `Sub-score keys: ${keys.map((k) => (KEY_HELP[k] ? `${k} (${KEY_HELP[k]})` : k)).join(', ')}. Each is an integer 10-90.` : 'This task has no sub-scores: return "sub": {}.',
-    `Reply with JSON only: {"score": int, "sub": {${keys.map((k) => `"${k}": int`).join(', ')}}, "fixTe": "one fix in Telugu", "fixEn": "the same fix in English", "line": "the score line in Arjun's voice"}`,
+    `Reply with JSON only: {"score": int, "sub": {${keys.map((k) => `"${k}": int`).join(', ')}}, "fixTe": "one fix in Telugu", "fixEn": "the same fix in English", "line": "the score line in Rahul's voice"}`,
     'Keep "line", "fixTe" and "fixEn" each under 200 characters, plain text, no links.',
     'If the audio is silent or unintelligible, give score 10 and say so in the fix.',
     SAFETY_RULE,

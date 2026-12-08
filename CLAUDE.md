@@ -1,6 +1,6 @@
 # PTEPrep
 
-Mobile-first PWA that coaches one learner to PTE Academic UKVI B2 (59+ in every skill) with an AI coach, "Arjun", who marks speaking audio and writing live.
+Mobile-first PWA that coaches one learner to PTE Academic UKVI B2 (59+ in every skill) with an AI coach, "Rahul", who marks speaking audio and writing live.
 
 @AGENTS.md
 
@@ -14,7 +14,7 @@ Mobile-first PWA that coaches one learner to PTE Academic UKVI B2 (59+ in every 
 ## Layout
 - `src/` — vanilla JS ES modules: `screens/` (one file per screen), `lib/` (firebase, ai, scoring, progress), `styles/tokens.css`
 - `content/` — lessons, tasks, quizzes as JSON (`weeks/week-NN.json`), validated by `content/schema.js`
-- `functions/` — Cloud Functions: scheduled reminders (FCM), Arjun reminder copy via Gemini
+- `functions/` — Cloud Functions: scheduled reminders (FCM), Rahul reminder copy via Gemini
 - `public/img/arjun/` — generated photos of the fictional coach
 - `docs/` — `design.md` (tokens), `arjun.md` (persona rules), `testing.md`, `adr/`
 

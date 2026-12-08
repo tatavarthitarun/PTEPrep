@@ -46,7 +46,7 @@ export default function chat() {
     busy = true;
     messages.push({ ...m, role: 'user', ts: Date.now() });
     addBubble(messages.at(-1));
-    const wait = h('div', { class: 'bubble' }, h('span', { class: 'typing' }, 'Arjun is typing…'));
+    const wait = h('div', { class: 'bubble' }, h('span', { class: 'typing' }, 'Rahul is typing…'));
     thread.append(wait); scroll();
     const d = getState().derived;
     const cur = currentLesson(getWeeks(), d.best);
@@ -61,7 +61,7 @@ export default function chat() {
     busy = false;
   }
 
-  const input = h('input', { type: 'text', placeholder: 'Message Arjun…', 'aria-label': 'Message Arjun', autocomplete: 'off' });
+  const input = h('input', { type: 'text', placeholder: 'Message Rahul…', 'aria-label': 'Message Rahul', autocomplete: 'off' });
   const sendBtn = h('button', { class: 'send', 'aria-label': 'Send message' }, icons.send(20));
   const submit = () => { const t = input.value.trim(); if (!t) return; input.value = ''; send({ text: t }); };
   sendBtn.onclick = submit;
@@ -71,9 +71,9 @@ export default function chat() {
 
   const root = h('main', { class: 'screen', style: 'overflow:hidden;padding:0' },
     h('div', { class: 'chat-head' },
-      h('a', { class: 'icon-btn', href: '#/arjun', 'aria-label': "Back to Arjun's profile" }, icons.back(20)),
+      h('a', { class: 'icon-btn', href: '#/arjun', 'aria-label': "Back to Rahul's profile" }, icons.back(20)),
       avatarImg(40),
-      h('div', { class: 'who' }, h('b', {}, 'Arjun'), h('span', { style: 'color:var(--ok)' }, 'online · personal chat'))),
+      h('div', { class: 'who' }, h('b', {}, 'Rahul'), h('span', { style: 'color:var(--ok)' }, 'online · personal chat'))),
     gate, thread,
     h('div', { class: 'msg-row' }, input, sendBtn, mic));
   if (!messages.length) { messages.push({ role: 'arjun', text: 'హాయ్! ఈరోజు ఎలా ఉంది?\nHi! How is your day going?', ts: Date.now() }); }

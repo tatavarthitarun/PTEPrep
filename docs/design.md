@@ -6,7 +6,7 @@ Approved screens: see the canvas link in the private brief. Phone-first, 390 px 
 | Token | Hex | Role |
 |---|---|---|
 | `--bg` | #17142A | app background |
-| `--surface` | #242040 | cards, bubbles from Arjun |
+| `--surface` | #242040 | cards, bubbles from Rahul |
 | `--surface-2` | #1F1B36 | nav, inputs |
 | `--line` | #3E3960 | borders, locked items |
 | `--text` | #F3F1FA | primary text |

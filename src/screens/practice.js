@@ -45,12 +45,12 @@ export default function practice({ lessonId }) {
 
   const root = h('main', { class: 'screen', style: 'overflow:hidden;padding:0' },
     h('div', { class: 'chat-head' }, avatarLink(42),
-      h('div', { class: 'who' }, h('b', {}, 'Arjun · practice'), sub), pill,
+      h('div', { class: 'who' }, h('b', {}, 'Rahul · practice'), sub), pill,
       h('a', { class: 'icon-btn', href: isDiag ? '#/welcome' : '#/home', 'aria-label': 'Leave practice' }, icons.close(20))),
     thread, composer);
 
   const refreshPill = () => { const m = getState().derived.plan.minLeft; pill.textContent = m ? `${m} min left` : 'Day done'; };
-  const typing = () => add(h('div', { class: 'bubble' }, h('span', { class: 'typing' }, 'Arjun is listening…')));
+  const typing = () => add(h('div', { class: 'bubble' }, h('span', { class: 'typing' }, 'Rahul is listening…')));
 
   /* ---------- practice items ---------- */
   function postItem() {
@@ -176,7 +176,7 @@ export default function practice({ lessonId }) {
     const notes = HAS_NOTES.includes(taskType) ? notesBox() : null; // notes are never sent to the marker
     const ta = h('textarea', { 'aria-label': 'Your answer', placeholder: 'Type your answer here…' });
     const count = counter?.node ?? h('span', { class: 'count' });
-    const send = h('button', { class: 'btn cta', disabled: true }, 'Send to Arjun');
+    const send = h('button', { class: 'btn cta', disabled: true }, 'Send to Rahul');
     const slot = h('div', { style: 'width:100%;display:flex;flex-direction:column;gap:6px' });
     ta.oninput = () => {
       const n = counter ? counter.update(ta.value) : ta.value.trim().split(/\s+/).filter(Boolean).length;
@@ -197,8 +197,8 @@ export default function practice({ lessonId }) {
       const model = item.answer && !dictation && !res.failed
         ? h('button', { class: 'btn ghost', style: 'width:100%;min-height:44px', onclick: (e) => {
           e.currentTarget.disabled = true;
-          add(h('div', { class: 'bubble' }, h('b', {}, taskType === 'write_essay' ? "Arjun's model essay" : "Arjun's model answer"), h('span', { class: 'prompt-text' }, item.answer)));
-        } }, taskType === 'write_essay' ? "See Arjun's model essay" : "See Arjun's model answer")
+          add(h('div', { class: 'bubble' }, h('b', {}, taskType === 'write_essay' ? "Rahul's model essay" : "Rahul's model answer"), h('span', { class: 'prompt-text' }, item.answer)));
+        } }, taskType === 'write_essay' ? "See Rahul's model essay" : "See Rahul's model answer")
         : null;
       slot.replaceChildren(...[model, nextRow(nextLabel())].filter(Boolean));
     };

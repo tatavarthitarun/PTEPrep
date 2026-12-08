@@ -3,10 +3,10 @@ import { getState } from '../lib/store.js';
 import { screen } from './ui.js';
 
 const PHOTOS = [
-  ['cafe.jpg', 'Arjun at a cafe'],
-  ['teach.jpg', 'Arjun teaching at a whiteboard'],
-  ['night.jpg', 'Arjun on an evening walk'],
-  ['read.jpg', 'Arjun reading on a sofa'],
+  ['cafe.jpg', 'Rahul at a cafe'],
+  ['teach.jpg', 'Rahul teaching at a whiteboard'],
+  ['night.jpg', 'Rahul on an evening walk'],
+  ['read.jpg', 'Rahul reading on a sofa'],
 ];
 
 export default function arjun() {
@@ -24,9 +24,9 @@ export default function arjun() {
 
   const stat = (v, label, color) => h('div', {}, h('b', { style: `color:${color}` }, v), h('span', {}, label));
   const body = h('div', { style: 'display:flex;flex-direction:column' },
-    h('div', { class: 'hero-wrap' }, h('img', { src: '/img/arjun/arjun-hero.jpg', alt: 'Arjun' }), h('div', { class: 'fade' }),
+    h('div', { class: 'hero-wrap' }, h('img', { src: '/img/arjun/arjun-hero.jpg', alt: 'Rahul' }), h('div', { class: 'fade' }),
       h('a', { class: 'icon-btn back', href: '#/home', 'aria-label': 'Back to home' }, icons.back(20))),
-    h('div', { class: 'p-name' }, h('div', { class: 'row' }, h('h1', {}, 'Arjun'), h('span', { class: 'dot-ok' }), h('span', { class: 'muted', style: 'font-size:12px' }, 'online')),
+    h('div', { class: 'p-name' }, h('div', { class: 'row' }, h('h1', {}, 'Rahul'), h('span', { class: 'dot-ok' }), h('span', { class: 'muted', style: 'font-size:12px' }, 'online')),
       h('span', { class: 'muted', style: 'font-size:14px' }, 'Your PTE coach · strict about 59, soft on you')),
     h('div', { class: 'p-stats' }, stat(d.daysTotal, 'days together', 'var(--flame)'), stat(d.voiceNotes, 'voice notes', 'var(--cta)'), stat(59, 'our target', 'var(--brand-soft)')),
     h('div', { class: 'p-actions' },

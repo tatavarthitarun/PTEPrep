@@ -10,8 +10,8 @@ export default function signinScreen() {
     btn.disabled = false;
   } }, 'Continue with Google');
   const root = h('main', { class: 'screen center' },
-    h('img', { class: 'avatar', src: AVATAR, alt: 'Arjun' }),
-    h('h1', {}, 'PTE with Arjun'),
+    h('img', { class: 'avatar', src: AVATAR, alt: 'Rahul' }),
+    h('h1', {}, 'PTE with Rahul'),
     h('span', { class: 'muted te' }, 'నీ 59 కోసం నేను ఇక్కడే ఉన్నా.'),
     h('span', { class: 'muted', style: 'font-size:13px' }, "I'm here for your 59."),
     btn, err);

@@ -28,7 +28,7 @@ export function chartNode(chart) {
 }
 
 /** Notes box for listening tasks. Its text is never sent to the marker. */
-export const notesBox = () => h('textarea', { class: 'notes', 'aria-label': 'Notes (not sent to Arjun)', placeholder: 'Notes for you only. Arjun does not see these.', rows: 3 });
+export const notesBox = () => h('textarea', { class: 'notes', 'aria-label': 'Notes (not sent to Rahul)', placeholder: 'Notes for you only. Rahul does not see these.', rows: 3 });
 
 /** Play-once audio panel. Speaker chips light up while each speaker talks. Calls onDone() when playback ends. */
 export function listenOnce(source, { onStart, onDone, hideAfterMs = 0 } = {}) {

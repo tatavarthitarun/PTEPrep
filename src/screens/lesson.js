@@ -20,7 +20,7 @@ function cardView(c) {
       h('div', { class: 'cap' }, h('b', {}, c.title), h('span', {}, `${c.channel || 'YouTube'} · only the ${Math.max(1, Math.round((c.end - c.start) / 60))} minutes you need`)));
   }
   if (c.kind === 'tip') {
-    return h('div', { class: 'tip-row' }, avatarImg(28), h('span', { class: 'tip-text te' }, 'Arjun: ', c.te, h('br'), c.en));
+    return h('div', { class: 'tip-row' }, avatarImg(28), h('span', { class: 'tip-text te' }, 'Rahul: ', c.te, h('br'), c.en));
   }
   const label = c.kind === 'template' ? 'STRUCTURE CARD' : 'LEARN';
   return h('div', { class: 'story-card' },
@@ -54,7 +54,7 @@ export default function lessonScreen({ id }) {
     [...progress.children].forEach((s, k) => s.classList.toggle('on', k <= i));
     title.textContent = `Week ${week.week} · ${lesson.title.en} · ${i + 1} of ${cards.length}`;
     content.replaceChildren(cardView(cards[i]));
-    next.textContent = i === cards.length - 1 ? 'Practice with Arjun' : 'Next';
+    next.textContent = i === cards.length - 1 ? 'Practice with Rahul' : 'Next';
     if (i === cards.length - 1 && !finished) { finished = true; addAttempt({ kind: 'lesson', lessonId: id, skill: lesson.skill }); }
   }
   function step(dir) {

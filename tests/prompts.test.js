@@ -170,7 +170,7 @@ describe('chat history', () => {
     const turns = chatTurns(h, 12);
     expect(turns.length).toBeLessThanOrEqual(12); expect(turns[0].role).toBe('user'); expect(turns.at(-1).text).toBe('m19');
   });
-  it('does not attach audio when the newest message is from Arjun', () => {
+  it('does not attach audio when the newest message is from Rahul', () => {
     expect(chatTurns([{ role: 'user', text: 'a' }, { role: 'arjun', text: 'b' }]).some((t) => t.audio)).toBe(false);
   });
 });

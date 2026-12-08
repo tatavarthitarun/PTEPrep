@@ -53,7 +53,7 @@ export const bareMime = (type) => (type || 'audio/webm').split(';')[0];
 
 const refusal = (taskType) => {
   const r = parseMarking('', taskType);
-  return { ...r, line: 'Arjun only coaches invited students.' };
+  return { ...r, line: 'Rahul only coaches invited students.' };
 };
 const capped = (taskType) => ({ ...parseMarking('', taskType), capped: true, fixTe: CAP_LINE.te, fixEn: CAP_LINE.en, line: CAP_LINE.en });
 
@@ -95,10 +95,10 @@ export async function markWriting({ taskType, item, text }) {
 /**
  * history: [{role:'user'|'arjun', text, audioBlob?}] last item is the new learner message.
  * Only that last message may carry audio; older turns are sent as text (see chatTurns). Last 12 messages only.
- * context: {name, streak, nextTask, scores}. Returns Arjun's reply text.
+ * context: {name, streak, nextTask, scores}. Returns Rahul's reply text.
  */
 export async function arjunChat({ history, gateOpen, context = {} }) {
-  if (!aiAllowed) return 'Arjun only coaches invited students.';
+  if (!aiAllowed) return 'Rahul only coaches invited students.';
   if (!(await useQuota('chats'))) return `${CAP_LINE.te}\n${CAP_LINE.en}`;
   const model = getGenerativeModel(ai, {
     model: CHAT_MODEL,

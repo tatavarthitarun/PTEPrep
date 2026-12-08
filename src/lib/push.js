@@ -1,5 +1,5 @@
 // Firebase Cloud Messaging web push (docs: firebase.google.com/docs/cloud-messaging/js/client).
-// Permission is asked ONLY from enablePush(), which the "Let Arjun message you" button calls.
+// Permission is asked ONLY from enablePush(), which the "Let Rahul message you" button calls.
 // Messages are data-only; public/sw.js shows the notification (title/body/icon/click target).
 import { getMessaging, getToken, deleteToken, isSupported } from 'firebase/messaging';
 import { doc, setDoc, deleteDoc } from 'firebase/firestore';

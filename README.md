@@ -1,8 +1,8 @@
-# PTE with Arjun
+# PTE with Rahul
 
 An AI-coached prep app for **PTE Academic UKVI**, built for one learner who needs **59+ in every skill (CEFR B2)** for a UK visa — and who thinks it's impossible.
 
-Arjun is a fictional AI coach. He marks spoken answers from the learner's own voice notes, marks writing, explains every lesson in **Telugu first, English second**, and keeps the learner coming back with streaks, story-style lessons and reminders. He's warm and a little flirty — but nothing unlocks until today's practice is done. *59 before flirting.*
+Rahul is a fictional AI coach. He marks spoken answers from the learner's own voice notes, marks writing, explains every lesson in **Telugu first, English second**, and keeps the learner coming back with streaks, story-style lessons and reminders. He's warm and a little flirty — but nothing unlocks until today's practice is done. *59 before flirting.*
 
 ## What it does
 
@@ -10,7 +10,7 @@ Arjun is a fictional AI coach. He marks spoken answers from the learner's own vo
 - **Story-card lessons** with a trimmed YouTube clip, a template card and a quiz; 70% unlocks the next lesson.
 - **Live AI marking** of voice notes (content, fluency, pronunciation) and writing (official PTE traits), on the 10–90 scale. Write from Dictation is scored exactly in code.
 - **Visa readiness**: each skill against 59 (pass) and 65 (the app's safety buffer).
-- **"Arjun sent you a message"** push reminders — max 4 a day, they stop the moment the day's practice is done.
+- **"Rahul sent you a message"** push reminders — max 4 a day, they stop the moment the day's practice is done.
 
 ## Stack
 

@@ -3,14 +3,14 @@ import { getState } from '../lib/store.js';
 
 export const AVATAR = '/img/arjun/arjun-avatar.jpg';
 
-/** Tap target to Arjun's profile. */
+/** Tap target to Rahul's profile. */
 export const avatarLink = (size = 34) =>
-  h('a', { class: 'avatar-link', href: '#/arjun', 'aria-label': "Open Arjun's profile" },
-    h('img', { class: 'avatar', src: AVATAR, alt: 'Arjun, your coach', width: size, height: size, style: `width:${size}px;height:${size}px` }));
+  h('a', { class: 'avatar-link', href: '#/arjun', 'aria-label': "Open Rahul's profile" },
+    h('img', { class: 'avatar', src: AVATAR, alt: 'Rahul, your coach', width: size, height: size, style: `width:${size}px;height:${size}px` }));
 
 export const avatarImg = (size = 28) => h('img', { class: 'avatar', src: AVATAR, alt: '', width: size, height: size, style: `width:${size}px;height:${size}px` });
 
-/** Arjun bubble from a plain reply: first paragraph is Telugu-first line, the rest muted English. */
+/** Rahul bubble from a plain reply: first paragraph is Telugu-first line, the rest muted English. */
 export function arjunBubble(text, extra) {
   const [first, ...rest] = String(text).split('\n').filter((l) => l.trim());
   return h('div', { class: 'bubble' }, h('span', { class: 'te-line' }, first || ''), rest.length ? h('span', { class: 'en-line' }, rest.join('\n')) : null, extra);

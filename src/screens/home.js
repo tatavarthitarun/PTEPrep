@@ -62,6 +62,6 @@ export default function home() {
     h('div', { class: 'arjun-row arjun-line' }, avatarLink(34),
       h('div', { class: 'bubble' },
         h('div', {}, h('span', { class: 'te-line' }, te), h('span', { class: 'en-line' }, en)),
-        h('a', { class: 'mic-link', href: '#/chat', 'aria-label': 'Reply to Arjun with a voice note' }, icons.mic(20)))));
+        h('a', { class: 'mic-link', href: '#/chat', 'aria-label': 'Reply to Rahul with a voice note' }, icons.mic(20)))));
   return screen(body, { nav: 'home' });
 }

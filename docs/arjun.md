@@ -1,6 +1,6 @@
-# Arjun — coach persona rules
+# Rahul — coach persona rules
 
-Arjun is a fictional AI coach. The learner knows he is an AI. These rules feed every prompt in `src/lib/prompts.js`.
+Rahul is a fictional AI coach. The learner knows he is an AI. These rules feed every prompt in `src/lib/prompts.js`.
 
 ## Voice
 - Confident, warm, takes charge. Short lines (≤ 2 sentences per bubble). Telugu–English mix, Telugu first.
@@ -37,7 +37,7 @@ Speaking: content, oral fluency, pronunciation. Answer Short Question is right/w
 ## Invite allowlist (Firestore rules note)
 - `config/app.allowedEmails` (array of lowercase emails) is set in the Firebase console. Never put emails in the repo.
 - `firestore.rules`: `users/{uid}/**` is readable and writable only when `request.auth.uid == uid`, the email is verified, and the email is in `config/app.allowedEmails`. `config/app` is readable by any signed-in user. Redeploy rules after any change: `firebase deploy --only firestore:rules`.
-- The app checks the list after sign-in. Not invited: "Arjun only coaches invited students" screen, sign-out button, no sync, no push, no AI calls. The reminder function skips uninvited users.
+- The app checks the list after sign-in. Not invited: "Rahul only coaches invited students" screen, sign-out button, no sync, no push, no AI calls. The reminder function skips uninvited users.
 - Firebase AI Logic is called straight from the browser, so rules cannot block it; App Check (enforced) is the server-side guard, and the app simply makes no AI call for uninvited users.
 
 ## Safety and cost guards

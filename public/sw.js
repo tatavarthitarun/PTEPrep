@@ -19,13 +19,13 @@ self.addEventListener('fetch', (e) => {
   }));
 });
 
-// ---- Arjun reminders (FCM web push) ----
+// ---- Rahul reminders (FCM web push) ----
 // The server sends data-only messages: {title, body, url}. We show them here (no firebase SDK needed in the worker).
 // FCM wraps the data as {data:{...}}; unwrap defensively.
 self.addEventListener('push', (e) => {
   let p = {};
   try { const j = e.data ? e.data.json() : {}; p = j.data || j.notification || j; } catch { /* not JSON */ }
-  const title = p.title || 'Arjun sent you a message';
+  const title = p.title || 'Rahul sent you a message';
   e.waitUntil((async () => {
     const wins = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
     if (wins.some((w) => w.visibilityState === 'visible' && w.focused)) return; // she's already in the app
