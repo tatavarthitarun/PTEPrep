@@ -36,3 +36,4 @@ functions/node_modules/
 
 # firebase CLI cache
 .firebase/
+firestore-debug.log

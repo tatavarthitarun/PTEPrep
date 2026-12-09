@@ -16,6 +16,7 @@ import me from './screens/me.js';
 import arjun from './screens/arjun.js';
 import chat from './screens/chat.js';
 import warmup from './screens/warmup.js';
+import coach from './screens/coach.js';
 import denied from './screens/denied.js';
 import { setAiAllowed } from './lib/ai.js';
 import { isAllowedEmail } from './lib/allow.js';
@@ -34,6 +35,7 @@ route('/me', me);
 route('/arjun', arjun);
 route('/chat', chat);
 route('/warmup', warmup);
+route('/coach', coach);
 // "Chat" tab: study chat for the current lesson
 route('/practice', () => {
   const cur = currentLesson(getWeeks(), getState().derived.best);

@@ -7,9 +7,24 @@ service cloud.firestore {
         && request.auth.token.email_verified == true
         && request.auth.token.email.lower() in get(/databases/$(database)/documents/config/app).data.allowedEmails;
     }
+    // Coach: an invited account whose uid is in config/app.coachUids.
+    function isCoach() {
+      return invited()
+        && request.auth.uid in get(/databases/$(database)/documents/config/app).data.get('coachUids', []);
+    }
     // A learner reads and writes only their own tree, and only while their email is on the allowlist.
     match /users/{uid}/{document=**} {
       allow read, write: if request.auth != null && request.auth.uid == uid && invited();
+    }
+    // Coach view is READ-ONLY and covers profile, attempts and usage only. users/{uid}/chat/* stays private to the learner.
+    match /users/{uid} {
+      allow read: if isCoach();
+    }
+    match /users/{uid}/attempts/{attemptId} {
+      allow read: if isCoach();
+    }
+    match /users/{uid}/usage/{day} {
+      allow read: if isCoach();
     }
     // config/app is readable by any signed-in user (the app needs it to show the "invited only" screen), written only by admin.
     // It also holds coachUids. Keep nothing secret in it.

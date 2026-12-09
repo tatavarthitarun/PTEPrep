@@ -5,6 +5,9 @@ import { PASS, SAFE, SKILLS4 } from '../lib/progress.js';
 import { screen, SKILL_LABEL, scoreTone } from './ui.js';
 import { pushCard } from './pushcard.js';
 import { unregisterPush } from '../lib/push.js';
+import { isCoach } from '../lib/coach.js';
+import { auth } from '../lib/firebase.js';
+import { go } from '../lib/router.js';
 
 export default function me() {
   const { derived: d, profile } = getState();
@@ -46,5 +49,9 @@ export default function me() {
       h('div', {}, h('div', { class: 'muted', style: 'font-size:13px;margin-bottom:4px' }, 'Look'), h('div', { class: 'seg' }, tone('dusk', 'Dusk'), tone('day', 'Day'))),
       pushCard(),
       h('button', { class: 'btn ghost', onclick: async () => { await unregisterPush(); await logOut(); clearLocal(); } }, 'Sign out')));
+  const settings = body.querySelector('.settings');
+  isCoach(auth.currentUser?.uid).then((ok) => {
+    if (ok) settings.insertBefore(h('button', { class: 'btn ghost', onclick: () => go('/coach') }, 'Coach view'), settings.lastElementChild);
+  }).catch(() => {});
   return screen(body, { nav: 'me' });
 }

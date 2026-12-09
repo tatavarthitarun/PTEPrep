@@ -300,3 +300,17 @@ textarea.notes { width: 100%; min-height: 64px; border-radius: var(--r-bubble); 
 .verdict.ok b { color: var(--ok); } .verdict.no b { color: var(--flame); }
 .diff { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 13px; }
 .dw.ok { color: var(--ok); } .dw.missed { color: var(--flame); } .dw.extra { color: var(--muted); text-decoration: line-through; }
+
+/* Coach view (read-only) */
+.coach-list { margin: 16px 20px 0; display: flex; flex-direction: column; gap: 16px; }
+.coach-card { background: var(--surface); border-radius: var(--r-card); padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.coach-head { display: flex; flex-direction: column; gap: 2px; }
+.coach-head h2 { margin: 0; font-size: 18px; }
+.coach-card p { margin: 0; font-size: 13px; }
+.coach-card .skill-bars { margin: 4px 0 0; }
+.coach-card .coach-sub { margin: 6px 0 0; }
+.coach-card .days { margin: 0; }
+.coach-row { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; }
+.coach-row span { color: var(--muted); text-align: right; }
+.coach-recent { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.coach-recent li { display: flex; justify-content: space-between; gap: 12px; }
