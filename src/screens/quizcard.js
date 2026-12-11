@@ -1,5 +1,6 @@
 import { h, icons } from '../lib/dom.js';
-import { speak } from '../lib/tts.js';
+import { speak, stopSpeaking } from '../lib/tts.js';
+import { quizPreAudioWait } from '../lib/exam.js';
 
 export const AUDIO_FALLBACK_MSG = 'Audio not available on this phone — read it instead';
 export const HIDE_AFTER_MS = 3000;
@@ -33,12 +34,37 @@ export function listenPlayer(text, { hideAfterMs = 0 } = {}) {
 }
 
 /**
+ * Exam mode clip: wait (by question type), then the clip plays once automatically. No replay button.
+ * Returns {node, destroy}.
+ */
+export function examClip(text, waitSec) {
+  const lab = h('span', { class: 'lab' });
+  const wrap = h('div', { class: 'listen-wrap', style: 'display:flex;flex-direction:column;gap:6px' }, h('div', { class: 'listen' }, h('span', { class: 'track' }), lab));
+  let id = null, left = waitSec;
+  const play = () => {
+    lab.textContent = 'ఒక్కసారే వినిపిస్తుంది / Playing once…';
+    speak(text, { onEnd: () => { lab.textContent = 'అయిపోయింది / Played'; }, onFallback: () => { lab.textContent = 'Audio not available'; wrap.append(audioFallbackCard(text)); } });
+  };
+  if (left <= 0) play();
+  else {
+    const paint = () => { lab.textContent = `క్లిప్ ${left} సెకన్లలో మొదలవుతుంది / Clip starts in ${left} s`; };
+    paint();
+    id = setInterval(() => { left--; if (left <= 0) { clearInterval(id); id = null; play(); } else paint(); }, 1000);
+  }
+  return { node: wrap, destroy: () => { clearInterval(id); id = null; } };
+}
+
+/**
  * One auto-marked quiz question (mcq | order | fill). onAnswer(ok) fires once, after the answer is shown.
  * Shared by the lesson quiz, the diagnostic and the daily grammar warm-up.
  */
-export function questionCard(q, onAnswer) {
+export function questionCard(q, onAnswer, { exam = false } = {}) {
   const card = h('div', { class: 'quiz-card' }, h('span', { class: 'q-te te' }, q.q.te), h('span', { class: 'q-en' }, q.q.en));
-  if (q.audioText) card.append(listenPlayer(q.audioText));
+  let clip = null;
+  if (q.audioText && exam) { clip = examClip(q.audioText, quizPreAudioWait(q.type)); card.append(clip.node); }
+  else if (q.audioText) card.append(listenPlayer(q.audioText));
+  card.cleanup = () => { clip?.destroy(); if (clip) stopSpeaking(); };
+  card.lock = () => card.querySelectorAll('button, input').forEach((x) => { x.disabled = true; });
   const body = h('div', { style: 'display:flex;flex-direction:column;gap:8px' });
   card.append(body);
   const done = (ok, shown) => {

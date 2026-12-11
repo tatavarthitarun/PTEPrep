@@ -40,6 +40,17 @@ describe('coachSummary', () => {
     expect(s.aiUsage).toEqual({ marks: 4, chats: 2 });
     expect(s.recent[0]).toMatchObject({ kind: 'practice', label: 'read-aloud', score: 62 });
     expect(s.recent.find((r) => r.kind === 'quiz').pct).toBe(80);
+    expect(s.recent[0]).toMatchObject({ exam: false, micClosed: null });
+  });
+
+  it('flags exam-mode attempts and mic closures', () => {
+    const s = sum([
+      { id: '1', kind: 'practice', skill: 'speaking', taskType: 'read_aloud', score: 10, examMode: true, micClosed: 'no_voice', ts: NOW - 1000 },
+      { id: '2', kind: 'practice', skill: 'speaking', taskType: 'read_aloud', score: 55, examMode: true, micClosed: 'silence', ts: NOW - 2000 },
+      { id: '3', kind: 'quiz', lessonId: 'a', pct: 0.5, examMode: true, ts: NOW - 3000 },
+      { id: '4', kind: 'practice', skill: 'speaking', taskType: 'read_aloud', score: 60, ts: NOW - 4000 },
+    ]);
+    expect(s.recent.map((r) => [r.exam, r.micClosed])).toEqual([[true, 'no_voice'], [true, 'silence'], [true, null], [false, null]]);
   });
 
   it('lists the 10 newest attempts, newest first', () => {

@@ -22,3 +22,4 @@ Tests pass; no skipped tests; YouTube ids checked live by `npm run check:videos`
 - `tests/safety.test.js`: chat output check, daily caps (40 marks / 30 chats), recording limits, invite allowlist helper.
 - `tests/prompts.test.js`: per-task sub-score keys, `<learner_answer>` injection guard, unsafe feedback rejection, text-only chat history (last 12).
 - `functions/tests/planner.test.js`: reminders read the client-written `users/{uid}.activity` summary, never the attempts.
+- `tests/exam.test.js`: Exam mode (default off): silence gate (3 s no voice / 3 s quiet), exam config covers every speaking/writing task type in `content/`, set-budget math, off-mode values equal `limits.js`. Misses: real mic levels (threshold 0.02 RMS is untuned; check on a real phone) and the on-screen flow.

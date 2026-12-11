@@ -29,6 +29,7 @@ export function coachSummary({ profile = {}, attempts = [], derived, usage = {},
     recent: sorted.slice(-10).reverse().map((a) => ({
       date: localDate(a.ts, tz), kind: a.kind, label: a.taskType || a.skill || a.lessonId || '',
       score: a.score ?? null, pct: a.pct != null ? Math.round(a.pct * 100) : null,
+      exam: !!a.examMode, micClosed: a.micClosed ?? null,
     })),
     aiUsage,
   };

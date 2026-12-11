@@ -64,10 +64,12 @@ export function playBlob(blob, onEnd) {
  * Tap-style recorder for the timed speaking tasks (prep countdown, then auto-start). arm() asks for the microphone early
  * so recording starts instantly when the prep ends. onTick(secondsElapsed) every 250 ms; stops by itself at maxSec.
  * onState('denied'|'recording'|'idle'|'short'); onDone(blob, seconds).
+ * Optional onLevel(rms, msSinceStart) (every 100 ms while recording, via a Web Audio AnalyserNode on the same stream) is used by
+ * exam mode for the 3-second mic rule. Without it nothing changes.
  */
-export function tapRecorder({ maxSec = 40, minSec = 0.6, onTick = () => {}, onState = () => {}, onDone }) {
-  let rec = null, stream = null, chunks = [], t0 = 0, cap = null, tick = null, dead = false;
-  const release = () => { clearTimeout(cap); clearInterval(tick); stream?.getTracks().forEach((t) => t.stop()); stream = null; rec = null; };
+export function tapRecorder({ maxSec = 40, minSec = 0.6, onTick = () => {}, onState = () => {}, onDone, onLevel = null }) {
+  let rec = null, stream = null, chunks = [], t0 = 0, cap = null, tick = null, dead = false, lvl = null, ctx = null;
+  const release = () => { clearTimeout(cap); clearInterval(tick); clearInterval(lvl); lvl = null; try { ctx?.close(); } catch { /* ignore */ } ctx = null; stream?.getTracks().forEach((t) => t.stop()); stream = null; rec = null; };
 
   async function arm() {
     if (stream || dead) return !!stream;
@@ -93,7 +95,30 @@ export function tapRecorder({ maxSec = 40, minSec = 0.6, onTick = () => {}, onSt
     onState('recording');
     tick = setInterval(() => onTick((Date.now() - t0) / 1000), 250);
     cap = setTimeout(stop, maxSec * 1000);
+    if (onLevel) watchLevel();
     return true;
+  }
+  function watchLevel() {
+    try {
+      const AC = globalThis.AudioContext || globalThis.webkitAudioContext;
+      if (!AC) return;
+      ctx = new AC();
+      ctx.resume?.();
+      const analyser = ctx.createAnalyser();
+      analyser.fftSize = 1024;
+      ctx.createMediaStreamSource(stream).connect(analyser);
+      const buf = new Float32Array(analyser.fftSize);
+      lvl = setInterval(() => {
+        // A suspended context or a dead pipe reads as exact zeros; a real mic always has some noise. Never treat that as
+        // "no voice" (it would score her 10): skip the mic rule and let the max time apply.
+        if (ctx.state !== 'running') return;
+        analyser.getFloatTimeDomainData(buf);
+        let sum = 0;
+        for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
+        if (sum === 0) return;
+        onLevel(Math.sqrt(sum / buf.length), Date.now() - t0);
+      }, 100);
+    } catch { /* no Web Audio: the mic rule is skipped, the max time still applies */ }
   }
   function stop() { if (rec && rec.state === 'recording') rec.stop(); }
   function destroy() { dead = true; if (rec && rec.state === 'recording') { rec.onstop = null; rec.stop(); } release(); }

@@ -3,7 +3,8 @@ import { h, icons, svg, fmtSec } from '../lib/dom.js';
 import { chartToSvg } from '../lib/chart.js';
 import { speakParts, buildParts, allVoices } from '../lib/tts.js';
 import { tapRecorder } from '../lib/recorder.js';
-import { prepSec, maxRecordSec, WRITE_TIMER_SEC } from '../lib/limits.js';
+import { WRITE_TIMER_SEC } from '../lib/limits.js';
+import { EXAM, examPrepSec, examMaxSec, createSilenceGate } from '../lib/exam.js';
 import { audioFallbackCard, HIDE_AFTER_MS } from './quizcard.js';
 import { countWords, countSentences, wordBand, oneSentenceWarning, wordTarget } from '../lib/writing.js';
 
@@ -11,6 +12,11 @@ import { countWords, countSentences, wordBand, oneSentenceWarning, wordTarget } 
 export const LISTEN_ONCE_TASKS = ['respond_to_situation', 'retell_lecture', 'summarize_group_discussion', 'answer_short_question', 'write_from_dictation', 'summarize_spoken_text'];
 /** Speaking tasks with a prep countdown and auto-recording. */
 export const GUIDED_SPEAKING = ['describe_image', 'respond_to_situation', 'retell_lecture', 'summarize_group_discussion', 'answer_short_question'];
+/** Exam mode: every speaking task goes through the guided flow (prep, auto-record, stop at max). */
+export const EXAM_GUIDED_SPEAKING = ['read_aloud', 'repeat_sentence', ...GUIDED_SPEAKING];
+export const isGuided = (taskType, exam = false) => (exam ? EXAM_GUIDED_SPEAKING : GUIDED_SPEAKING).includes(taskType);
+/** True when the clip plays once inside the composer (no replay). In exam mode every audioOnce task from the exam table. */
+export const isListenOnce = (taskType, exam = false) => LISTEN_ONCE_TASKS.includes(taskType) || (exam && !!EXAM[taskType]?.audioOnce);
 export const HAS_NOTES = ['retell_lecture', 'summarize_group_discussion', 'summarize_spoken_text'];
 
 /** What TTS should say for an item. */
@@ -74,6 +80,18 @@ export function softTimer(sec) {
   return { node, start, destroy: () => clearInterval(id) };
 }
 
+/** Exam mode: hard countdown. At zero it calls onExpire() once and shows "Time's up". start() begins it. */
+export function hardTimer(sec, onExpire) {
+  let id = null, left = sec;
+  const node = h('span', { class: 'soft-timer exam-timer', role: 'timer' }, `Time ${fmtSec(sec)}`);
+  const paint = () => {
+    node.textContent = left > 0 ? `సమయం ${fmtSec(left)} / Time left ${fmtSec(left)}` : "సమయం అయిపోయింది / Time's up";
+    node.classList.toggle('bad', left <= 0 || left <= 60);
+  };
+  const start = () => { if (id) return; paint(); id = setInterval(() => { left = Math.max(0, left - 1); paint(); if (left <= 0) { clearInterval(id); onExpire(); } }, 1000); };
+  return { node, start, destroy: () => clearInterval(id) };
+}
+
 export const writeTimerSec = (taskType) => WRITE_TIMER_SEC[taskType] || 0;
 
 /**
@@ -95,17 +113,18 @@ export function wordCounter(taskType) {
 
 /**
  * Guided speaking composer: [listen once] -> prep countdown (tap "Start now" to skip) -> auto-record -> Stop.
- * onRecorded(blob, secs) fires with the audio. restart() resets everything for "Try again".
+ * Exam mode (exam:true): no "Start now", no replay, and the mic closes after 3 s without voice / 3 s of silence.
+ * onRecorded(blob, secs, {micClosed}) fires with the audio (micClosed = 'silence' | 'no_voice' | null). restart() resets everything for "Try again".
  */
-export function guidedSpeaking({ taskType, item, onRecorded }) {
-  const prep = prepSec(taskType), maxSec = maxRecordSec(taskType);
-  const hasAudio = LISTEN_ONCE_TASKS.includes(taskType);
+export function guidedSpeaking({ taskType, item, onRecorded, exam = false }) {
+  const prep = examPrepSec(taskType, exam), maxSec = examMaxSec(taskType, exam);
+  const hasAudio = isListenOnce(taskType, exam);
   const root = h('div', { class: 'guided' });
   const status = h('span', { class: 'hint', role: 'status' });
   const big = h('span', { class: 'big-timer', 'aria-hidden': 'true' });
   const actions = h('div', { class: 'guided-actions' });
   const notes = HAS_NOTES.includes(taskType) ? notesBox() : null;
-  let player = null, prepId = null, recorder = null, gen = 0;
+  let player = null, prepId = null, recorder = null, gen = 0, gate = null, micClosed = null;
 
   const clear = () => { clearInterval(prepId); prepId = null; player?.destroy(); recorder?.destroy(); player = recorder = null; };
 
@@ -113,6 +132,7 @@ export function guidedSpeaking({ taskType, item, onRecorded }) {
     if (my !== gen) return;
     clearInterval(prepId);
     status.textContent = 'Recording… speak now';
+    gate?.reset();
     actions.replaceChildren(h('button', { class: 'btn cta', style: 'width:100%', onclick: () => recorder?.stop() }, 'Stop and send'));
     recorder.start().then((ok) => { if (!ok && my === gen) status.textContent = 'Microphone is blocked. Allow it in your browser settings, then tap Try again.'; });
   }
@@ -124,7 +144,8 @@ export function guidedSpeaking({ taskType, item, onRecorded }) {
     let left = prep;
     const paint = () => { big.textContent = String(left); status.textContent = `Get ready. Recording starts in ${left} s`; };
     paint();
-    actions.replaceChildren(h('button', { class: 'btn ghost', style: 'width:100%', onclick: () => startRecording(my) }, 'Start now'));
+    if (exam) actions.replaceChildren();
+    else actions.replaceChildren(h('button', { class: 'btn ghost', style: 'width:100%', onclick: () => startRecording(my) }, 'Start now'));
     prepId = setInterval(() => { left--; if (left <= 0) { startRecording(my); return; } paint(); }, 1000);
   }
 
@@ -132,16 +153,22 @@ export function guidedSpeaking({ taskType, item, onRecorded }) {
     clear();
     const my = ++gen;
     big.textContent = '';
+    micClosed = null;
+    gate = exam ? createSilenceGate() : null;
     recorder = tapRecorder({
       maxSec,
+      onLevel: exam ? (rms, t) => {
+        const why = gate.feed(rms, t);
+        if (why && !micClosed) { micClosed = why; status.textContent = why === 'silence' ? 'మైక్ మూసుకుంది: 3 సెకన్లు ఆగావు / Mic closed: you paused 3 seconds' : 'మైక్ మూసుకుంది: మాట్లాడలేదు / Mic closed: no voice in 3 seconds'; recorder?.stop(); }
+      } : null,
       onTick: (s) => { big.textContent = fmtSec(Math.max(0, maxSec - s)); },
       onState: (s) => { if (s === 'denied') status.textContent = 'Microphone is blocked. Allow it in your browser settings, then tap Try again.'; if (s === 'short') status.textContent = 'Too short. Tap Try again.'; },
-      onDone: (blob, secs) => { big.textContent = ''; status.textContent = ''; actions.replaceChildren(); onRecorded(blob, secs); },
+      onDone: (blob, secs) => { big.textContent = ''; status.textContent = ''; actions.replaceChildren(); onRecorded(blob, secs, { micClosed }); },
     });
     if (hasAudio) {
       status.textContent = 'Press play. The audio plays only once.';
       actions.replaceChildren();
-      player = listenOnce(audioSource(taskType, item), { onStart: () => recorder?.arm(), onDone: () => toPrep(my) });
+      player = listenOnce(audioSource(taskType, item), { onStart: () => recorder?.arm(), onDone: () => toPrep(my), hideAfterMs: exam && taskType === 'repeat_sentence' ? HIDE_AFTER_MS : 0 });
       actions.replaceChildren(player.node);
     } else toPrep(my);
   }

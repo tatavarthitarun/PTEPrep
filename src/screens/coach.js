@@ -33,7 +33,9 @@ function card(l, nowMs) {
     ? SKILLS4.filter((k) => s.diagnostic[k] != null).map((k) => `${SKILL_LABEL[k]} ${s.diagnostic[k]}`).join(' · ')
     : 'Not taken yet';
   const recent = s.recent.length
-    ? s.recent.map((a) => h('li', {}, h('span', {}, `${a.date} · ${a.kind}${a.label ? ` · ${a.label}` : ''}`),
+    ? s.recent.map((a) => h('li', {}, h('span', {}, `${a.date} · ${a.kind}${a.label ? ` · ${a.label}` : ''}`,
+      a.exam ? h('span', { class: 'muted' }, ' · exam') : null,
+      a.micClosed ? h('span', { class: 'muted' }, a.micClosed === 'no_voice' ? ' · mic closed (no voice)' : ' · mic closed (silence)') : null),
       h('b', {}, a.score != null ? String(a.score) : a.pct != null ? `${a.pct}%` : '')))
     : [h('li', {}, h('span', { class: 'muted' }, 'No attempts yet'))];
   return h('section', { class: 'coach-card' },
