@@ -18,7 +18,7 @@ export const TASK_LABEL = {
   read_aloud: 'Read Aloud', repeat_sentence: 'Repeat Sentence', describe_image: 'Describe Image', retell_lecture: 'Re-tell Lecture',
   answer_short_question: 'Answer Short Question', summarize_group_discussion: 'Summarize Group Discussion', respond_to_situation: 'Respond to a Situation',
   summarize_written_text: 'Summarize Written Text', write_essay: 'Write Essay', summarize_spoken_text: 'Summarize Spoken Text',
-  write_from_dictation: 'Write from Dictation', grammar: 'Grammar',
+  write_from_dictation: 'Write from Dictation', grammar: 'Grammar', personal_introduction: 'Personal Introduction',
   reading_fib: 'Fill in the Blanks (dropdown)', reading_writing_fib: 'Fill in the Blanks (drag & drop)', reorder_paragraphs: 'Re-order Paragraphs',
   reading_mcq_single: 'Reading MCQ (one answer)', reading_mcq_multiple: 'Reading MCQ (many answers)', highlight_incorrect_words: 'Highlight Incorrect Words',
   highlight_correct_summary: 'Highlight Correct Summary', select_missing_word: 'Select Missing Word', listening_fib: 'Fill in the Blanks (type in)',

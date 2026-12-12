@@ -1,5 +1,8 @@
 // Soft daily caps and recording limits. Pure helpers here; the Firestore counter lives in store.js (useQuota).
 export const DAILY_CAPS = { marks: 40, chats: 30 };
+/** Full mock tests use their own AI counter ('mockMarks', used only by the mock runner) so a mock never eats the daily practice cap. */
+export const MOCK_MARKS_CAP = 60;
+const CAPS = { ...DAILY_CAPS, mockMarks: MOCK_MARKS_CAP };
 
 /** Max recording length in seconds per task (chat voice notes use 'chat'). */
 export const MAX_RECORD_SEC = {
@@ -15,7 +18,7 @@ export const maxRecordSec = (taskType) => MAX_RECORD_SEC[taskType] ?? 40;
 
 /** usage = {marks, chats} for one local date. Returns {ok, usage}: usage with the kind incremented, or unchanged when capped. */
 export function consume(usage = {}, kind) {
-  const cap = DAILY_CAPS[kind];
+  const cap = CAPS[kind];
   const used = Number(usage?.[kind]) || 0;
   if (!cap || used >= cap) return { ok: false, usage: { ...usage, [kind]: used } };
   return { ok: true, usage: { ...usage, [kind]: used + 1 } };

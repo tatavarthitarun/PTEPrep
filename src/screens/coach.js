@@ -49,6 +49,10 @@ function card(l, nowMs) {
     h('div', { class: 'coach-row' }, h('b', {}, 'Now'), h('span', {}, s.current ? `Week ${s.current.week}: ${s.current.title}` : 'All lessons cleared')),
     h('div', { class: 'coach-row' }, h('b', {}, 'Lessons cleared'), h('span', {}, `${s.cleared} of ${s.totalLessons}`)),
     h('div', { class: 'coach-row' }, h('b', {}, 'AI use, last 7 days'), h('span', {}, `${s.aiUsage.marks} marked, ${s.aiUsage.chats} chat messages`)),
+    h('div', { class: 'grid-title coach-sub' }, 'Mock tests (estimates)'),
+    h('ul', { class: 'coach-recent' }, ...(s.mocks.length
+      ? s.mocks.map((m) => h('li', {}, h('span', {}, `${m.date} · ${m.mockId}`), h('b', {}, SKILLS4.map((k) => `${SKILL_LABEL[k].slice(0, 2)} ${m.scores[k] ?? '–'}`).join(' · '))))
+      : [h('li', {}, h('span', { class: 'muted' }, 'No mock tests yet'))])),
     h('div', { class: 'grid-title coach-sub' }, 'Last 10 attempts'),
     h('ul', { class: 'coach-recent' }, ...recent));
 }

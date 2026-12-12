@@ -28,7 +28,7 @@ export function bottomNav(active) {
   const link = ([key, href, label]) => h('a', { href, 'aria-current': key === active ? 'page' : null }, label);
   return h('nav', { class: 'nav', 'aria-label': 'Main' },
     ...TABS.map(link),
-    h('span', { class: 'soon', 'aria-disabled': 'true' }, 'Mock', h('span', { class: 'badge' }, 'Sunday')),
+    link(['mock', '#/mock', 'Mock']),
     link(['me', '#/me', 'Me']));
 }
 

@@ -18,6 +18,7 @@ import chat from './screens/chat.js';
 import warmup from './screens/warmup.js';
 import coach from './screens/coach.js';
 import denied from './screens/denied.js';
+import mock, { mockRunner } from './screens/mock.js';
 import { setAiAllowed } from './lib/ai.js';
 import { isAllowedEmail } from './lib/allow.js';
 import { db } from './lib/firebase.js';
@@ -36,6 +37,8 @@ route('/arjun', arjun);
 route('/chat', chat);
 route('/warmup', warmup);
 route('/coach', coach);
+route('/mock', mock);
+route('/mock/:id', mockRunner);
 // "Chat" tab: study chat for the current lesson
 route('/practice', () => {
   const cur = currentLesson(getWeeks(), getState().derived.best);
@@ -91,7 +94,7 @@ async function boot() {
     if (first) { if (!location.hash) location.hash = '#' + entry(); start(app, entry()); }
     await syncFromCloud(user);
     refreshPushToken();
-    if (!['/lesson', '/practice', '/chat', '/warmup'].some((p) => here().startsWith(p))) render(app, entry()); // refresh tab screens with cloud data
+    if (!['/lesson', '/practice', '/chat', '/warmup', '/mock/'].some((p) => here().startsWith(p))) render(app, entry()); // refresh tab screens with cloud data
   });
 }
 

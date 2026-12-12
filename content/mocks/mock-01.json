@@ -1,0 +1,944 @@
+{
+ "id": "mock-01",
+ "title": {
+  "te": "పూర్తి మాక్ టెస్ట్ 1",
+  "en": "Full mock test 1"
+ },
+ "parts": [
+  {
+   "part": 1,
+   "items": [
+    {
+     "id": "m1-pi-01",
+     "taskType": "personal_introduction",
+     "prompt": "Please introduce yourself. Tell us about your education, your work or studies, your interests, and your reason for taking this test. You have thirty seconds to speak."
+    },
+    {
+     "id": "m1-ra-01",
+     "taskType": "read_aloud",
+     "prompt": "Sleep is not simply a period of rest for the body. During the night, the brain sorts the experiences of the day, strengthens important memories and clears away waste products that build up while we are awake. People who regularly sleep for fewer than six hours often find it harder to concentrate, learn new skills and control their emotions."
+    },
+    {
+     "id": "m1-ra-02",
+     "taskType": "read_aloud",
+     "prompt": "Good communication is at the heart of safe healthcare. Patients who understand their diagnosis and treatment are more likely to follow instructions and to report problems early. For this reason, medical students are now trained to explain complex information in simple language, to listen without interrupting, and to check that the patient has understood."
+    },
+    {
+     "id": "m1-ra-03",
+     "taskType": "read_aloud",
+     "prompt": "The invention of movable type transformed the way knowledge spread across Europe. Before printing, books were copied by hand, which took months and made them extremely expensive. Once printers could produce hundreds of identical pages in a single day, ideas travelled faster, literacy increased, and scholars in different countries could compare and challenge each other's work."
+    },
+    {
+     "id": "m1-ra-04",
+     "taskType": "read_aloud",
+     "prompt": "Wetlands are among the most productive environments on the planet, yet they have been drained for farming and construction in many regions. These areas store floodwater, filter pollution and provide a home for countless species of birds and fish. Conservation groups argue that protecting them is far cheaper than repairing the damage caused by their loss."
+    },
+    {
+     "id": "m1-ra-05",
+     "taskType": "read_aloud",
+     "prompt": "Many universities are changing the way they assess students. Instead of relying only on final examinations, courses increasingly include group projects, presentations and portfolios of work completed during the term. Supporters believe this approach reflects real workplaces more accurately, although critics worry that it makes it harder to compare results fairly between students."
+    },
+    {
+     "id": "m1-ra-06",
+     "taskType": "read_aloud",
+     "prompt": "Although the festival attracts thousands of visitors each summer, the organisers have promised to reduce its environmental footprint. This year, all food will be served on compostable plates, free drinking water will be available across the site, and shuttle buses will replace private cars from the nearest railway station."
+    },
+    {
+     "id": "m1-rs-01",
+     "taskType": "repeat_sentence",
+     "audioText": "The library will close early on Friday because of an important staff meeting.",
+     "answer": "The library will close early on Friday because of an important staff meeting."
+    },
+    {
+     "id": "m1-rs-02",
+     "taskType": "repeat_sentence",
+     "audioText": "Students must submit their research proposals before the end of next week.",
+     "answer": "Students must submit their research proposals before the end of next week."
+    },
+    {
+     "id": "m1-rs-03",
+     "taskType": "repeat_sentence",
+     "audioText": "Regular exercise helps to reduce stress and improves the quality of sleep.",
+     "answer": "Regular exercise helps to reduce stress and improves the quality of sleep."
+    },
+    {
+     "id": "m1-rs-04",
+     "taskType": "repeat_sentence",
+     "audioText": "The nurse explained the treatment plan clearly to the patient's family.",
+     "answer": "The nurse explained the treatment plan clearly to the patient's family."
+    },
+    {
+     "id": "m1-rs-05",
+     "taskType": "repeat_sentence",
+     "audioText": "Heavy rain throughout the weekend caused flooding in several low-lying villages.",
+     "answer": "Heavy rain throughout the weekend caused flooding in several low-lying villages."
+    },
+    {
+     "id": "m1-rs-06",
+     "taskType": "repeat_sentence",
+     "audioText": "Please bring your identification documents to the registration office on Monday morning.",
+     "answer": "Please bring your identification documents to the registration office on Monday morning."
+    },
+    {
+     "id": "m1-rs-07",
+     "taskType": "repeat_sentence",
+     "audioText": "The museum's new exhibition explores how ordinary people lived during the industrial revolution.",
+     "answer": "The museum's new exhibition explores how ordinary people lived during the industrial revolution."
+    },
+    {
+     "id": "m1-rs-08",
+     "taskType": "repeat_sentence",
+     "audioText": "Our supervisor suggested that we should revise the questionnaire before collecting more data.",
+     "answer": "Our supervisor suggested that we should revise the questionnaire before collecting more data."
+    },
+    {
+     "id": "m1-rs-09",
+     "taskType": "repeat_sentence",
+     "audioText": "Many farmers are switching to crops that need less water during dry summers.",
+     "answer": "Many farmers are switching to crops that need less water during dry summers."
+    },
+    {
+     "id": "m1-rs-10",
+     "taskType": "repeat_sentence",
+     "audioText": "The seminar on renewable energy has been moved to the larger lecture theatre.",
+     "answer": "The seminar on renewable energy has been moved to the larger lecture theatre."
+    },
+    {
+     "id": "m1-di-01",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "bar",
+      "title": "Average hours of sleep per night by age group",
+      "labels": [
+       "Teenagers",
+       "Age 20-39",
+       "Age 40-64",
+       "Over 65"
+      ],
+      "values": [
+       8.1,
+       7.2,
+       6.8,
+       6.5
+      ],
+      "unit": "hours"
+     },
+     "answer": "The bar chart shows the average number of hours people sleep each night in four age groups. Teenagers sleep the most, at 8.1 hours, while adults over 65 sleep the least, at 6.5 hours. The figures for adults aged 20 to 39 and 40 to 64 fall in between, at 7.2 and 6.8 hours. Overall, sleep time decreases steadily with age, and the gap between the youngest and oldest groups is about one and a half hours."
+    },
+    {
+     "id": "m1-di-02",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "line",
+      "title": "Monthly rainfall in a coastal town",
+      "labels": [
+       "Jan",
+       "Mar",
+       "May",
+       "Jul",
+       "Sep",
+       "Nov"
+      ],
+      "values": [
+       90,
+       65,
+       40,
+       15,
+       50,
+       95
+      ],
+      "unit": "mm"
+     },
+     "answer": "The line chart shows rainfall in a coastal town in six months of the year. Rainfall is highest in November at 95 millimetres and in January at 90. It then falls steadily to a low of 15 millimetres in July, before rising sharply again towards the end of the year. Overall, the town has a wet winter and a dry summer, so the pattern looks like the letter U."
+    },
+    {
+     "id": "m1-di-03",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "pie",
+      "title": "How hospital staff travel to work",
+      "labels": [
+       "Car",
+       "Bus",
+       "Cycling",
+       "Walking",
+       "Other"
+      ],
+      "values": [
+       40,
+       25,
+       15,
+       12,
+       8
+      ],
+      "unit": "%"
+     },
+     "answer": "The pie chart shows how hospital staff travel to work. The car is the most common way, at 40 per cent, followed by the bus at 25 per cent. Cycling accounts for 15 per cent and walking for 12 per cent, while other methods make up just 8 per cent. In total, cars and buses together account for nearly two thirds of journeys, so most staff do not use active travel."
+    },
+    {
+     "id": "m1-di-04",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "table",
+      "title": "Waste recycled by a university campus (tonnes)",
+      "labels": [
+       "Paper",
+       "Glass",
+       "Plastic",
+       "Metal"
+      ],
+      "values": [
+       120,
+       45,
+       60,
+       30
+      ],
+      "unit": "tonnes"
+     },
+     "answer": "The table shows how many tonnes of four materials a university campus recycled last year. Paper is by far the largest at 120 tonnes, followed by plastic at 60 and glass at 45. Metal is the smallest, at only 30 tonnes. Altogether the campus recycled 255 tonnes, and paper alone accounts for almost half of this total, which shows that students and staff use a lot of printed material."
+    },
+    {
+     "id": "m1-di-05",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "process",
+      "title": "How a hospital laundry cleans bed sheets",
+      "steps": [
+       "Collect used sheets",
+       "Sort by type",
+       "Wash at high heat",
+       "Dry and iron",
+       "Fold and deliver"
+      ]
+     },
+     "answer": "The diagram shows how a hospital laundry cleans bed sheets in five steps. First, used sheets are collected from the wards and sorted by type. They are then washed at high heat to kill germs. After that, the sheets are dried and ironed, and finally they are folded and delivered back to the wards. Overall, the process ensures that clean linen reaches patients every day."
+    },
+    {
+     "id": "m1-rl-01",
+     "taskType": "retell_lecture",
+     "audioText": "Honeybees have one of the most remarkable communication systems in the animal world. When a worker bee finds a good source of nectar, she returns to the hive and performs what scientists call a waggle dance on the vertical surface of the honeycomb. The dance follows a figure-of-eight pattern, with a straight central run during which the bee shakes her body from side to side. The angle of this run, measured against the vertical, shows the direction of the food in relation to the sun. The length of the waggle indicates the distance: the longer the shaking, the farther away the flowers are. Other bees gather around the dancer, touch her with their antennae and then fly out to find the food. Researchers have even built small robotic bees that can perform the dance, and real bees followed their instructions. Interestingly, bees from different regions use slightly different dance dialects, which suggests that part of this behaviour is learned rather than purely instinctive.",
+     "answer": "The lecture explained how honeybees communicate through the waggle dance. A bee that finds nectar dances in a figure of eight, and the angle of her central run shows the direction of the food relative to the sun, while the length of the waggle shows the distance. Other bees follow the dance and fly to the flowers. Robot bees can copy it, and regional dialects suggest the behaviour is partly learned."
+    },
+    {
+     "id": "m1-rl-02",
+     "taskType": "retell_lecture",
+     "audioText": "The Roman Empire built roughly eighty thousand kilometres of paved roads, and many of them remained in use for more than a thousand years. The original purpose was military: soldiers needed to move quickly to any part of the empire. However, the roads soon carried traders, officials and messengers. Engineers began by digging a deep trench and filling it with layers of stones, gravel and sand, which allowed rainwater to drain away. The surface was made of tightly fitted paving stones and was slightly curved, so that water flowed into ditches at the sides. Milestones recorded distances, and inns were built at regular intervals so that travellers could rest and change horses. A message could travel about fifty kilometres a day by relay. Historians argue that the road network helped to unify the empire, spreading the Latin language, laws and coins, but it also helped invaders to move quickly when the empire later weakened.",
+     "answer": "The lecture described the Roman road system. Roads were first built for the army, but they soon served traders and messengers. They were carefully engineered with layers of stone and a curved surface for drainage, and they had milestones and inns. The network helped to unify the empire by spreading language, laws and coins, although it also helped invaders later."
+    },
+    {
+     "id": "m1-asq-01",
+     "taskType": "answer_short_question",
+     "audioText": "What do you call a doctor who treats young children?",
+     "answer": "paediatrician",
+     "accepted": [
+      "pediatrician",
+      "a paediatrician",
+      "a pediatrician"
+     ]
+    },
+    {
+     "id": "m1-asq-02",
+     "taskType": "answer_short_question",
+     "audioText": "Which season comes after summer?",
+     "answer": "autumn",
+     "accepted": [
+      "fall",
+      "the autumn",
+      "in autumn"
+     ]
+    },
+    {
+     "id": "m1-asq-03",
+     "taskType": "answer_short_question",
+     "audioText": "What do we call water that has frozen solid?",
+     "answer": "ice",
+     "accepted": [
+      "the ice",
+      "frozen water"
+     ]
+    },
+    {
+     "id": "m1-asq-04",
+     "taskType": "answer_short_question",
+     "audioText": "What instrument do doctors use to listen to your heartbeat?",
+     "answer": "stethoscope",
+     "accepted": [
+      "a stethoscope",
+      "the stethoscope"
+     ]
+    },
+    {
+     "id": "m1-asq-05",
+     "taskType": "answer_short_question",
+     "audioText": "How many days are there in a week?",
+     "answer": "seven",
+     "accepted": [
+      "7",
+      "seven days"
+     ]
+    },
+    {
+     "id": "m1-sgd-01",
+     "taskType": "summarize_group_discussion",
+     "prompt": "Listen to the discussion, then summarise what each speaker said.",
+     "speakers": [
+      {
+       "name": "A",
+       "voice": "f",
+       "text": "Thank you all for joining. Today's topic is whether companies should move to a four-day working week without reducing pay. I support the idea. Trials in several countries show that employees who work four days are often just as productive as those working five, because they are more focused and less tired. Companies also report that staff stay longer and take fewer sick days. A three-day weekend gives people time for family, exercise and rest, which improves wellbeing and may reduce pressure on health services in the long term. In my view, the evidence is strong enough for companies to take the first step."
+      },
+      {
+       "name": "B",
+       "voice": "m",
+       "text": "I understand the appeal, but I am not convinced it works everywhere. In an office, you can compress tasks, yet in hospitals, shops or restaurants, someone must be present every day. Employing extra staff to cover the fifth day would raise costs sharply, and smaller businesses may not manage it. There is also a risk that workers simply squeeze five days of tasks into four longer days, which leaves them exhausted. A flexible approach may be better, where each company chooses a pattern that suits its work. Otherwise, we may create a system that helps office workers but leaves nurses, drivers and shop assistants behind."
+      },
+      {
+       "name": "C",
+       "voice": "f",
+       "text": "I think both of you are right, which suggests that the answer is careful testing. Many organisations could begin with a pilot in one department and measure results such as output, customer satisfaction and employee stress. If the evidence is positive, the scheme can be extended. Governments could support smaller firms with advice or temporary funding. In sectors that need constant cover, rotating shifts or reduced hours might offer a similar benefit, even if a strict four-day week is impossible. The important thing is to base the decision on data, not on assumptions. A fair test would also ask the employees themselves how the change affects their lives."
+      }
+     ],
+     "answer": "The discussion was about a four-day working week. Speaker A supports it because trials show equal productivity, fewer sick days and better wellbeing. Speaker B is doubtful, since hospitals and shops need daily cover, costs would rise and workers might become exhausted, so he prefers flexible patterns. Speaker C suggests running pilots, measuring the results, and helping smaller firms, with alternative arrangements for sectors needing constant cover."
+    },
+    {
+     "id": "m1-sgd-02",
+     "taskType": "summarize_group_discussion",
+     "prompt": "Listen to the discussion, then summarise what each speaker said.",
+     "speakers": [
+      {
+       "name": "A",
+       "voice": "m",
+       "text": "Our topic this afternoon is whether public transport should be free for all students. I believe it should. Many students struggle to afford rent and food, and travel costs can take a large share of their budget. Some even miss classes because they cannot pay the fare. Free travel would remove that barrier and would also encourage young people to leave their cars at home, which is good for the environment. It could create lifelong habits of using buses and trains. Younger passengers today are the regular commuters of tomorrow, so this is an investment in the future of public transport. For a modest cost, the whole city could benefit from less traffic and cleaner air."
+      },
+      {
+       "name": "B",
+       "voice": "f",
+       "text": "I agree that costs are a problem, but I am concerned about who pays. Public transport already depends on subsidies, and removing student fares would leave a gap in the budget. That money would have to come from taxes or from higher fares for other passengers, including low-income workers who are not students. There is also a practical issue: buses near universities are already crowded at certain times, and a rise in passengers could make journeys uncomfortable and unreliable. So before we promise free travel, we need a clear plan for paying for extra services."
+      },
+      {
+       "name": "C",
+       "voice": "m",
+       "text": "Perhaps a middle path is possible. Instead of making travel free for every student, councils could offer deep discounts based on income, so that help goes to those who need it most. Extra services could be added at peak times, funded partly by the savings from reduced congestion on the roads. A trial in one city would show how many students switch from cars and whether the extra demand can be managed. Without evidence, it is difficult to judge the true cost or benefit of the proposal. I would rather make a careful decision than a popular one."
+      }
+     ],
+     "answer": "The speakers discussed free public transport for students. Speaker A argues it would help students with money problems, reduce missed classes and encourage greener habits. Speaker B worries about the funding gap, the burden on other passengers and crowded buses. Speaker C proposes income-based discounts, extra peak services and a pilot scheme to gather evidence before deciding."
+    },
+    {
+     "id": "m1-rts-01",
+     "taskType": "respond_to_situation",
+     "prompt": "You are a care assistant in a nursing home. A resident named Mr Allen is unhappy because his breakfast was cold this morning. Apologise to him, explain what you will do to solve the problem, and reassure him that it will not happen again.",
+     "audioText": "You are a care assistant in a nursing home. A resident named Mr Allen is unhappy because his breakfast was cold this morning. Apologise to him, explain what you will do to solve the problem, and reassure him that it will not happen again.",
+     "answer": "Good morning, Mr Allen. I am very sorry that your breakfast was cold. That is not the standard we want to give you. I will speak to the kitchen manager today and ask them to send meals in a warmer container. Meanwhile, I will bring you a fresh hot breakfast right away. Thank you for telling me."
+    },
+    {
+     "id": "m1-rts-02",
+     "taskType": "respond_to_situation",
+     "prompt": "You work at a hospital reception desk. A visitor arrives after visiting hours have ended and asks to see her grandmother urgently. Explain the hospital rule politely, and suggest what she can do instead so that she can still contact her grandmother.",
+     "audioText": "You work at a hospital reception desk. A visitor arrives after visiting hours have ended and asks to see her grandmother urgently. Explain the hospital rule politely, and suggest what she can do instead so that she can still contact her grandmother.",
+     "answer": "I understand that you are worried, and I am sorry for the inconvenience. Visiting hours have finished for today because patients need to rest. However, I can ask the ward nurse to tell your grandmother that you came, and I can pass on a message. You are welcome to return tomorrow at ten, or call the ward directly this evening."
+    },
+    {
+     "id": "m1-swt-01",
+     "taskType": "summarize_written_text",
+     "prompt": "Over the past decade, the so-called gig economy has expanded rapidly. Instead of holding a permanent job, millions of people now earn money by completing short tasks arranged through online platforms, such as delivering food, driving passengers or writing articles for clients. Supporters argue that the system offers valuable flexibility, allowing students, parents and retired people to choose when and how much they work. For businesses, it provides a quick way to find labour without the expense of long contracts. Critics, however, point out that gig workers usually lack the protections enjoyed by regular employees, including paid holidays, sick pay and pensions. Earnings can be unpredictable, and workers may be removed from a platform without warning or explanation. Some governments have responded by requiring companies to guarantee a minimum income, while others insist that platform workers should be classified as employees. The debate is complicated by the fact that many workers say they value their independence and would not want a traditional job. Economists therefore suggest that policy should aim to preserve flexibility while providing a basic level of security, although there is little agreement about how this balance can be achieved in practice. For now, the future of this form of work remains uncertain, and each country is likely to choose its own solution.",
+     "answer": "Although the gig economy gives workers and businesses valuable flexibility, critics warn that gig workers lack job security and benefits, so governments are debating how to protect them without removing the independence that many of them value."
+    },
+    {
+     "id": "m1-swt-02",
+     "taskType": "summarize_written_text",
+     "prompt": "Museums have traditionally kept most of their collections hidden away. A typical large museum displays only a small percentage of the objects it owns, while the remainder sits in storage rooms that are open only to researchers. Digital technology is changing this situation. Many institutions now photograph or scan their objects in high resolution and publish them online, allowing anyone with an internet connection to explore them. Teachers use these images in lessons, artists find inspiration in them, and scholars in distant countries can compare items without travelling. Some museums have gone further by offering three-dimensional models that visitors can rotate on a screen, or virtual tours of galleries. However, there are drawbacks. Digitising millions of objects is slow and expensive, and many small museums lack the funds or the staff to do it. There are also concerns that online viewing might discourage people from visiting in person, although early evidence suggests the opposite: people who see an object online often become curious to see the real thing. Most curators therefore regard digital collections as a complement to, rather than a replacement for, traditional exhibitions. They hope that continued investment will allow even small local museums to share their treasures with the world, while the physical galleries remain places for learning and discovery.",
+     "answer": "Museums are using digital technology to share their hidden collections with a worldwide audience, and although the process is costly and some fear it will reduce visits, curators see it as a useful addition to physical exhibitions."
+    },
+    {
+     "id": "m1-we-01",
+     "taskType": "write_essay",
+     "prompt": "Some people think that governments should spend more money on preventing illness than on treating patients once they are sick. To what extent do you agree or disagree?",
+     "answer": "It is often claimed that governments should invest more in preventing disease than in treating patients once they are ill. I largely agree with this view, although treatment cannot be neglected.\n\nThe strongest argument for prevention is economic. Treating chronic conditions such as diabetes or heart disease is extremely expensive, because patients may need medication, surgery and hospital care for many years. In contrast, public campaigns that encourage healthy eating, exercise and vaccination cost relatively little for each person reached. For example, a national vaccination programme can protect millions of children from illnesses that would otherwise fill hospital wards. The money saved in this way can then be used to improve other services.\n\nPrevention also improves quality of life. A person who avoids illness can work, care for a family and enjoy retirement, whereas treatment, however skilful, often cannot restore full health. Furthermore, healthy citizens contribute more to the economy, which benefits the whole country.\n\nNevertheless, it would be unwise to reduce spending on treatment. Accidents, genetic conditions and infections cannot always be prevented, and patients with these problems deserve high-quality care. Moreover, prevention takes years to show results, so hospitals must remain well funded in the meantime.\n\nIn conclusion, governments should give higher priority to prevention because it is cheaper and produces healthier societies, but they must keep a strong treatment system as a safety net. A balanced budget that gradually shifts resources towards prevention would serve citizens best."
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "clockSec": 1740,
+   "items": [
+    {
+     "id": "m1-rwfib-01",
+     "taskType": "reading_writing_fib",
+     "text": "Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat {{0}}. Dark roads and roofs absorb sunlight during the day and slowly release it at night, so temperatures remain high long after sunset. This effect is stronger in dense districts with little vegetation, where tall buildings also block the wind. Planners are therefore {{1}} more trees and green roofs, which provide shade and cool the air as water evaporates from their leaves. Some cities have also begun painting rooftops white to {{2}} sunlight back into the sky. These measures are especially important for older residents, who are far more {{3}} to heat-related illness than young adults. Although such projects require substantial investment, experts argue that the long-term savings in healthcare and energy costs will {{4}} the initial expense. Residents can also help by opening windows at night and choosing light-coloured materials for their homes.",
+     "blanks": [
+      {
+       "options": [
+        "island",
+        "level",
+        "border",
+        "branch"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "nursing",
+        "planting",
+        "stirring",
+        "fencing"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "resolve",
+        "reserve",
+        "reflect",
+        "refuse"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "eligible",
+        "capable",
+        "vulnerable",
+        "reluctant"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "outlast",
+        "outgrow",
+        "outrun",
+        "outweigh"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": "m1-rwfib-02",
+     "taskType": "reading_writing_fib",
+     "text": "Antibiotics have saved millions of lives since their discovery, yet their effectiveness is now under serious {{0}}. When patients take these drugs unnecessarily, or stop the course too early, some bacteria survive and gradually develop resistance. This problem is not limited to humans, because farm animals are also given large quantities of these drugs. These tougher strains can then {{1}} between people in hospitals, schools and homes. Doctors are therefore encouraged to prescribe antibiotics only when they are {{2}} needed, and patients are advised to complete every course exactly as directed. Researchers are also searching for new compounds, but progress has been {{3}} because the financial rewards for drug companies are small. Without urgent action, routine operations could become far more {{4}} in the coming decades. Many public health experts therefore describe the situation as one of the greatest challenges of this century.",
+     "blanks": [
+      {
+       "options": [
+        "trade",
+        "shelter",
+        "threat",
+        "exercise"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "shrink",
+        "spread",
+        "borrow",
+        "settle"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "barely",
+        "rarely",
+        "widely",
+        "genuinely"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "brief",
+        "slow",
+        "thin",
+        "hollow"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "sympathetic",
+        "spacious",
+        "punctual",
+        "dangerous"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": "m1-rwfib-03",
+     "taskType": "reading_writing_fib",
+     "text": "The modern bicycle is the result of more than a century of gradual {{0}}. Early versions, built in the early nineteenth century, had no pedals, and riders pushed themselves along with their feet. These machines were heavy, made of wood, and suited only to smooth roads, so they never became popular outside the largest towns. Later designs added pedals to the front wheel, which made the machines faster but also extremely {{1}} to ride. The introduction of the chain-driven rear wheel in the 1880s finally made cycling safe and {{2}} to ordinary people. The invention gave women in particular a new sense of independence, as it allowed them to travel without relying on a horse or a male {{3}}. Today, cycling is promoted by many governments as a healthy and low-cost alternative to the car, and many cities have built protected lanes to encourage more people to ride.",
+     "blanks": [
+      {
+       "options": [
+        "destruction",
+        "hesitation",
+        "development",
+        "permission"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "dangerous",
+        "tender",
+        "absent",
+        "sufficient"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "adjacent",
+        "accessible",
+        "accurate",
+        "abundant"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "comparison",
+        "committee",
+        "competitor",
+        "companion"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": "m1-rwfib-04",
+     "taskType": "reading_writing_fib",
+     "text": "Learning a second language in adulthood is often described as an impossible task, but research suggests the picture is more {{0}}. Adults may never sound exactly like native speakers, yet they usually learn grammar rules faster than children because they can {{1}} on existing knowledge. The most important factor is not age but regular exposure. Listening to podcasts, reading short articles and speaking with friends all count as useful practice. Students who practise a little every day make far more progress than those who study intensively once a week. Motivation also plays a major {{2}}, since people who need the language for work or family tend to {{3}} with it for longer. Teachers therefore recommend setting small, realistic goals and celebrating each {{4}} along the way. A learner who feels successful is far more likely to keep going, even when the grammar becomes difficult.",
+     "blanks": [
+      {
+       "options": [
+        "tidy",
+        "distant",
+        "complex",
+        "hostile"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "fall",
+        "draw",
+        "stand",
+        "carry"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "rule",
+        "route",
+        "rank",
+        "role"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "persuade",
+        "pretend",
+        "persevere",
+        "prevent"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "misunderstanding",
+        "milestone",
+        "mixture",
+        "monument"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": "m1-rwfib-05",
+     "taskType": "reading_writing_fib",
+     "text": "Spending time outdoors has been shown to improve the wellbeing of older adults, particularly those living in residential care. Several care homes have therefore created small gardens where residents can grow vegetables and flowers. Staff report that the activity encourages gentle exercise, reduces feelings of {{0}}, and gives people a sense of purpose. Relatives are often invited to join the weekly sessions, and many say that the visits have become more relaxed and enjoyable. Residents with memory problems often {{1}} well to the smells and textures of plants, which can trigger happy memories from earlier life. The gardens are carefully designed with raised beds and wide paths, so that wheelchair users can {{2}} every area safely. Although funding is limited, volunteers from local schools have {{3}} to help with planting, and the project has become a popular meeting place for families.",
+     "blanks": [
+      {
+       "options": [
+        "lateness",
+        "laziness",
+        "loudness",
+        "loneliness"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "refer",
+        "reply",
+        "respond",
+        "relate"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "raise",
+        "reach",
+        "reign",
+        "rely"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "persuaded",
+        "demanded",
+        "volunteered",
+        "recommended"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": "m1-rmcm-01",
+     "taskType": "reading_mcq_multiple",
+     "passage": "Public libraries are often taken for granted today, but their development was far from inevitable. In eighteenth-century Europe, most books were expensive and owned only by wealthy families, universities or religious institutions. Ordinary people who wished to read had to pay subscription fees to private circulating libraries, which mainly offered popular novels. The idea that every citizen had a right to free access to knowledge gained support during the nineteenth century, when rapid industrial growth created a large population of workers who could read but could not afford books. Reformers argued that libraries would keep people away from taverns and improve their moral character, while factory owners hoped that educated workers would be more productive.\n\nFunding was the main obstacle. In Britain, an act of parliament in 1850 allowed town councils to raise a small local tax to open libraries, although many councils refused because they considered the cost too high. In the United States, wealthy industrialists donated money for buildings, but local communities had to supply the books and the staff. Over time, libraries expanded their role beyond lending. They opened children's sections, evening classes and reading rooms for newspapers, and during the twentieth century they added music, films and public computers.\n\nToday, many libraries are reinventing themselves again. Some offer quiet workspaces for freelancers, tool-lending schemes and advice for people searching for jobs. Supporters argue that this flexibility is the reason libraries remain valuable, even though most books can now be downloaded in seconds, and they predict that libraries will continue to change in the future.",
+     "question": "Which TWO factors helped to create public libraries in the nineteenth century?",
+     "options": [
+      "A growing group of workers who could read but could not afford to buy books",
+      "Government orders that forced every town to build a library",
+      "A belief among reformers that libraries would improve people's behaviour",
+      "The invention of cheap paperback novels",
+      "Donations of books from universities and religious institutions"
+     ],
+     "answer": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "m1-rmcm-02",
+     "taskType": "reading_mcq_multiple",
+     "passage": "For most of human history, the night sky was a familiar sight. Today, more than eighty per cent of the world's population lives under skies polluted by artificial light, and in many large cities the Milky Way can no longer be seen at all. Light pollution is caused mainly by poorly designed street lamps, illuminated advertisements and floodlights that shine upwards or sideways instead of onto the ground where light is needed.\n\nThe consequences extend far beyond astronomy. Many animals rely on natural darkness to guide their behaviour. Young sea turtles, for example, crawl towards the brightest horizon to reach the ocean, and bright coastal hotels can lead them inland, where they die. Migrating birds are confused by lit skyscrapers and often collide with the glass. Insects gather around lamps until they are exhausted, which reduces the food available for bats and other predators. There is also growing evidence that human health suffers: exposure to bright light at night disrupts the body clock and has been linked to poor sleep and fatigue.\n\nFortunately, the problem is easier to solve than many forms of pollution. Shielding lamps so that they point downwards, using warmer colours and fitting timers or motion sensors can dramatically reduce wasted light. Several towns have been awarded dark-sky status after changing their lighting, and some report that the changes have also reduced electricity bills. Astronomers hope that other communities will follow, but they note that progress depends on public awareness rather than new technology, and they encourage residents to ask their councils about local lighting plans.",
+     "question": "Which TWO statements about reducing light pollution are supported by the passage?",
+     "options": [
+      "New technology is the most important requirement",
+      "Pointing lamps downwards can greatly reduce wasted light",
+      "Brighter coastal hotels would help young sea turtles",
+      "Changing street lighting can also lower electricity costs",
+      "Only astronomers are affected by the problem"
+     ],
+     "answer": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "m1-rp-01",
+     "taskType": "reorder_paragraphs",
+     "paragraphs": [
+      "Weather forecasting as we know it began in the middle of the nineteenth century.",
+      "At that time, telegraph lines made it possible for observers in different towns to report conditions within minutes.",
+      "These reports were collected in one office and plotted on a map, which revealed how storms moved across the country.",
+      "Once such patterns became visible, officials could warn ports before dangerous weather arrived.",
+      "As a result, the number of ships lost at sea fell noticeably in the following decades."
+     ]
+    },
+    {
+     "id": "m1-rp-02",
+     "taskType": "reorder_paragraphs",
+     "paragraphs": [
+      "Nurses hand over their patients at every change of shift, and the quality of that conversation matters greatly.",
+      "In the past, the outgoing nurse often gave a quick verbal summary from memory.",
+      "Important details, such as a change in medication, were sometimes forgotten or misunderstood.",
+      "To prevent this, many hospitals now use a standard checklist that both nurses complete together at the bedside.",
+      "This structured approach has reduced errors and also allows patients to ask questions."
+     ]
+    },
+    {
+     "id": "m1-rfib-01",
+     "taskType": "reading_fib",
+     "text": "Honey has been used as a natural {{0}} for thousands of years. Its thick texture keeps wounds moist, while its sugar content draws water away from bacteria, which then cannot {{1}}. Modern hospitals sometimes apply medical-grade honey to burns and ulcers that are slow to {{2}}. However, ordinary kitchen honey is not suitable, because it may contain impurities that could cause {{3}}.",
+     "bank": [
+      "remedy",
+      "multiply",
+      "heal",
+      "infection",
+      "melt",
+      "fashion"
+     ],
+     "answers": [
+      "remedy",
+      "multiply",
+      "heal",
+      "infection"
+     ]
+    },
+    {
+     "id": "m1-rfib-02",
+     "taskType": "reading_fib",
+     "text": "Volcanic eruptions can affect the climate across the entire planet. When a large volcano erupts, it throws ash and gases high into the atmosphere, where they form a thin veil that {{0}} some of the sunlight. As a result, global temperatures may {{1}} slightly for a year or two. Farmers in distant countries sometimes experience poor harvests, even though the volcano was thousands of kilometres {{2}}.",
+     "bank": [
+      "reflects",
+      "drop",
+      "away",
+      "rise",
+      "nearby"
+     ],
+     "answers": [
+      "reflects",
+      "drop",
+      "away"
+     ]
+    },
+    {
+     "id": "m1-rfib-03",
+     "taskType": "reading_fib",
+     "text": "Effective teamwork depends on clear communication. When members of a project group {{0}} their ideas openly, misunderstandings are less likely to occur. Leaders can encourage this by listening carefully and by {{1}} feedback in a respectful tone. It is equally important to agree on responsibilities at the start, so that nobody is unsure about which {{2}} they are expected to complete before the deadline.",
+     "bank": [
+      "share",
+      "giving",
+      "task",
+      "conceal",
+      "ignoring"
+     ],
+     "answers": [
+      "share",
+      "giving",
+      "task"
+     ]
+    },
+    {
+     "id": "m1-rfib-04",
+     "taskType": "reading_fib",
+     "text": "Rice is the main food for more than half of the world's population. It grows best in warm, wet regions, and traditional farmers often {{0}} their fields with water for most of the growing season. This method controls weeds, but it also uses a great deal of water and produces methane, a gas that {{1}} to climate change. New techniques allow farmers to dry the fields briefly, which {{2}} water by up to a third without reducing the {{3}}.",
+     "bank": [
+      "flood",
+      "contributes",
+      "saves",
+      "harvest",
+      "borrow",
+      "delay"
+     ],
+     "answers": [
+      "flood",
+      "contributes",
+      "saves",
+      "harvest"
+     ]
+    },
+    {
+     "id": "m1-rmcs-01",
+     "taskType": "reading_mcq_single",
+     "passage": "In recent years, several hospitals have introduced therapy dogs into their wards. These animals are not guide dogs or pets; they are carefully trained to remain calm around medical equipment and unfamiliar people. Volunteers bring them to visit patients, especially children and older adults who are far from home. Early studies suggest that short visits can lower blood pressure and reduce anxiety before procedures. Some patients also become more willing to walk down the corridor when a dog is beside them. However, hospitals must follow strict hygiene rules, and visits are not allowed in areas where patients have very weak immune systems or serious allergies.",
+     "question": "Why are visits by therapy dogs restricted in some parts of a hospital?",
+     "options": [
+      "The dogs become too excited near medical equipment",
+      "Some patients could be harmed by contact with animals",
+      "Volunteers do not have enough training",
+      "The corridors are too narrow for the dogs"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "m1-rmcs-02",
+     "taskType": "reading_mcq_single",
+     "passage": "Glass can be recycled endlessly without losing quality, yet in many countries a large share of bottles still ends up in landfill. One reason is colour. Clear, green and brown glass must be sorted separately, because mixed colours produce a cloudy product that manufacturers cannot sell easily. Collection schemes that place a separate container for each colour near homes achieve much better results than a single mixed bin. Another problem is contamination, since ceramic cups and window glass melt at different temperatures and can ruin an entire batch. Public information campaigns have therefore focused on telling households exactly which items are accepted.",
+     "question": "According to the passage, why is mixed-colour glass a problem for recyclers?",
+     "options": [
+      "It cannot be collected from homes",
+      "It melts at a lower temperature than clear glass",
+      "It is much heavier to transport",
+      "It produces a cloudy material that is hard to sell"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "clockSec": 1560,
+   "items": [
+    {
+     "id": "m1-sst-01",
+     "taskType": "summarize_spoken_text",
+     "audioText": "Good morning. Today I would like to look at how nineteenth-century cities learned to deal with their waste. As populations grew rapidly, many cities relied on cesspits and open drains, and waste often seeped into the same rivers that supplied drinking water. Epidemics of cholera and typhoid were common, yet for years doctors blamed bad smells in the air rather than contaminated water. The turning point came when a physician mapped the homes of cholera victims in one district and showed that most had used the same public pump. Although the authorities were slow to accept his findings, the pump handle was eventually removed, and new cases declined. This encouraged engineers to design large sewer networks that carried waste far from the city and treated it before release. The construction was enormously expensive and disruptive, but life expectancy rose significantly within a generation. The lesson for modern planners is that public health depends as much on infrastructure as on medicine. Today, many fast-growing cities in developing regions face the same choices, and they can learn a great deal from this earlier experience.",
+     "answer": "The lecture explains how nineteenth-century cities struggled with waste that contaminated drinking water and caused cholera and typhoid. A physician mapped victims' homes and linked the disease to one pump, which led to its closure and the building of sewer networks. Although costly, these systems raised life expectancy, showing that infrastructure is as important as medicine and offering lessons for modern fast-growing cities."
+    },
+    {
+     "id": "m1-lmcm-01",
+     "taskType": "listening_mcq_multiple",
+     "audioText": "Many people believe that physical decline is an unavoidable part of getting older. In fact, much of the weakness we associate with old age comes from inactivity rather than from age itself. Muscle mass naturally decreases after the age of forty, but studies show that strength training can slow this loss considerably, even for people who begin in their seventies. Balance exercises are equally valuable, because falls are one of the most common causes of serious injury among older adults. Importantly, the benefits are not only physical. Regular activity improves mood, sharpens memory and helps people sleep more deeply. Doctors usually recommend about two and a half hours of moderate exercise a week, such as brisk walking or swimming, together with two sessions of muscle-strengthening activity. Some older adults worry that exercise is dangerous, but for most people the greater risk lies in staying still. It is sensible to start slowly, to choose activities that feel enjoyable, and to speak to a health professional first if there are existing medical conditions. Community groups that exercise together also reduce loneliness, which is another important factor in healthy ageing.",
+     "question": "Which TWO benefits of regular exercise for older adults does the speaker mention?",
+     "options": [
+      "It cures most existing diseases",
+      "It slows the loss of muscle",
+      "It removes the need for medical advice",
+      "It helps people sleep more deeply",
+      "It increases height"
+     ],
+     "answer": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "m1-lmcm-02",
+     "taskType": "listening_mcq_multiple",
+     "audioText": "Online shopping has transformed the way people buy goods, but its environmental impact is more complicated than it appears. At first glance, delivery vans seem greener than hundreds of customers driving separately to a shopping centre. A single van can serve a whole street, and some studies show lower emissions per item as a result. However, the picture changes when we consider returns. Customers often order several sizes of the same garment and send most of them back, which doubles the transport needed. Fast delivery promises create another problem, because vans leave warehouses half empty in order to arrive on time. Packaging also adds to the burden, as small items are often shipped in oversized boxes filled with plastic. Retailers are beginning to respond. Some now offer a discount for slower delivery, others use collection points where many parcels are dropped at one location, and several have redesigned their boxes to reduce waste. The most effective change, though, may lie with consumers themselves. Choosing a single delivery day each week and ordering only what they intend to keep would reduce emissions noticeably without any new technology.",
+     "question": "According to the speaker, which TWO factors make online shopping less environmentally friendly?",
+     "options": [
+      "One van serving an entire street",
+      "Customers sending back many of the items they order",
+      "Discounts for slower delivery",
+      "The use of collection points",
+      "Vans leaving warehouses only half full"
+     ],
+     "answer": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "m1-lfib-01",
+     "taskType": "listening_fib",
+     "audioText": "Good afternoon everyone. This week we will examine how coral reefs respond to rising sea temperatures. Reefs cover less than one per cent of the ocean floor, yet they support about a quarter of all marine species. When the water becomes too warm, corals expel the tiny algae that live inside them, and this causes the coral to turn white. If the heat continues for several weeks, the coral may starve and die. Scientists are now growing heat-resistant varieties in laboratories and transplanting them onto damaged reefs. Although the results are encouraging, researchers warn that these projects can only buy time unless global emissions fall rapidly.",
+     "transcript": "Good afternoon everyone. This week we will examine how coral reefs respond to rising sea {{0}}. Reefs cover less than one per cent of the ocean floor, yet they support about a quarter of all marine {{1}}. When the water becomes too warm, corals expel the tiny algae that live inside them, and this causes the coral to turn white. If the heat continues for several weeks, the coral may {{2}} and die. Scientists are now growing heat-resistant varieties in laboratories and transplanting them onto damaged {{3}}. Although the results are encouraging, researchers warn that these projects can only buy time unless global {{4}} fall rapidly.",
+     "answers": [
+      "temperatures",
+      "species",
+      "starve",
+      "reefs",
+      "emissions"
+     ]
+    },
+    {
+     "id": "m1-lfib-02",
+     "taskType": "listening_fib",
+     "audioText": "Many universities now encourage students to take a short placement in a workplace before they graduate. The experience helps students understand how their theoretical knowledge is applied in practice. Employers also benefit, because they can observe potential employees over several weeks and identify those with strong communication skills. Some placements are unpaid, which raises concerns about fairness, so a number of institutions have started to offer small grants to cover travel and accommodation. Graduates who complete a placement are usually more confident during job interviews and, according to recent surveys, find permanent employment more quickly than their classmates.",
+     "transcript": "Many universities now encourage students to take a short {{0}} in a workplace before they graduate. The experience helps students understand how their {{1}} knowledge is applied in practice. Employers also benefit, because they can observe potential employees over several weeks and identify those with strong {{2}} skills. Some placements are unpaid, which raises concerns about fairness, so a number of institutions have started to offer small grants to cover travel and {{3}}. Graduates who complete a placement are usually more confident during job interviews and, according to recent surveys, find permanent {{4}} more quickly than their classmates.",
+     "answers": [
+      "placement",
+      "theoretical",
+      "communication",
+      "accommodation",
+      "employment"
+     ]
+    },
+    {
+     "id": "m1-hcs-01",
+     "taskType": "highlight_correct_summary",
+     "audioText": "Last year, a small rural district introduced a scheme in which local residents were trained as community health workers. Each worker visits about thirty households a month, measures blood pressure, checks that children have received their vaccinations and gives advice on nutrition. Serious cases are referred to the clinic, which is a two-hour bus ride away. Before the scheme, many families only sought medical help when an illness had become severe. Now, problems are noticed earlier, and the clinic reports fewer emergency admissions. The workers are paid a modest allowance, and many say they are proud to serve their neighbours. Officials are now considering whether the same model could be used in other districts, although they admit that long-term funding is still uncertain.",
+     "options": [
+      "A rural clinic has closed because too many families now treat serious illnesses at home.",
+      "Community health workers have replaced doctors in the district and treat serious cases themselves.",
+      "A rural scheme that uses trained local residents has helped to detect health problems earlier, and officials are considering expanding it.",
+      "A government scheme has failed because workers refused to visit households far from the clinic."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "m1-hcs-02",
+     "taskType": "highlight_correct_summary",
+     "audioText": "A city council recently trialled a quiet hour in its main shopping centre. Every Saturday morning, the lights are dimmed, the music is switched off and announcements are suspended. The idea came from parents of autistic children, who explained that noise and bright lighting can make shopping extremely stressful. Several shops reported that customers stayed longer during these hours and that staff found the atmosphere calmer. Not everyone was pleased, however, as a few retailers complained that the lack of music made their shops feel empty. The council has decided to continue the trial for six more months and will then review customer feedback before deciding whether to make the change permanent.",
+     "options": [
+      "A shopping centre has banned noisy customers after complaints from parents.",
+      "A council's quiet-hour trial for autistic shoppers has been popular, and it will continue while feedback is reviewed.",
+      "Shops have closed on Saturday mornings because retailers disliked the changes.",
+      "A council has permanently turned off music in all shops following a customer survey."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "m1-lmcs-01",
+     "taskType": "listening_mcq_single",
+     "audioText": "Welcome to the campus orientation. Before you begin your course, please collect your student card from the main reception, as you will need it to enter the library and to print documents. The card also gives you discounts at the cafe and on local buses. If you lose it, report the loss immediately to the security office, and a replacement can be issued within two working days for a small fee. Please note that the library closes at eight o'clock on weekdays but remains open until midnight during the examination period. Finally, do not forget to attend the safety briefing on Thursday at ten, which is compulsory for all new students.",
+     "question": "What should a student do if the student card is lost?",
+     "options": [
+      "Collect a new card from the cafe",
+      "Print a temporary card at the library",
+      "Wait until the examination period begins",
+      "Tell the security office and wait for a replacement"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "m1-lmcs-02",
+     "taskType": "listening_mcq_single",
+     "audioText": "Hello, this is a message for anyone planning to use the new recycling scheme at the apartment block. From Monday, every household will receive three coloured bins: blue for paper and card, green for glass and yellow for plastic and metal. Food waste should still go in the brown bin outside the building. Please rinse containers before putting them in, because dirty items can spoil an entire collection. The bins will be emptied every second Tuesday. Residents who need extra bags or a larger bin should contact the building manager by Friday. We hope that everyone will take part, as the scheme will help the building reduce its waste costs.",
+     "question": "What are residents asked to do before putting containers in the bins?",
+     "options": [
+      "Rinse them",
+      "Crush them flat",
+      "Remove all labels",
+      "Sort them by size"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "m1-smw-01",
+     "taskType": "select_missing_word",
+     "audioText": "The traditional method of farming in the region depends on heavy rainfall during the summer months. In recent years, however, the monsoon has become less predictable, and many farmers have lost part of their harvest. Some have started to dig small ponds to store water, while others have switched to crops that need less irrigation. Government advisers say that these local solutions are valuable, but they also insist that long-term success will require better weather forecasting and investment in rural",
+     "options": [
+      "landscapes",
+      "infrastructure",
+      "ceremonies",
+      "fashion"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "m1-hiw-01",
+     "taskType": "highlight_incorrect_words",
+     "audioText": "Hospitals around the world are trying to reduce the amount of waste they produce. Studies show that nearly a third of meals served to patients are thrown away, mainly because patients are too unwell to eat or because portions are too large. To tackle this, hospitals now let patients order food close to the time they are hungry. Early results suggest that this approach saves money and also improves satisfaction among patients, who feel more in control of their care.",
+     "transcript": "Hospitals around the world are trying to reduce the amount of food they produce. Studies show that nearly a third of meals served to patients are thrown away, mainly because visitors are too unwell to eat or because portions are too large. To tackle this, hospitals now let patients order food far to the time they are hungry. Early results suggest that this approach costs money and also improves satisfaction among patients, who feel more in control of their care.",
+     "wrong": [
+      11,
+      30,
+      51,
+      64
+     ]
+    },
+    {
+     "id": "m1-hiw-02",
+     "taskType": "highlight_incorrect_words",
+     "audioText": "Researchers have found that teenagers naturally fall asleep later than younger children or adults, because their body clocks shift during puberty. Schools that start lessons an hour later report that students are more alert, less likely to fall asleep in class and less likely to be absent. Critics argue that later starts disrupt transport timetables and after-school activities, but supporters insist that the benefits for learning outweigh the problems.",
+     "transcript": "Researchers have found that teenagers naturally fall asleep later than younger children or adults, because their body clocks shift during puberty. Schools that finish lessons an hour later report that students are more alert, more likely to fall asleep in class and less likely to be absent. Critics argue that later starts disrupt traffic timetables and after-school activities, but supporters insist that the benefits for teachers outweigh the problems.",
+     "wrong": [
+      23,
+      34,
+      53,
+      65
+     ]
+    },
+    {
+     "id": "m1-wfd-01",
+     "taskType": "write_from_dictation",
+     "audioText": "The committee will announce the final decision about the new research funding tomorrow.",
+     "answer": "The committee will announce the final decision about the new research funding tomorrow."
+    },
+    {
+     "id": "m1-wfd-02",
+     "taskType": "write_from_dictation",
+     "audioText": "Students should reference all sources carefully to avoid accusations of plagiarism.",
+     "answer": "Students should reference all sources carefully to avoid accusations of plagiarism."
+    },
+    {
+     "id": "m1-wfd-03",
+     "taskType": "write_from_dictation",
+     "audioText": "A balanced diet and regular sleep are essential for maintaining good mental health.",
+     "answer": "A balanced diet and regular sleep are essential for maintaining good mental health."
+    }
+   ]
+  }
+ ]
+}

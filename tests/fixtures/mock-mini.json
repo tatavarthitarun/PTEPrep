@@ -1,0 +1,281 @@
+{
+ "id": "mock-mini",
+ "title": {
+  "te": "చిన్న mock",
+  "en": "Mini mock (test fixture)"
+ },
+ "parts": [
+  {
+   "part": 1,
+   "items": [
+    {
+     "id": "m-intro",
+     "taskType": "personal_introduction",
+     "prompt": "Please introduce yourself."
+    },
+    {
+     "id": "m-ra",
+     "taskType": "read_aloud",
+     "prompt": "Libraries lend books to the public so that anyone can read without paying."
+    },
+    {
+     "id": "m-rs",
+     "taskType": "repeat_sentence",
+     "audioText": "The new library opens on Monday morning at nine o'clock",
+     "answer": "The new library opens on Monday morning at nine o'clock"
+    },
+    {
+     "id": "m-di",
+     "taskType": "describe_image",
+     "chart": {
+      "type": "bar",
+      "title": "Cups of tea sold at a cafe",
+      "labels": [
+       "Mon",
+       "Tue",
+       "Wed"
+      ],
+      "values": [
+       30,
+       45,
+       25
+      ],
+      "unit": "cups"
+     },
+     "answer": "The chart shows tea sales over three days."
+    },
+    {
+     "id": "m-rl",
+     "taskType": "retell_lecture",
+     "audioText": "The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened.",
+     "answer": "A model retelling."
+    },
+    {
+     "id": "m-asq",
+     "taskType": "answer_short_question",
+     "audioText": "What do you call a person who writes books?",
+     "answer": "author",
+     "accepted": [
+      "author",
+      "writer"
+     ]
+    },
+    {
+     "id": "m-sgd",
+     "taskType": "summarize_group_discussion",
+     "speakers": [
+      {
+       "name": "A",
+       "voice": "f",
+       "text": "I think we should start early."
+      },
+      {
+       "name": "B",
+       "voice": "m",
+       "text": "Early starts are hard for many people."
+      },
+      {
+       "name": "C",
+       "voice": "f",
+       "text": "Maybe a later start with a shorter day."
+      }
+     ],
+     "answer": "A model summary."
+    },
+    {
+     "id": "m-rts",
+     "taskType": "respond_to_situation",
+     "prompt": "You are late for a meeting. Call your manager.",
+     "audioText": "You are late for a meeting. Call your manager.",
+     "answer": "A model reply."
+    },
+    {
+     "id": "m-swt",
+     "taskType": "summarize_written_text",
+     "prompt": "The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring.",
+     "answer": "One sentence summary."
+    },
+    {
+     "id": "m-we",
+     "taskType": "write_essay",
+     "prompt": "Some people prefer to study alone. Discuss.",
+     "answer": "A model essay."
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "clockSec": 1740,
+   "items": [
+    {
+     "id": "m-rwfib",
+     "taskType": "reading_writing_fib",
+     "text": "The library {{0}} books and {{1}} quiet rooms.",
+     "blanks": [
+      {
+       "options": [
+        "lends",
+        "sleeps",
+        "paints",
+        "drives"
+       ],
+       "answer": 0
+      },
+      {
+       "options": [
+        "offers",
+        "eats",
+        "dances",
+        "melts"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "m-rmm",
+     "taskType": "reading_mcq_multiple",
+     "passage": "Tea is grown in hills. It needs rain and shade.",
+     "question": "What does tea need?",
+     "options": [
+      "Rain",
+      "Snow",
+      "Shade",
+      "Sand"
+     ],
+     "answer": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "m-rop",
+     "taskType": "reorder_paragraphs",
+     "paragraphs": [
+      "First para.",
+      "Second para.",
+      "Third para.",
+      "Fourth para."
+     ]
+    },
+    {
+     "id": "m-rfib",
+     "taskType": "reading_fib",
+     "text": "Birds {{0}} in the {{1}} sky.",
+     "bank": [
+      "fly",
+      "high",
+      "swim",
+      "green",
+      "cold"
+     ],
+     "answers": [
+      "fly",
+      "high"
+     ]
+    },
+    {
+     "id": "m-rms",
+     "taskType": "reading_mcq_single",
+     "passage": "The sun rises in the east.",
+     "question": "Where does the sun rise?",
+     "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "clockSec": 1560,
+   "items": [
+    {
+     "id": "m-sst",
+     "taskType": "summarize_spoken_text",
+     "audioText": "The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to borrow books and join story hours The town library opened a new reading room for children last spring and many families visit it every weekend to.",
+     "answer": "A model summary."
+    },
+    {
+     "id": "m-lmm",
+     "taskType": "listening_mcq_multiple",
+     "audioText": "Apples and pears grow in cool places.",
+     "question": "What grows in cool places?",
+     "options": [
+      "Apples",
+      "Mangoes",
+      "Pears",
+      "Bananas"
+     ],
+     "answer": [
+      0,
+      2
+     ]
+    },
+    {
+     "id": "m-lfib",
+     "taskType": "listening_fib",
+     "audioText": "The train leaves at noon today.",
+     "transcript": "The train {{0}} at {{1}} today.",
+     "answers": [
+      "leaves",
+      "noon"
+     ]
+    },
+    {
+     "id": "m-hcs",
+     "taskType": "highlight_correct_summary",
+     "audioText": "A talk about saving water at home.",
+     "options": [
+      "Saving water at home",
+      "Cooking pasta",
+      "Buying shoes"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "m-lms",
+     "taskType": "listening_mcq_single",
+     "audioText": "The shop closes at six.",
+     "question": "When does the shop close?",
+     "options": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "m-smw",
+     "taskType": "select_missing_word",
+     "audioText": "After dinner we went for a long",
+     "options": [
+      "walk",
+      "table",
+      "blue"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "m-hiw",
+     "taskType": "highlight_incorrect_words",
+     "audioText": "The cat sat on the mat",
+     "transcript": "The cat sat on the rug",
+     "wrong": [
+      5
+     ]
+    },
+    {
+     "id": "m-wfd",
+     "taskType": "write_from_dictation",
+     "audioText": "The weather is very nice today",
+     "answer": "The weather is very nice today"
+    }
+   ]
+  }
+ ]
+}

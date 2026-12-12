@@ -1,12 +1,17 @@
 // Loads lesson content bundled at build time. Falls back to the test fixture in dev when no week files exist yet.
 const weekFiles = import.meta.glob('/content/weeks/week-*.json', { eager: true, import: 'default' });
 const fixtureFiles = import.meta.glob('/tests/fixtures/week-00-fixture.json', { eager: true, import: 'default' });
+const mockFiles = import.meta.glob('/content/mocks/mock-*.json', { eager: true, import: 'default' });
 const diagFiles = import.meta.glob('/content/diagnostic.json', { eager: true, import: 'default' });
 
 let weeks = Object.entries(weekFiles).sort(([a], [b]) => a.localeCompare(b)).map(([, v]) => v).sort((a, b) => a.week - b.week);
 if (!weeks.length && import.meta.env.DEV) weeks = Object.values(fixtureFiles);
 
 export const getWeeks = () => weeks;
+const mocks = Object.entries(mockFiles).sort(([a], [b]) => a.localeCompare(b)).map(([, v]) => v);
+/** Full mock tests (content/mocks/mock-NN.json), sorted by file name. [] until the first file exists. */
+export const getMocks = () => mocks;
+export const findMock = (id) => mocks.find((m) => m.id === id) ?? null;
 export const findLesson = (id) => {
   for (const w of weeks) { const lesson = w.lessons.find((l) => l.id === id); if (lesson) return { lesson, week: w }; }
   return null;

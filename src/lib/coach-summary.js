@@ -12,7 +12,7 @@ export function coachSummary({ profile = {}, attempts = [], derived, usage = {},
   const aiUsage = { marks: 0, chats: 0 };
   for (let i = 0; i < 7; i++) {
     const u = usage[addDays(today, -i)];
-    if (u) { aiUsage.marks += Number(u.marks) || 0; aiUsage.chats += Number(u.chats) || 0; }
+    if (u) { aiUsage.marks += (Number(u.marks) || 0) + (Number(u.mockMarks) || 0); aiUsage.chats += Number(u.chats) || 0; }
   }
   return {
     name: profile?.name || '',
@@ -32,5 +32,7 @@ export function coachSummary({ profile = {}, attempts = [], derived, usage = {},
       exam: !!a.examMode, micClosed: a.micClosed ?? null,
     })),
     aiUsage,
+    // full mock tests (ESTIMATES), newest first
+    mocks: sorted.filter((a) => a.kind === 'mock').slice(-5).reverse().map((a) => ({ date: localDate(a.ts, tz), mockId: a.mockId ?? '', scores: Object.fromEntries(SKILLS4.map((k) => [k, a.scores?.[k] ?? null])) })),
   };
 }

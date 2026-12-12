@@ -76,4 +76,14 @@ describe('coach.js privacy', () => {
     const src = readFileSync(new URL('../src/lib/coach.js', import.meta.url), 'utf8');
     expect(src).not.toMatch(/['"`]chat['"`]/);
   });
+
+  it('lists mock test estimates, newest first', () => {
+    const attempts = [
+      { id: 'a', kind: 'mock', mockId: 'mock-01', ts: Date.UTC(2026, 11, 1, 10), scores: { speaking: 60, writing: 55, reading: 62, listening: 58 } },
+      { id: 'b', kind: 'mock', mockId: 'mock-02', ts: Date.UTC(2026, 11, 8, 10), scores: { speaking: 66, writing: 64, reading: 70, listening: null } },
+    ];
+    const s = coachSummary({ profile: {}, attempts, weeks: [], nowMs: Date.UTC(2026, 11, 9) });
+    expect(s.mocks.map((m) => m.mockId)).toEqual(['mock-02', 'mock-01']);
+    expect(s.mocks[0].scores).toEqual({ speaking: 66, writing: 64, reading: 70, listening: null });
+  });
 });

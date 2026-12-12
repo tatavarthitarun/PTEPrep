@@ -57,9 +57,9 @@ const refusal = (taskType) => {
 };
 const capped = (taskType) => ({ ...parseMarking('', taskType), capped: true, fixTe: CAP_LINE.te, fixEn: CAP_LINE.en, line: CAP_LINE.en });
 
-async function mark(taskType, parts) {
+async function mark(taskType, parts, quota = 'marks') {
   if (!aiAllowed) return refusal(taskType);
-  if (!(await useQuota('marks'))) return capped(taskType);
+  if (!(await useQuota(quota))) return capped(taskType);
   const model = getGenerativeModel(ai, {
     model: MARK_MODEL,
     systemInstruction: markingPrompt(taskType),
@@ -77,19 +77,20 @@ async function mark(taskType, parts) {
   }
 }
 
-/** -> {score, sub:{per-task keys}, fixTe, fixEn, line} (failed:true on error, capped:true at the daily cap) */
-export async function markSpeaking({ taskType, item, audioBlob }) {
+/** quota: 'marks' (practice, default) or 'mockMarks' (full mock runner only).
+ * -> {score, sub:{per-task keys}, fixTe, fixEn, line} (failed:true on error, capped:true at the daily cap) */
+export async function markSpeaking({ taskType, item, audioBlob, quota = 'marks' }) {
   if (!aiAllowed) return refusal(taskType);
   const data = await blobToBase64(audioBlob);
-  return mark(taskType, [markingInput({ taskType, item }), { inlineData: { data, mimeType: bareMime(audioBlob.type) } }]);
+  return mark(taskType, [markingInput({ taskType, item }), { inlineData: { data, mimeType: bareMime(audioBlob.type) } }], quota);
 }
 
 /** Writing tasks. Write from Dictation and text Answer Short Question are scored in code (no AI call, no quota). */
-export async function markWriting({ taskType, item, text }) {
+export async function markWriting({ taskType, item, text, quota = 'marks' }) {
   if (isDeterministicTask(taskType, { hasText: true })) {
     return taskType === 'write_from_dictation' ? scoreDictation(item?.answer ?? item?.audioText ?? '', text) : scoreShortAnswer(item?.answer, text);
   }
-  return mark(taskType, [markingInput({ taskType, item, text })]);
+  return mark(taskType, [markingInput({ taskType, item, text })], quota);
 }
 
 /**

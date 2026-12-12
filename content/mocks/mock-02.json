@@ -1,0 +1,957 @@
+{
+ "id": "mock-02",
+ "title": {
+  "te": "పూర్తి మాక్ టెస్ట్ 2",
+  "en": "Full mock test 2"
+ },
+ "parts": [
+  {
+   "part": 1,
+   "items": [
+    {
+     "id": "m2-pi-01",
+     "taskType": "personal_introduction",
+     "prompt": "Please introduce yourself to the listener. Talk about where you come from, what you have studied or worked on, what you enjoy doing in your free time, and your plans for the future. You have thirty seconds to speak."
+    },
+    {
+     "id": "m2-ra-01",
+     "taskType": "read_aloud",
+     "prompt": "Offshore wind farms are becoming one of the fastest growing sources of renewable electricity. Winds at sea are stronger and steadier than those on land, which allows turbines to produce more power. However, building and maintaining them in deep water is expensive, and engineers must design structures that can survive violent storms for more than twenty years."
+    },
+    {
+     "id": "m2-ra-02",
+     "taskType": "read_aloud",
+     "prompt": "Caring for a person with dementia requires patience and imagination. Instead of correcting mistakes, skilled carers learn to respond to the emotion behind the words. They use familiar objects, music and photographs to calm anxious residents, and they keep daily routines as consistent as possible so that the environment feels safe and predictable."
+    },
+    {
+     "id": "m2-ra-03",
+     "taskType": "read_aloud",
+     "prompt": "Tea was first enjoyed in China as a medicinal drink, and it later spread along trade routes to Japan, India and Europe. By the eighteenth century, it had become so popular in Britain that merchants competed to bring the freshest leaves home. Today, it is the most widely consumed beverage in the world after water."
+    },
+    {
+     "id": "m2-ra-04",
+     "taskType": "read_aloud",
+     "prompt": "Microplastics are tiny fragments, often smaller than a grain of rice, that come from broken packaging, synthetic clothing and car tyres. They have been found in rivers, in deep oceans and even in drinking water. Scientists are still investigating the effects on human health, but many recommend reducing single-use plastic as a sensible precaution."
+    },
+    {
+     "id": "m2-ra-05",
+     "taskType": "read_aloud",
+     "prompt": "Vertical farms grow vegetables in stacked layers inside warehouses, using artificial light and nutrient-rich water instead of soil. Because the conditions are carefully controlled, crops grow quickly and need far less water than outdoor fields. The main challenge is the high electricity bill, which makes many of these farms difficult to run at a profit."
+    },
+    {
+     "id": "m2-ra-06",
+     "taskType": "read_aloud",
+     "prompt": "Engineers have developed several clever ways to protect buildings from earthquakes. Some structures stand on flexible rubber bearings that absorb the movement of the ground, while others contain heavy weights that swing in the opposite direction to the shaking. These techniques cannot prevent earthquakes, but they dramatically reduce the damage and save lives."
+    },
+    {
+     "id": "m2-rs-01",
+     "taskType": "repeat_sentence",
+     "audioText": "The pharmacy will remain open until nine o'clock every evening this week.",
+     "answer": "The pharmacy will remain open until nine o'clock every evening this week."
+    },
+    {
+     "id": "m2-rs-02",
+     "taskType": "repeat_sentence",
+     "audioText": "All applicants must provide two written references from their previous employers.",
+     "answer": "All applicants must provide two written references from their previous employers."
+    },
+    {
+     "id": "m2-rs-03",
+     "taskType": "repeat_sentence",
+     "audioText": "Researchers discovered that the ancient manuscript had been copied several times.",
+     "answer": "Researchers discovered that the ancient manuscript had been copied several times."
+    },
+    {
+     "id": "m2-rs-04",
+     "taskType": "repeat_sentence",
+     "audioText": "The lecture on climate policy will begin promptly at half past two.",
+     "answer": "The lecture on climate policy will begin promptly at half past two."
+    },
+    {
+     "id": "m2-rs-05",
+     "taskType": "repeat_sentence",
+     "audioText": "Patients are advised to drink plenty of water after the procedure.",
+     "answer": "Patients are advised to drink plenty of water after the procedure."
+    },
+    {
+     "id": "m2-rs-06",
+     "taskType": "repeat_sentence",
+     "audioText": "A new bridge across the river should reduce traffic in the city centre.",
+     "answer": "A new bridge across the river should reduce traffic in the city centre."
+    },
+    {
+     "id": "m2-rs-07",
+     "taskType": "repeat_sentence",
+     "audioText": "Our group presentation will focus on the economic effects of tourism.",
+     "answer": "Our group presentation will focus on the economic effects of tourism."
+    },
+    {
+     "id": "m2-rs-08",
+     "taskType": "repeat_sentence",
+     "audioText": "Several students asked whether the deadline for the assignment could be extended.",
+     "answer": "Several students asked whether the deadline for the assignment could be extended."
+    },
+    {
+     "id": "m2-rs-09",
+     "taskType": "repeat_sentence",
+     "audioText": "The hospital has introduced a new system for booking appointments online.",
+     "answer": "The hospital has introduced a new system for booking appointments online."
+    },
+    {
+     "id": "m2-rs-10",
+     "taskType": "repeat_sentence",
+     "audioText": "Unfortunately, the guest speaker cannot attend because her flight was cancelled this morning.",
+     "answer": "Unfortunately, the guest speaker cannot attend because her flight was cancelled this morning."
+    },
+    {
+     "id": "m2-di-01",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "pie",
+      "title": "Sources of electricity in a small country",
+      "labels": [
+       "Wind",
+       "Gas",
+       "Solar",
+       "Hydro",
+       "Other"
+      ],
+      "values": [
+       35,
+       25,
+       20,
+       15,
+       5
+      ],
+      "unit": "%"
+     },
+     "answer": "The pie chart shows where a small country gets its electricity. Wind is the largest source at 35 per cent, followed by gas at 25 per cent and solar at 20 per cent. Hydropower supplies 15 per cent, and other sources provide only 5 per cent. Overall, the renewable sources of wind, solar and hydro together produce 70 per cent of the electricity, so the country depends mainly on clean energy."
+    },
+    {
+     "id": "m2-di-02",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "bar",
+      "title": "Hours volunteered per month by age group",
+      "labels": [
+       "16-24",
+       "25-44",
+       "45-64",
+       "65+"
+      ],
+      "values": [
+       6,
+       4,
+       8,
+       11
+      ],
+      "unit": "hours"
+     },
+     "answer": "The bar chart compares the number of hours people volunteer each month in four age groups. The oldest group, aged 65 and over, volunteers the most, at 11 hours, while people aged 25 to 44 volunteer the least, at only 4 hours. Those aged 45 to 64 give 8 hours, and young people aged 16 to 24 give 6. Overall, volunteering is highest among older people and lowest among busy working-age adults."
+    },
+    {
+     "id": "m2-di-03",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "line",
+      "title": "Visitors to a science museum",
+      "labels": [
+       "Jan",
+       "Mar",
+       "May",
+       "Jul",
+       "Sep",
+       "Nov"
+      ],
+      "values": [
+       12,
+       18,
+       25,
+       40,
+       22,
+       14
+      ],
+      "unit": "thousand"
+     },
+     "answer": "The line chart shows how many thousand people visited a science museum in six months of the year. Numbers start at 12 thousand in January and rise steadily to a peak of 40 thousand in July, probably because of the school holidays. After July, visitor numbers fall sharply to 22 thousand in September and 14 thousand in November. Overall, the museum is busiest in summer and quietest in winter."
+    },
+    {
+     "id": "m2-di-04",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "table",
+      "title": "Patients seen each day at four clinics",
+      "labels": [
+       "Clinic A",
+       "Clinic B",
+       "Clinic C",
+       "Clinic D"
+      ],
+      "values": [
+       48,
+       62,
+       35,
+       55
+      ],
+      "unit": "patients"
+     },
+     "answer": "The table shows the number of patients seen each day at four clinics. Clinic B is the busiest, with 62 patients, followed by Clinic D with 55 and Clinic A with 48. Clinic C sees the fewest, at only 35 patients. Altogether the four clinics see 200 patients a day, and Clinic B alone treats almost a third of them, which suggests that it may need extra staff."
+    },
+    {
+     "id": "m2-di-05",
+     "taskType": "describe_image",
+     "prompt": "Describe this image.",
+     "chart": {
+      "type": "process",
+      "title": "How paper is recycled",
+      "steps": [
+       "Collect used paper",
+       "Mix with water",
+       "Remove ink and glue",
+       "Press and dry",
+       "Roll into new sheets"
+      ]
+     },
+     "answer": "The diagram shows how used paper is recycled in five stages. First, the paper is collected and mixed with water to make a soft pulp. Next, the ink and glue are removed so that the fibres become clean. The pulp is then pressed and dried to form thin layers, and finally the paper is rolled into new sheets that can be used again. Overall, the process turns waste into a useful product."
+    },
+    {
+     "id": "m2-rl-01",
+     "taskType": "retell_lecture",
+     "audioText": "Scientists studying climate history have discovered a remarkable archive hidden in the ice of Antarctica. Each year, snow falls on the continent and is buried by later snowfall, gradually turning into layers of ice. As the snow compresses, it traps tiny bubbles of air from the atmosphere of that time. Researchers drill long cylinders of ice, called ice cores, and analyse the gases inside. By measuring the amount of carbon dioxide in each layer, they can reconstruct the temperature of the planet for hundreds of thousands of years. The deepest cores reveal a regular pattern of cold ice ages followed by warmer periods. They also show that today's carbon dioxide levels are higher than at any time in the record. The work is difficult, because teams must live in extreme cold and keep the samples frozen during transport. Nevertheless, the cores remain one of the most reliable sources of evidence for how the climate has changed in the past.",
+     "answer": "The lecture described how ice cores from Antarctica record past climate. Falling snow turns into ice and traps bubbles of ancient air, and scientists measure the carbon dioxide in each layer to work out temperatures over hundreds of thousands of years. The cores show repeating ice ages and today's unusually high carbon dioxide, and although the work is difficult, they are very reliable evidence."
+    },
+    {
+     "id": "m2-rl-02",
+     "taskType": "retell_lecture",
+     "audioText": "When telephones first appeared in homes and offices, there was no way to connect two callers directly. Instead, every line ran to a central exchange, where a trained operator sat in front of a large switchboard. When a customer lifted the receiver, a small light signalled the operator, who asked which person the caller wished to reach and connected the two lines with a cable. Operators were usually young women, chosen for their clear voices and polite manner, and they were expected to work quickly under pressure. In small towns, they often knew the residents personally and could pass on news or call for help in emergencies. As the number of telephones increased, however, manual connection became too slow. Engineers invented automatic exchanges that used electrical switches controlled by the numbers a caller dialled. By the middle of the twentieth century, most operators had been replaced, although some stayed on to help with long-distance calls.",
+     "answer": "The lecture explained how early telephone calls were connected by operators at a switchboard. Operators answered the signal, asked who the caller wanted and linked the lines with cables, and in small towns they also helped in emergencies. When the number of telephones grew, manual connection became too slow, so automatic exchanges replaced most operators by the middle of the twentieth century."
+    },
+    {
+     "id": "m2-asq-01",
+     "taskType": "answer_short_question",
+     "audioText": "What do we call a scientist who studies rocks and the structure of the Earth?",
+     "answer": "geologist",
+     "accepted": [
+      "a geologist",
+      "the geologist"
+     ]
+    },
+    {
+     "id": "m2-asq-02",
+     "taskType": "answer_short_question",
+     "audioText": "Which planet is closest to the sun?",
+     "answer": "Mercury",
+     "accepted": [
+      "mercury",
+      "the planet mercury"
+     ]
+    },
+    {
+     "id": "m2-asq-03",
+     "taskType": "answer_short_question",
+     "audioText": "What is the opposite of the word ancient?",
+     "answer": "modern",
+     "accepted": [
+      "new",
+      "contemporary",
+      "recent"
+     ]
+    },
+    {
+     "id": "m2-asq-04",
+     "taskType": "answer_short_question",
+     "audioText": "Which organ in the body pumps blood around the circulatory system?",
+     "answer": "heart",
+     "accepted": [
+      "the heart",
+      "a heart"
+     ]
+    },
+    {
+     "id": "m2-asq-05",
+     "taskType": "answer_short_question",
+     "audioText": "What do you call a person who takes care of your teeth?",
+     "answer": "dentist",
+     "accepted": [
+      "a dentist",
+      "the dentist"
+     ]
+    },
+    {
+     "id": "m2-sgd-01",
+     "taskType": "summarize_group_discussion",
+     "prompt": "Listen to the discussion, then summarise what each speaker said.",
+     "speakers": [
+      {
+       "name": "A",
+       "voice": "f",
+       "text": "Welcome, everyone. Our topic today is whether students should be allowed to use smartphones during lessons. I think they should, within limits. A phone can serve as a dictionary, a calculator, a camera and a research tool in a single device, and many teachers now use quiz apps to make lessons more interactive. Banning phones completely ignores the fact that students will need to manage technology responsibly in their future careers. Learning to do so in the classroom is better than being forced to hide a phone under the desk. I would suggest clear rules, such as using phones only when the teacher asks for them."
+      },
+      {
+       "name": "B",
+       "voice": "m",
+       "text": "I see the possibilities, but in my experience the distractions outweigh the benefits. Notifications, games and social media are designed to attract attention, and even a short glance at a message can break a student's concentration for several minutes. Studies in some schools found that results improved after phones were banned, especially among weaker students. There is also the problem of unfair access, since not every family can afford a modern phone. If lessons depend on devices, some students may be left behind. I would prefer that schools provide tablets for specific tasks and keep personal phones in lockers."
+      },
+      {
+       "name": "C",
+       "voice": "f",
+       "text": "I think the real issue is how the decision is made. Instead of imposing a rule from above, schools could involve teachers, parents and students in drawing up a policy, which would make it easier to follow. Lessons that need technology can use shared school devices, while breaks can be phone-friendly so that students do not feel cut off. Schools should also teach digital habits, such as turning off notifications and recognising unreliable information. Whatever policy is chosen, it must be reviewed regularly, because technology changes quickly and what works this year may not work next year."
+      }
+     ],
+     "answer": "The speakers discussed smartphones in lessons. Speaker A supports limited use, because phones are useful tools and students must learn to manage technology, with clear rules. Speaker B disagrees, arguing that notifications distract students, results improved after bans and not every family can afford a phone, so schools should supply tablets. Speaker C suggests that schools create a policy together with teachers, parents and students, teach digital habits and review it regularly."
+    },
+    {
+     "id": "m2-sgd-02",
+     "taskType": "summarize_group_discussion",
+     "prompt": "Listen to the discussion, then summarise what each speaker said.",
+     "speakers": [
+      {
+       "name": "A",
+       "voice": "m",
+       "text": "Good afternoon. We are discussing whether patients should be able to read their own medical records online. I strongly support this. The information is about their own bodies, so they have a right to see it. Access helps people check that details such as allergies and medicines are correct, and it allows them to share information quickly if they visit a different doctor or travel abroad. Patients who understand their test results are also more likely to follow treatment advice, which can improve outcomes and save time during busy appointments. It also builds trust between patients and the people who care for them."
+      },
+      {
+       "name": "B",
+       "voice": "f",
+       "text": "I agree in principle, but I have some concerns. Medical notes are written for professionals, using technical terms that may frighten or confuse patients. Imagine reading a note about a possible serious illness before the doctor has had a chance to explain it. There are also security risks, because online systems can be hacked, and sensitive data could be exposed. Older patients who are not comfortable with computers may feel excluded, so clinics must continue to offer paper copies and personal support for those who need it. Without that safeguard, a system meant to empower patients might actually leave some of them behind."
+      },
+      {
+       "name": "C",
+       "voice": "m",
+       "text": "Perhaps the best approach is a gradual one. Clinics could release routine information, such as vaccination records and normal test results, immediately, while holding back serious results until a clinician has spoken with the patient. Records could be written in plain language, with short explanations of difficult terms. Strong passwords and two-step verification would improve security, and staff could provide training sessions for people who need help getting online. If these safeguards are in place, the benefits to patients are likely to outweigh the risks. I would also suggest reviewing the system after a year, to check that it works for everyone."
+      }
+     ],
+     "answer": "The discussion concerned online access to medical records. Speaker A supports it because the data belongs to patients, helps them check details and encourages them to follow treatment. Speaker B worries that technical language may alarm people, that systems can be hacked and that older patients may be excluded. Speaker C proposes releasing routine results first, using plain language, improving security and offering training."
+    },
+    {
+     "id": "m2-rts-01",
+     "taskType": "respond_to_situation",
+     "prompt": "You are a pharmacy assistant. A customer is confused because the tablets you gave her look different from the ones she normally takes. Explain that the manufacturer has changed, reassure her that the medicine is the same, and tell her what to do if she still has doubts.",
+     "audioText": "You are a pharmacy assistant. A customer is confused because the tablets you gave her look different from the ones she normally takes. Explain that the manufacturer has changed, reassure her that the medicine is the same, and tell her what to do if she still has doubts.",
+     "answer": "I understand why you are concerned, and I am glad you asked. The tablets look different because the manufacturer has changed, but the active ingredient and the dose are exactly the same. I have checked the label with the pharmacist, and it is safe to take them as before. If you still have doubts, please call us or visit your doctor."
+    },
+    {
+     "id": "m2-rts-02",
+     "taskType": "respond_to_situation",
+     "prompt": "You are a student representative. Your classmates are upset because the library will close for repairs during the examination period. Speak to the library manager, explain the problem to her, and suggest a possible solution that would help students to continue studying.",
+     "audioText": "You are a student representative. Your classmates are upset because the library will close for repairs during the examination period. Speak to the library manager, explain the problem to her, and suggest a possible solution that would help students to continue studying.",
+     "answer": "Good morning. I am speaking on behalf of the students. Many of us rely on the library to prepare for our examinations, and a long closure would make revision very difficult. Could the repairs be done in the evenings or in sections, so that part of the building stays open? Alternatively, we could use a lecture room as a temporary study space. Thank you for considering this."
+    },
+    {
+     "id": "m2-swt-01",
+     "taskType": "summarize_written_text",
+     "prompt": "Noise is one of the least noticed forms of pollution in modern cities. Traffic, construction, aircraft and nightlife combine to create a constant background sound that many residents have learned to ignore. Yet research suggests that the body does not ignore it. Long exposure to loud noise raises stress hormones, increases blood pressure and disturbs sleep, and some studies link it to a higher risk of heart disease. Children who attend schools near busy roads or airports have been found to read more slowly and to concentrate less well than children in quieter areas. Governments have introduced limits on noise from vehicles and building sites, but enforcement is difficult, and many people do not complain because they consider noise an unavoidable part of urban life. Planners now recommend several practical measures. Reducing speed limits, using road surfaces that absorb sound, and building barriers or planting trees beside major roads can all lower noise levels. Inside buildings, double-glazed windows provide additional protection. Designing quiet areas such as parks and courtyards gives residents a place to recover from the sound of the city. Although none of these steps removes noise entirely, together they can make cities healthier and more pleasant places to live.",
+     "answer": "Although urban noise is often ignored, it harms health and children's learning, so planners recommend measures such as lower speed limits, sound-absorbing roads, barriers, trees, double glazing and quiet areas to make cities healthier."
+    },
+    {
+     "id": "m2-swt-02",
+     "taskType": "summarize_written_text",
+     "prompt": "Self-driving vehicles have moved from science fiction to real-world testing in a remarkably short time. Using cameras, radar and powerful software, these vehicles can detect other road users, read traffic signs and decide when to brake or turn. Supporters argue that they could make roads much safer, because most accidents today are caused by human error such as tiredness, distraction or speeding. They could also give independence to people who cannot drive, including some elderly and disabled passengers, and reduce congestion by travelling smoothly at a steady distance from each other. Nevertheless, serious challenges remain. The technology still struggles in heavy rain, snow and unusual situations, such as roadworks or a police officer directing traffic. There are also unresolved questions about responsibility: if a driverless car causes an accident, should the blame fall on the manufacturer, the software designer or the owner? Many drivers, moreover, say they would not feel safe without a steering wheel. Experts expect the change to be gradual, with automated features appearing first on motorways and in limited zones, while fully driverless taxis may take much longer to become common in ordinary streets. Governments will also need to update traffic laws and insurance rules before the technology can be used widely.",
+     "answer": "Self-driving vehicles promise safer roads and greater independence for non-drivers, but problems with bad weather, unusual situations, legal responsibility and public trust mean that the change is expected to be slow and gradual."
+    },
+    {
+     "id": "m2-we-01",
+     "taskType": "write_essay",
+     "prompt": "Some people believe that schools should teach practical life skills, such as cooking, first aid and managing money, as much as traditional academic subjects. To what extent do you agree or disagree?",
+     "answer": "It is sometimes argued that schools devote too much time to traditional academic subjects and too little to practical life skills such as cooking, first aid and money management. I agree to a large extent, although academic learning must remain at the centre of education.\n\nThe main reason for teaching practical skills is that they are used every day. A graduate who can solve difficult equations but cannot prepare a healthy meal or understand a loan agreement may face avoidable problems as an adult. First aid is an even clearer example, because a teenager who knows how to respond to a choking person or a serious cut could save a life. Likewise, learning to budget helps young people avoid debt and make sensible decisions about spending.\n\nIn addition, practical lessons can motivate students who find traditional classes difficult. Cooking a meal or running a small project gives immediate results and builds confidence, and these experiences often improve concentration in other subjects. Employers also value teamwork and problem-solving, which are developed naturally through such activities.\n\nHowever, schools cannot simply replace academic subjects. Mathematics, science and languages provide the foundation for further study and many careers, and the school timetable is already crowded. Parents also have a responsibility for teaching some skills at home.\n\nIn conclusion, I believe that practical skills deserve a more prominent place in the curriculum because they prepare students for real life. The ideal solution is a balanced timetable in which short, regular practical lessons complement, rather than compete with, the core academic subjects."
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "clockSec": 1740,
+   "items": [
+    {
+     "id": "m2-rwfib-01",
+     "taskType": "reading_writing_fib",
+     "text": "Camels have been called the ships of the desert, and their bodies are remarkably well adapted to survive in {{0}} conditions. They can drink more than one hundred litres of water in a few minutes and then travel for many days without drinking again. Contrary to popular belief, the hump does not store water but fat, which the animal can break down for energy when food is scarce. Their wide, soft feet prevent them from sinking into sand, and their long eyelashes and closable nostrils {{1}} them from blowing dust. For centuries, camels have been used to carry goods and people across deserts. Researchers are now studying their milk, which contains substances that may {{2}} people with certain conditions such as diabetes, although more evidence is needed before doctors can {{3}} it as a treatment. Local herders also say the animals are {{4}} companions, since they are patient, intelligent and able to find their way across unfamiliar land.",
+     "blanks": [
+      {
+       "options": [
+        "external",
+        "equal",
+        "extreme",
+        "expensive"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "reject",
+        "protect",
+        "detect",
+        "inject"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "betray",
+        "behave",
+        "believe",
+        "benefit"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "recall",
+        "remark",
+        "relieve",
+        "recommend"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "legal",
+        "lonely",
+        "loyal",
+        "local"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": "m2-rwfib-02",
+     "taskType": "reading_writing_fib",
+     "text": "Knowing basic first aid can make the difference between life and death, yet surveys show that most adults would not feel {{0}} enough to help in an emergency. The first rule is to check that the area is safe before approaching a casualty, because rescuers who become injured cannot help anyone. If the person is unconscious and not breathing normally, you should call the emergency number at once and begin pressing firmly on the centre of the chest at a steady, fast {{1}}. Many ambulance services will guide callers through this procedure over the telephone. Public places are also increasingly equipped with automated defibrillators, which give clear spoken instructions and will only deliver a shock when it is {{2}}. For minor injuries, such as small cuts and burns, cool running water and a clean dressing are usually sufficient. Training courses last only a few hours, and many employers now {{3}} staff to attend them because the skills are useful both at work and at home. The more people who learn, the {{4}} the chances of survival will be.",
+     "blanks": [
+      {
+       "options": [
+        "considerable",
+        "confident",
+        "convenient",
+        "conscious"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "pitch",
+        "path",
+        "pace",
+        "pause"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "nervous",
+        "natural",
+        "negative",
+        "necessary"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "enclose",
+        "endure",
+        "encourage",
+        "enlarge"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "better",
+        "best",
+        "well",
+        "good"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "m2-rwfib-03",
+     "taskType": "reading_writing_fib",
+     "text": "Paper was invented in China around two thousand years ago, and for centuries the method was a closely {{0}} secret. Workers mashed plant fibres, rags and old fishing nets into a pulp, spread the mixture on a fine screen and pressed out the water. The thin sheets that remained were dried in the sun. Compared with earlier materials such as bamboo strips and silk, paper was cheap, light and easy to {{1}}, so it became popular among officials and scholars. Knowledge of paper-making gradually travelled west along trade routes and reached the Islamic world in the eighth century, where large mills were built to {{2}} the growing demand for books. Europe adopted the technology several hundred years later, and the arrival of printing created an enormous market for the new material. Until the nineteenth century, paper was made from rags, but a shortage of cloth led manufacturers to {{3}} to wood pulp, which made production faster and much cheaper. Today, recycled paper accounts for a large share of the {{4}}, although some uses still require fresh fibre.",
+     "blanks": [
+      {
+       "options": [
+        "grouped",
+        "guessed",
+        "guided",
+        "guarded"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "prohibit",
+        "produce",
+        "provoke",
+        "protest"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "melt",
+        "miss",
+        "meet",
+        "mend"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "swing",
+        "stretch",
+        "switch",
+        "sweep"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "marriage",
+        "margin",
+        "marker",
+        "market"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": "m2-rwfib-04",
+     "taskType": "reading_writing_fib",
+     "text": "Unlike wind and solar power, which depend on the weather, tides are completely {{0}}. The gravitational pull of the moon causes the sea to rise and fall twice a day, and engineers have developed several ways to capture this movement. One method is to build a barrage across a river mouth, so that the incoming tide fills a large basin and then flows out through turbines. Another is to place underwater turbines on the seabed, where fast currents turn the blades, much like wind turbines in the air. Tidal power has important advantages, because its output can be calculated years in advance and the equipment is expected to {{1}} for more than a century. However, the cost of construction is very high, and barrages may harm fish and birds that depend on the {{2}} habitat. For this reason, most recent projects favour smaller underwater turbines, which have a lower environmental {{3}}. Experts believe the technology will play a modest but valuable role in future energy systems, particularly in island nations that need a {{4}} supply of electricity.",
+     "blanks": [
+      {
+       "options": [
+        "portable",
+        "predictable",
+        "pleasant",
+        "previous"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "lift",
+        "lean",
+        "last",
+        "lend"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "commercial",
+        "courteous",
+        "coastal",
+        "colourful"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "impulse",
+        "import",
+        "improvement",
+        "impact"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "relative",
+        "reluctant",
+        "reliable",
+        "relevant"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": "m2-rwfib-05",
+     "taskType": "reading_writing_fib",
+     "text": "Hospital architects increasingly believe that the design of a building can influence how quickly patients {{0}}. Research from the last forty years shows that patients with a view of trees need fewer painkillers and leave hospital sooner than those who look at a brick wall. Natural daylight also helps patients to keep a regular sleep pattern, which supports healing. Noise is another important factor. Hard floors and echoing corridors raise stress levels, so new wards are often built with sound-absorbing ceilings and single rooms that give patients greater {{1}}. Single rooms also reduce the {{2}} of infection, since germs cannot easily pass from one bed to another. Staff benefit as well. Wards arranged around a central nursing station allow nurses to observe patients without walking long distances, which saves energy and {{3}} response time in emergencies. Although these features can increase initial construction costs, hospital managers say they are cost-effective because shorter stays and fewer complications {{4}} the expense over time.",
+     "blanks": [
+      {
+       "options": [
+        "recall",
+        "recover",
+        "recycle",
+        "remove"
+       ],
+       "answer": 1
+      },
+      {
+       "options": [
+        "pressure",
+        "presence",
+        "privacy",
+        "priority"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "route",
+        "reward",
+        "remedy",
+        "risk"
+       ],
+       "answer": 3
+      },
+      {
+       "options": [
+        "reduce",
+        "reducing",
+        "reduces",
+        "reduced"
+       ],
+       "answer": 2
+      },
+      {
+       "options": [
+        "offend",
+        "offset",
+        "offer",
+        "offload"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": "m2-rmcm-01",
+     "taskType": "reading_mcq_multiple",
+     "passage": "Music has a remarkable ability to reach people whose memory has been damaged by dementia. Families often report that a relative who can no longer recall recent events can nevertheless sing every word of a song from their youth. Researchers explain that the parts of the brain involved in processing music are among the last to be affected by the disease. Songs learned in adolescence are linked to strong emotional memories, which is why they often awaken a person who has been withdrawn for weeks.\n\nIn care homes that have introduced regular music sessions, staff have noticed several changes. Residents become calmer and less agitated, particularly in the late afternoon, when confusion tends to increase. Some begin to speak or move more freely, and a few have even started conversations with other residents for the first time in months. Music therapists emphasise that the aim is not to cure dementia but to improve quality of life. They design sessions around the individual, asking relatives about favourite songs and encouraging participants to clap, dance or play simple instruments.\n\nCritics point out that most studies have involved small groups, and it is difficult to measure emotions objectively. Some also warn that unfamiliar or very loud music can increase anxiety rather than reduce it. Nevertheless, the cost is low and side effects are rare, so many health authorities now recommend music as a complement to medication. Volunteers are being trained to continue the sessions at home, so that families can share the benefits.",
+     "question": "Which TWO of the following are mentioned in the passage about music sessions in care homes?",
+     "options": [
+      "Music reverses the damage caused by dementia",
+      "Residents often become calmer and less agitated",
+      "Loud music is the most effective type",
+      "Music is more effective than medication",
+      "Sessions are planned around the preferences of individuals"
+     ],
+     "answer": [
+      1,
+      4
+     ]
+    },
+    {
+     "id": "m2-rmcm-02",
+     "taskType": "reading_mcq_multiple",
+     "passage": "The Silk Road was not a single road but a network of trading routes that connected China with the Mediterranean for more than a thousand years. Merchants rarely travelled the whole distance. Instead, goods were passed from trader to trader, with each person selling to the next at a profit. Silk was the most famous product, but caravans also carried spices, precious stones, glassware, horses and paper. The journey was dangerous, as travellers had to cross deserts and high mountain passes and were often threatened by bandits.\n\nCities along the routes grew rich by providing food, water and protection. Markets in these towns attracted merchants who spoke many languages, so interpreters and money changers became important professionals. Ideas travelled alongside goods. Religions such as Buddhism spread eastward into China, while mathematical knowledge, medical methods and technologies such as papermaking moved in various directions. Unfortunately, diseases also followed the same paths, and historians believe that a deadly plague reached Europe in this way.\n\nThe network declined when sea routes became safer and cheaper. Ships could carry far more cargo than a camel caravan, and rulers preferred to tax the harbours that they controlled. Today, historians study the Silk Road as an early example of globalisation, in which distant societies depended on each other economically and culturally. Several modern governments have proposed new trade corridors using the same name, although the circumstances are very different from the ancient world. Archaeologists continue to uncover ruined towns beside the old routes, which provide new evidence about daily life along them.",
+     "question": "According to the passage, which TWO statements about the Silk Road are correct?",
+     "options": [
+      "Ideas and diseases moved along the routes as well as goods",
+      "Most merchants travelled the whole distance from China to the Mediterranean",
+      "Silk was the only product that was traded",
+      "The routes ended when bandits destroyed the cities",
+      "Goods were usually passed between several different traders"
+     ],
+     "answer": [
+      0,
+      4
+     ]
+    },
+    {
+     "id": "m2-rp-01",
+     "taskType": "reorder_paragraphs",
+     "paragraphs": [
+      "Glaciers begin as ordinary snow that falls in cold mountain regions.",
+      "Year after year, new snowfall buries the older layers, which are squeezed by the growing weight above them.",
+      "Under this pressure, the snowflakes gradually change into small grains of ice and eventually into solid, dense ice.",
+      "Once the mass of ice becomes thick enough, it starts to flow slowly downhill under its own weight.",
+      "This movement, which may be only a few centimetres a day, is what turns a patch of ice into a true glacier."
+     ]
+    },
+    {
+     "id": "m2-rp-02",
+     "taskType": "reorder_paragraphs",
+     "paragraphs": [
+      "Many coastal communities depend on fishing, but catches have fallen sharply in several regions.",
+      "Scientists explained that fleets had been taking fish faster than the populations could reproduce.",
+      "In response, governments introduced quotas that limit the amount each boat may catch every season.",
+      "These limits were unpopular at first, because fishermen feared losing their income.",
+      "However, in areas where the rules have been enforced, fish stocks have started to recover, and catches have become more stable."
+     ]
+    },
+    {
+     "id": "m2-rfib-01",
+     "taskType": "reading_fib",
+     "text": "Plants make their own food through a process called photosynthesis. Their leaves absorb sunlight, and with the help of a green pigment called chlorophyll, they convert carbon dioxide and water into sugar. Oxygen is released as a {{0}}, and this is the gas that animals need to {{1}}. Without plants, the air on Earth would not contain enough oxygen to {{2}} complex life.",
+     "bank": [
+      "byproduct",
+      "breathe",
+      "support",
+      "freeze",
+      "shadow"
+     ],
+     "answers": [
+      "byproduct",
+      "breathe",
+      "support"
+     ]
+    },
+    {
+     "id": "m2-rfib-02",
+     "taskType": "reading_fib",
+     "text": "Engineers choose the shape of a bridge according to the distance it must cross. A simple beam is suitable for short gaps, but over wide rivers they often prefer an arch or a suspension design. In a suspension bridge, the roadway hangs from steel cables anchored at both ends, so it can {{0}} long distances without support from below. The cables must {{1}} enormous forces, so they are made from thousands of thin wires twisted together to give extra {{2}}.",
+     "bank": [
+      "span",
+      "withstand",
+      "strength",
+      "collapse",
+      "decorate"
+     ],
+     "answers": [
+      "span",
+      "withstand",
+      "strength"
+     ]
+    },
+    {
+     "id": "m2-rfib-03",
+     "taskType": "reading_fib",
+     "text": "If someone suffers a minor burn, the first step is to {{0}} the area under cool running water for at least ten minutes. This reduces pain and limits damage to the skin. Never apply ice, because extreme cold can make the injury worse. Once the skin is cool, cover the burn loosely with a clean, non-stick {{1}}. Seek medical help immediately if the burn is large, deep or on the face, or if the person has trouble {{2}}.",
+     "bank": [
+      "cool",
+      "dressing",
+      "breathing",
+      "heat",
+      "furniture"
+     ],
+     "answers": [
+      "cool",
+      "dressing",
+      "breathing"
+     ]
+    },
+    {
+     "id": "m2-rfib-04",
+     "taskType": "reading_fib",
+     "text": "Earthworms may look simple, but they play a vital role in keeping soil healthy. As they tunnel through the ground, they create channels that allow air and water to reach plant roots. They also pull dead leaves down into the soil, where bacteria break them down and {{0}} nutrients that plants can use. Farmers who avoid deep ploughing often find larger worm populations, and their fields tend to {{1}} better with dry weather, since the improved soil holds more {{2}}.",
+     "bank": [
+      "release",
+      "cope",
+      "moisture",
+      "borrow",
+      "shrink"
+     ],
+     "answers": [
+      "release",
+      "cope",
+      "moisture"
+     ]
+    },
+    {
+     "id": "m2-rmcs-01",
+     "taskType": "reading_mcq_single",
+     "passage": "Hospitals are supposed to be places of rest, yet many wards are surprisingly noisy at night. Alarms, trolleys, telephones and conversations between staff can easily exceed the levels recommended by health organisations. Patients who are repeatedly woken up report more pain and take longer to recover, and they are also more likely to become confused. Some hospitals have responded by installing quieter alarms, replacing hard-wheeled trolleys and introducing protected rest periods in the afternoon. A few have also provided earplugs. These simple changes cost little, but staff say the main challenge is changing habits, because many people do not realise how far their voices carry along a corridor.",
+     "question": "According to the passage, what is the main challenge in making hospital wards quieter?",
+     "options": [
+      "Replacing very expensive equipment",
+      "Persuading patients to wear earplugs",
+      "Changing the everyday habits of staff",
+      "Building new wards with thicker walls"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "m2-rmcs-02",
+     "taskType": "reading_mcq_single",
+     "passage": "Wearable fitness trackers have become popular because they record steps, heart rate and sleep without any effort from the user. Many owners say the devices motivate them to move more, especially when they can compete with friends. However, researchers have found that the effect often fades after a few months, when the novelty wears off. Accuracy is also an issue: cheaper trackers can miscount steps, and the sleep data they produce is only an estimate. Doctors therefore advise treating the numbers as a rough guide rather than a medical measurement, although some are beginning to use long-term trends to start useful conversations with patients.",
+     "question": "What do doctors advise about the information produced by fitness trackers?",
+     "options": [
+      "It should be treated as a rough guide, not a medical measurement",
+      "It is more accurate than the equipment used in hospitals",
+      "It is reliable only for measuring sleep",
+      "It should be ignored by patients completely"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "clockSec": 1560,
+   "items": [
+    {
+     "id": "m2-sst-01",
+     "taskType": "summarize_spoken_text",
+     "audioText": "Today I want to talk about how habits are formed and why they are so difficult to change. Researchers describe a habit as a three-part loop. First there is a cue, such as feeling tired in the afternoon. Next comes the routine, for example walking to the kitchen for a biscuit. Finally there is a reward, which in this case is a short burst of energy and pleasure. Over time, the brain learns to link the cue and the reward, and the routine becomes automatic, requiring almost no thought. This efficiency is useful, since it frees our attention for other tasks, but it also explains why bad habits persist. Willpower alone is rarely enough. Studies suggest that it is far more effective to keep the cue and the reward but replace the routine, for instance by going for a short walk instead of eating a biscuit. Another strategy is to make the desired behaviour easy, by placing running shoes by the door or fruit on the table. Finally, research shows that it takes, on average, more than two months for a new behaviour to become automatic, so people should not be discouraged by occasional failures.",
+     "answer": "The lecture explains that habits form a loop of cue, routine and reward, which becomes automatic in the brain and is therefore hard to break. Instead of relying on willpower, people should keep the cue and reward but change the routine, and make good behaviour easy. Since new habits take about two months to form, occasional failures should not discourage anyone."
+    },
+    {
+     "id": "m2-lmcm-01",
+     "taskType": "listening_mcq_multiple",
+     "audioText": "Tropical rainforests cover less than ten per cent of the land surface, yet they contain more than half of the world's plant and animal species. This diversity is valuable not only for its beauty but also for medicine. About a quarter of modern drugs were originally discovered in plants, and many of those came from the rainforest. One well-known example is a compound from a flowering plant in Madagascar that has transformed the treatment of certain childhood cancers. Scientists believe that thousands of other useful substances remain undiscovered, but the forests are disappearing at a rapid rate as land is cleared for farming and logging. Indigenous communities have used local plants for generations, and researchers now recognise the importance of working with these communities to document their knowledge. Fair agreements are essential, so that the people who protect the forests share in any profits from new medicines. Meanwhile, laboratories are developing techniques to synthesise useful compounds so that harvesting wild plants is not necessary. Conservation groups argue that protecting the forests remains the most reliable way to keep this natural pharmacy available for future generations.",
+     "question": "Which TWO points does the speaker make about rainforests and medicine?",
+     "options": [
+      "Most modern drugs were first discovered in animals",
+      "Local knowledge should be documented through fair agreements",
+      "Many useful substances may still be undiscovered",
+      "Laboratories have made forest protection unnecessary",
+      "Rainforests cover more than half of the land surface"
+     ],
+     "answer": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "m2-lmcm-02",
+     "taskType": "listening_mcq_multiple",
+     "audioText": "Before the nineteenth century, every town set its clocks by the sun, so noon in one city could be several minutes different from noon in the next. This caused little trouble when the fastest way to travel was by horse. The arrival of railways changed everything. Timetables became impossible to follow when a train passed through towns with different local times, and passengers regularly missed connections. At first, railway companies solved the problem by using a single standard time for their own services, which meant that many stations displayed two or even three clocks. Eventually, governments agreed to divide the world into time zones, each roughly fifteen degrees wide, with the time in each zone differing by one hour from its neighbour. The system is not perfect. Some countries, such as India, use one time for a huge area, while others have chosen unusual half-hour differences. A few regions change their clocks twice a year to make better use of daylight, although the benefits of this practice are widely debated. Nevertheless, the idea of standard time shows how technology can force societies to cooperate on shared rules.",
+     "question": "Which TWO statements about the introduction of time zones are supported by the lecture?",
+     "options": [
+      "Horse travel made local times impractical",
+      "Everyone agrees that changing the clocks saves energy",
+      "Railways made local times difficult to use",
+      "All countries use more than one time zone",
+      "Neighbouring zones usually differ by one hour"
+     ],
+     "answer": [
+      2,
+      4
+     ]
+    },
+    {
+     "id": "m2-lfib-01",
+     "taskType": "listening_fib",
+     "audioText": "Good morning. Today's lecture is about how earthquakes occur. The surface of the Earth is divided into enormous slabs called tectonic plates, which move very slowly against one another. Sometimes the edges become stuck, and pressure builds up for years. When the rock finally breaks, the stored energy is released as waves that travel through the ground. Scientists cannot yet predict exactly when an earthquake will happen, but they can identify regions where the risk is highest. In these areas, building codes require flexible structures, and schools regularly practise emergency drills. Public education is therefore one of the most effective ways of reducing casualties and damage.",
+     "transcript": "Good morning. Today's lecture is about how earthquakes occur. The surface of the Earth is divided into enormous slabs called tectonic {{0}}, which move very slowly against one another. Sometimes the edges become stuck, and pressure builds up for years. When the rock finally breaks, the stored energy is released as waves that travel through the {{1}}. Scientists cannot yet predict exactly when an earthquake will happen, but they can identify regions where the risk is {{2}}. In these areas, building codes require flexible structures, and schools regularly practise emergency {{3}}. Public education is therefore one of the most effective ways of reducing casualties and {{4}}.",
+     "answers": [
+      "plates",
+      "ground",
+      "highest",
+      "drills",
+      "damage"
+     ]
+    },
+    {
+     "id": "m2-lfib-02",
+     "taskType": "listening_fib",
+     "audioText": "Learning to manage a personal budget is a valuable skill for any student leaving home for the first time. The first step is to record all of your income, including part-time wages and any support from family. Next, list your fixed costs, such as rent and transport, followed by variable expenses like food and entertainment. Many students are surprised to discover how much they spend on small, regular purchases. Setting aside a modest amount each month creates a safety net for unexpected bills. Finally, review the plan every few weeks and adjust it whenever your circumstances change.",
+     "transcript": "Learning to manage a personal budget is a valuable skill for any student leaving home for the first time. The first step is to record all of your {{0}}, including part-time wages and any support from family. Next, list your fixed costs, such as rent and transport, followed by variable {{1}} like food and entertainment. Many students are surprised to discover how much they spend on small, {{2}} purchases. Setting aside a modest amount each month creates a safety net for {{3}} bills. Finally, review the plan every few weeks and adjust it whenever your {{4}} change.",
+     "answers": [
+      "income",
+      "expenses",
+      "regular",
+      "unexpected",
+      "circumstances"
+     ]
+    },
+    {
+     "id": "m2-hcs-01",
+     "taskType": "highlight_correct_summary",
+     "audioText": "Last spring, a regional hospital began sending text message reminders to patients a day before their appointments. Previously, about one in five patients failed to attend, which wasted valuable time and lengthened waiting lists. The message also includes a link that allows patients to cancel or rebook, so that the slot can be offered to someone else. Within six months, missed appointments fell by almost a third, and staff reported fewer last-minute gaps in their schedules. Some older patients, however, do not use mobile phones, so the hospital continues to telephone them personally. Managers now plan to extend the system to other departments and to add instructions on how to prepare for tests.",
+     "options": [
+      "A hospital has stopped telephoning patients because reminders by text message were too expensive.",
+      "Older patients have been refused appointments because they do not own mobile phones.",
+      "A hospital has closed some departments because of the number of missed appointments.",
+      "A hospital's text reminders have reduced missed appointments, and the system will be extended to other departments."
+     ],
+     "answer": 3
+    },
+    {
+     "id": "m2-hcs-02",
+     "taskType": "highlight_correct_summary",
+     "audioText": "A remote village that once relied on diesel generators has built a small solar power system shared by about eighty homes. Previously, electricity was available for only a few hours each evening, and the fuel had to be carried from a town two days away. Now, batteries store the energy captured during the day, so that lights and a small clinic refrigerator work around the clock. Residents pay a low monthly fee, which covers maintenance and the training of a local technician. Children can study after dark, and the clinic can store vaccines safely. Villagers say the next step is to power a mill for grinding grain, but they will need additional funding to buy larger batteries.",
+     "options": [
+      "A solar system has given a remote village reliable electricity for homes and a clinic, and residents now hope to power a mill.",
+      "A village has stopped using solar panels because the batteries were too costly to maintain.",
+      "A town has moved its clinic to a village because diesel fuel is cheaper there.",
+      "Villagers have refused to pay for electricity and the solar system has been closed."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "m2-lmcs-01",
+     "taskType": "listening_mcq_single",
+     "audioText": "Before we begin today's practical session, I would like to remind everyone of a few safety rules. Laboratory coats and protective glasses must be worn at all times, and long hair should be tied back. Food and drink are not allowed anywhere in the room. If you spill a chemical, do not try to clean it yourself; raise your hand and wait for a member of staff. Bags and coats must be stored on the shelves by the door so that the walkways stay clear. The fire exit is on the left of the main door, and the assembly point is the car park behind the library. Please sign the register before you start.",
+     "question": "Where should students put their bags during the practical session?",
+     "options": [
+      "On the benches next to the equipment",
+      "In the car park behind the library",
+      "On the shelves by the door",
+      "Under the fire exit sign"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "m2-lmcs-02",
+     "taskType": "listening_mcq_single",
+     "audioText": "Attention please. This is an announcement about changes to the railway timetable from next Monday. The early morning service to the city, currently leaving at six forty, will now depart at six fifteen to allow time for engineering work. Evening trains will run every twenty minutes instead of every half hour, which should reduce crowding during the rush hour. Passengers who hold monthly tickets do not need to make any changes, and all existing tickets remain valid. Please note that the ticket office will close at four o'clock on Sundays, although machines will remain available throughout the day. Full details can be found on the company website or at any station.",
+     "question": "What change will affect the evening services?",
+     "options": [
+      "They will stop running on Sundays",
+      "They will be more frequent",
+      "They will cost less",
+      "They will leave from a different station"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "m2-smw-01",
+     "taskType": "select_missing_word",
+     "audioText": "Along many coastlines, the sea is slowly removing land that people have lived on for centuries. Waves wear away soft cliffs, and storms make the process faster. Engineers have built sea walls to slow the damage, but these structures are expensive and sometimes simply move the problem to a neighbouring beach. Some communities have therefore decided that the most sensible option is to move buildings away from the edge and let the shore change. This approach is called managed",
+     "options": [
+      "reward",
+      "routine",
+      "reaction",
+      "retreat"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "m2-hiw-01",
+     "taskType": "highlight_incorrect_words",
+     "audioText": "Desalination plants remove salt from seawater so that it can be used for drinking and irrigation. In dry countries with little rainfall, they provide a reliable source of water throughout the year. The process requires a large amount of energy, however, and the leftover salty water can harm marine life if it is released carelessly. Engineers are therefore testing methods that use solar power and spread the brine over a wide area to reduce the damage to the sea.",
+     "transcript": "Desalination plants remove salt from seawater so that it can be used for drinking and irrigation. In dry countries with little snow, they provide a reliable source of water throughout the year. The process requires a large amount of heat, however, and the leftover salty water can harm marine life if it is released carelessly. Engineers are therefore testing methods that use solar power and spread the waste over a wide area to reduce the benefit to the sea.",
+     "wrong": [
+      21,
+      39,
+      67,
+      75
+     ]
+    },
+    {
+     "id": "m2-hiw-02",
+     "taskType": "highlight_incorrect_words",
+     "audioText": "Many people feel nervous before speaking in public, and a certain amount of anxiety is perfectly normal. Experts suggest that the best preparation is to practise aloud rather than silently, because speaking activates memory in a different way. Speakers should also pause between key ideas, which gives the audience time to think and the speaker time to breathe. Recording a rehearsal on a phone is a useful way to notice habits, such as speaking too quickly or repeating filler words.",
+     "transcript": "Many people feel nervous before speaking in public, and a certain amount of anxiety is perfectly strange. Experts suggest that the best preparation is to practise loudly rather than silently, because speaking activates memory in a different way. Speakers should also pause between key words, which gives the audience time to think and the speaker time to breathe. Recording a rehearsal on a phone is a useful way to notice habits, such as speaking too slowly or repeating filler words.",
+     "wrong": [
+      16,
+      26,
+      44,
+      75
+     ]
+    },
+    {
+     "id": "m2-wfd-01",
+     "taskType": "write_from_dictation",
+     "audioText": "The university library offers extended opening hours during the examination period.",
+     "answer": "The university library offers extended opening hours during the examination period."
+    },
+    {
+     "id": "m2-wfd-02",
+     "taskType": "write_from_dictation",
+     "audioText": "Doctors recommend that adults should walk for at least thirty minutes each day.",
+     "answer": "Doctors recommend that adults should walk for at least thirty minutes each day."
+    },
+    {
+     "id": "m2-wfd-03",
+     "taskType": "write_from_dictation",
+     "audioText": "Please submit your completed application form to the administration office by Thursday.",
+     "answer": "Please submit your completed application form to the administration office by Thursday."
+    }
+   ]
+  }
+ ]
+}
